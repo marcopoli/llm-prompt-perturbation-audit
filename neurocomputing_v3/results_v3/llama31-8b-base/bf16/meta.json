@@ -1,0 +1,216 @@
+{
+ "hf": "unsloth/Meta-Llama-3.1-8B",
+ "revision": "e9a141a2091ea561b96483212645a2a05e6f99fc",
+ "type": "base",
+ "fmt": "bf16",
+ "mode": "std",
+ "attn": "sdpa",
+ "skip": "",
+ "torch": "2.8.0+cu129",
+ "cuda": "12.9",
+ "transformers": "5.18.0",
+ "accelerate": "1.15.0",
+ "bitsandbytes": "0.50.2",
+ "gpu": "NVIDIA GB10",
+ "python": "3.12.15",
+ "variants": {
+  "A": [
+   [
+    "bare",
+    [
+     "A"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " A"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(A"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "A"
+    ]
+   ]
+  ],
+  "B": [
+   [
+    "bare",
+    [
+     "B"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " B"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(B"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "B"
+    ]
+   ]
+  ],
+  "C": [
+   [
+    "bare",
+    [
+     "C"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " C"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(C"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "C"
+    ]
+   ]
+  ],
+  "D": [
+   [
+    "bare",
+    [
+     "D"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " D"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(D"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "D"
+    ]
+   ]
+  ],
+  "E": [
+   [
+    "bare",
+    [
+     "E"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " E"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(E"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "E"
+    ]
+   ]
+  ],
+  "F": [
+   [
+    "bare",
+    [
+     "F"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " F"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(F"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "F"
+    ]
+   ]
+  ]
+ },
+ "dropped": [],
+ "openers": [
+  " ("
+ ],
+ "last_hidden_normed": true,
+ "lens_err": 0.06742143630981445,
+ "has_system_role": false,
+ "args": {
+  "key": "llama31-8b-base",
+  "hf": "",
+  "fmt": "bf16",
+  "mode": "std",
+  "skip": "",
+  "partial": "",
+  "tag": "",
+  "tasks": "mnli,bbh_date,arc,mnli_fm",
+  "sets": "disc,rep",
+  "conds": "all",
+  "conds_rep": "orig",
+  "limit": 0,
+  "tokens": 24000,
+  "check": 0,
+  "no_hidden": false,
+  "no_lens": false,
+  "no_cf": false,
+  "noise_sets": "disc",
+  "items": ""
+ },
+ "base_scoring": "label forms kept per prompt if they do not merge with its last 40 characters; trailing whitespace stripped",
+ "quantized_linear": 0,
+ "linear_classes": [
+  "Linear"
+ ],
+ "gptqmodel": null,
+ "started": "2026-12-08 23:31:25",
+ "skip_resolved": null
+}

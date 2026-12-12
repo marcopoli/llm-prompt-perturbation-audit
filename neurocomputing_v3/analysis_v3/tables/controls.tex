@@ -1,0 +1,49 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Secondary prompt conditions of the three core instruction models on the discovery items (Section~\ref{subsec4.9}; prompts in \ref{secA4}). Baseline accuracy in \%, all other values are paired accuracy changes against the baseline in pp. The rows \texttt{ctx\_role}, \texttt{lex\_typo}, \texttt{struct\_inst\_first}, and \texttt{instruction\_rewrite} repeat primary conditions for comparison. --: not run (Gemma~2 has no system role; task-matched role sentences only for BBH and ARC; typo decomposition only for MultiNLI). Bold: $p_{\mathrm{Holm}}<0.05$ (exact McNemar test, Holm over all tests of this table for a model and format: 30 for Llama~3.1 and Qwen~2.5, 27 for Gemma~2); the bold marks of the repeated primary conditions therefore refer to this family.}\label{tab:controls}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Llama 3.1 8B} & \multicolumn{2}{c}{Gemma 2 9B} & \multicolumn{2}{c}{Qwen 2.5 7B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & bfloat16 & NF4 & bfloat16 & NF4 & bfloat16 & NF4 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{MultiNLI (300 items)}} \\
+Baseline accuracy & 65.7 & 44.3 & 59.3 & 58.3 & 81.3 & 80.3 \\
+\texttt{ctx\_role} & $-5.3$ & $+0.7$ & \textbf{\boldmath $-7.0$} & $-6.3$ & $+2.0$ & $+1.7$ \\
+\texttt{role\_first} & $+0.7$ & \textbf{\boldmath $+12.7$} & $-2.7$ & $-0.7$ & $-2.0$ & $-0.3$ \\
+\texttt{sys\_role} & $+2.0$ & \textbf{\boldmath $+11.0$} & -- & -- & $-4.3$ & $-3.3$ \\
+\texttt{lex\_typo} & \textbf{\boldmath $-15.0$} & $-3.0$ & $-2.7$ & $-2.7$ & $+5.0$ & $+2.3$ \\
+\texttt{typo\_nl} & \textbf{\boldmath $-14.7$} & $-4.3$ & $-3.7$ & $-3.0$ & $+4.0$ & $+2.3$ \\
+\texttt{typo\_qsame} & \textbf{\boldmath $-9.0$} & $-1.0$ & $-3.0$ & $-0.7$ & $-0.3$ & $+0.7$ \\
+\texttt{struct\_inst\_first} & $+4.7$ & \textbf{\boldmath $+13.3$} & \textbf{\boldmath $+15.3$} & \textbf{\boldmath $+13.7$} & $+4.7$ & $+2.0$ \\
+\texttt{struct\_inst\_repeat} & $+4.0$ & \textbf{\boldmath $+13.7$} & \textbf{\boldmath $+16.3$} & \textbf{\boldmath $+17.0$} & $+3.7$ & $+0.0$ \\
+\texttt{instruction\_rewrite} & $-2.0$ & \textbf{\boldmath $+16.3$} & $+3.0$ & $+3.0$ & $+4.0$ & $+5.0$ \\
+\texttt{instruction\_rewrite2} & $-4.3$ & \textbf{\boldmath $+16.7$} & $+2.7$ & $-1.3$ & $+5.0$ & $+5.3$ \\
+\midrule \multicolumn{7}{@{}l}{\emph{BBH (250 items)}} \\
+Baseline accuracy & 48.4 & 46.4 & 58.4 & 57.6 & 58.0 & 59.6 \\
+\texttt{ctx\_role} & $+1.6$ & $-1.2$ & $-0.4$ & $+1.2$ & $-2.0$ & $-1.2$ \\
+\texttt{role\_first} & $+1.2$ & $-1.6$ & $-2.8$ & $+0.4$ & $+0.0$ & $-5.2$ \\
+\texttt{sys\_role} & $+1.2$ & $-2.0$ & -- & -- & $-0.4$ & $-3.2$ \\
+\texttt{match\_role} & $+1.2$ & $+0.0$ & $-0.4$ & $+0.0$ & $-2.0$ & $-2.4$ \\
+\texttt{match\_first} & $+0.4$ & $-0.8$ & $+0.8$ & $+2.4$ & $+0.0$ & $+0.0$ \\
+\texttt{lex\_typo} & $-1.6$ & $-4.4$ & $-0.4$ & $+0.8$ & $-0.8$ & $+1.2$ \\
+\texttt{struct\_inst\_first} & $+0.8$ & $-2.8$ & $-0.8$ & $+0.0$ & $+0.0$ & $+1.6$ \\
+\texttt{struct\_inst\_repeat} & $+0.0$ & $+0.4$ & $-2.0$ & $-2.4$ & $-2.0$ & $+2.0$ \\
+\texttt{instruction\_rewrite} & $-1.2$ & $-2.4$ & $-0.4$ & $+1.6$ & $+0.0$ & $-1.6$ \\
+\texttt{instruction\_rewrite2} & $-2.4$ & $-1.2$ & $-0.8$ & $-0.4$ & $+0.8$ & $+0.0$ \\
+\midrule \multicolumn{7}{@{}l}{\emph{ARC (300 items)}} \\
+Baseline accuracy & 81.3 & 80.7 & 92.0 & 91.0 & 89.3 & 89.7 \\
+\texttt{ctx\_role} & $+0.0$ & $+0.0$ & $-1.0$ & $+0.0$ & $+0.0$ & $+0.7$ \\
+\texttt{role\_first} & $-0.7$ & $-3.0$ & $-1.3$ & $-1.3$ & $-1.0$ & $-2.0$ \\
+\texttt{sys\_role} & $+0.7$ & $-2.3$ & -- & -- & $-1.3$ & $-1.7$ \\
+\texttt{match\_role} & $+0.3$ & $-0.3$ & $-1.0$ & $-0.3$ & $+0.0$ & $+0.7$ \\
+\texttt{match\_first} & $+0.3$ & $-1.0$ & $-1.7$ & $-1.0$ & $+0.3$ & $+0.3$ \\
+\texttt{lex\_typo} & $-2.0$ & \textbf{\boldmath $-5.7$} & $-0.3$ & $-0.7$ & $+0.3$ & $-0.7$ \\
+\texttt{struct\_inst\_first} & $-3.0$ & $-3.3$ & $+0.0$ & $+0.3$ & $+0.7$ & $+0.7$ \\
+\texttt{struct\_inst\_repeat} & $-1.0$ & $-1.3$ & $-0.3$ & $-0.3$ & $+0.3$ & $+0.0$ \\
+\texttt{instruction\_rewrite} & $-0.3$ & $+0.3$ & $+0.0$ & $+0.7$ & $+0.0$ & $+0.3$ \\
+\texttt{instruction\_rewrite2} & $+0.3$ & $-2.0$ & $-0.3$ & $-0.7$ & $-0.3$ & $-0.3$ \\
+\bottomrule
+\end{tabular}
+\end{table}

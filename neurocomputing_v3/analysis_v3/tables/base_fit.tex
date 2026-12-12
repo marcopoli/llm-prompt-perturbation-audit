@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize\setlength{\tabcolsep}{2.5pt}
+\caption{Base models on the discovery set without and with the answer cue. Acc: baseline accuracy (\%); Top: share of the most frequent predicted label under the baseline prompt (\%); Mass: median label mass under the baseline prompt; FR: paired flip rate averaged over the 27 tests (\%); Sig.: tests with Holm-corrected $p<0.05$ among the 27 tests of one model, format, and cue setting, with the number of improvements in parentheses.}\label{tab:base_fit}
+\begin{tabular}{@{}lllrrrrrrrrrrr@{}}
+\toprule
+ & & & \multicolumn{3}{c}{MNLI} & \multicolumn{3}{c}{BBH} & \multicolumn{3}{c}{ARC} & & \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-12}
+Model & Format & Cue & Acc & Top & Mass & Acc & Top & Mass & Acc & Top & Mass & FR & Sig. \\
+\midrule
+Llama 3.1 8B & bfloat16 & no & 33.3 & 100 & 0.01 & 19.2 & 100 & 0.04 & 25.3 & 98 & 0.01 & 4.0 & 1 (1) \\
+Llama 3.1 8B & bfloat16 & yes & 32.7 & 53 & 0.63 & 47.6 & 25 & 0.91 & 78.0 & 26 & 0.98 & 17.8 & 1 (1) \\
+Llama 3.1 8B & NF4 & no & 33.3 & 100 & 0.01 & 19.2 & 100 & 0.04 & 24.0 & 100 & 0.01 & 2.7 & 1 (1) \\
+Llama 3.1 8B & NF4 & yes & 29.7 & 74 & 0.55 & 47.2 & 27 & 0.89 & 78.7 & 27 & 0.96 & 19.0 & 1 (1) \\
+Gemma 2 9B & bfloat16 & no & 33.3 & 100 & 0.00 & 19.2 & 100 & 0.01 & 24.0 & 100 & 0.01 & 3.9 & 0 (0) \\
+Gemma 2 9B & bfloat16 & yes & 42.3 & 71 & 0.27 & 53.6 & 29 & 0.66 & 86.7 & 27 & 0.77 & 11.8 & 0 (0) \\
+Gemma 2 9B & NF4 & no & 33.3 & 100 & 0.00 & 19.2 & 100 & 0.01 & 24.0 & 100 & 0.02 & 1.6 & 1 (1) \\
+Gemma 2 9B & NF4 & yes & 42.0 & 62 & 0.32 & 54.0 & 29 & 0.73 & 88.3 & 26 & 0.73 & 14.4 & 0 (0) \\
+Qwen 2.5 7B & bfloat16 & no & 55.3 & 71 & 0.40 & 46.4 & 28 & 0.48 & 89.7 & 27 & 0.89 & 31.9 & 14 (6) \\
+Qwen 2.5 7B & bfloat16 & yes & 88.0 & 38 & 0.96 & 58.8 & 26 & 0.73 & 90.0 & 25 & 0.93 & 6.2 & 1 (0) \\
+Qwen 2.5 7B & NF4 & no & 40.7 & 67 & 0.28 & 42.4 & 28 & 0.54 & 84.3 & 31 & 0.76 & 34.3 & 19 (6) \\
+Qwen 2.5 7B & NF4 & yes & 88.0 & 38 & 0.97 & 56.4 & 28 & 0.77 & 90.3 & 26 & 0.91 & 6.3 & 4 (0) \\
+\bottomrule
+\end{tabular}
+\end{table}

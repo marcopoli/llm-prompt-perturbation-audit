@@ -1,0 +1,128 @@
+{\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{l l l l r c r r c}
+\caption{Equivalence to no effect within $\pm2$\,pp on the replication items (1{,}200 MNLI, 872 ARC). $p_{\mathrm{TOST}}$: larger one-sided Tango score test $p$-value, Holm-corrected over the 54 tests of each format; bold rows are equivalent. The 95\% intervals are not corrected for multiple testing, so an interval inside $\pm2$\,pp does not imply equivalence after Holm correction.}\label{tab:equivalence}\\
+\toprule
+Format & Task & Model & Perturbation & $\Delta_{\mathrm{acc}}$ & 95\% CI & $n_{\mathrm{disc}}$ & $p_{\mathrm{TOST}}$ & Equiv. \\
+\midrule
+\endfirsthead
+\multicolumn{9}{l}{\emph{Table~\ref{tab:equivalence} continued from previous page}}\\
+\toprule
+Format & Task & Model & Perturbation & $\Delta_{\mathrm{acc}}$ & 95\% CI & $n_{\mathrm{disc}}$ & $p_{\mathrm{TOST}}$ & Equiv. \\
+\midrule
+\endhead
+\midrule
+\multicolumn{9}{r}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+bfloat16 & MNLI & Llama-8B-I & \texttt{lex\_rewrite} & $-0.6$ & $[-2.9, +1.8]$ & 207 & 1.000 & no \\
+bfloat16 & MNLI & Llama-8B-I & \texttt{lex\_typo} & $-17.3$ & $[-20.5, -14.0]$ & 437 & 1.000 & no \\
+bfloat16 & MNLI & Llama-8B-I & \texttt{lex\_lowercase} & $+0.0$ & $[-1.5, +1.5]$ & 86 & 0.187 & no \\
+bfloat16 & MNLI & Llama-8B-I & \texttt{struct\_inst\_first} & $+2.5$ & $[-0.2, +5.2]$ & 270 & 1.000 & no \\
+bfloat16 & MNLI & Llama-8B-I & \texttt{ctx\_role} & $-4.7$ & $[-7.3, -2.1]$ & 256 & 1.000 & no \\
+bfloat16 & MNLI & Llama-8B-I & \texttt{ctx\_irrelevant} & $-2.4$ & $[-4.2, -0.7]$ & 117 & 1.000 & no \\
+bfloat16 & MNLI & Llama-8B-I & \texttt{fmt\_caps} & $-7.4$ & $[-9.9, -5.0]$ & 227 & 1.000 & no \\
+bfloat16 & MNLI & Llama-8B-I & \texttt{fmt\_separators} & $-0.9$ & $[-2.7, +0.8]$ & 115 & 1.000 & no \\
+bfloat16 & MNLI & Llama-8B-I & \texttt{instruction\_rewrite} & $-0.9$ & $[-3.3, +1.4]$ & 205 & 1.000 & no \\
+bfloat16 & MNLI & Gemma-9B-I & \texttt{lex\_rewrite} & $+8.5$ & $[+5.3, +11.7]$ & 390 & 1.000 & no \\
+bfloat16 & MNLI & Gemma-9B-I & \texttt{lex\_typo} & $-1.3$ & $[-3.5, +0.8]$ & 164 & 1.000 & no \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath MNLI} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{lex\_lowercase}} & \textbf{\boldmath $+0.2$} & \textbf{\boldmath $[-0.8, +1.2]$} & \textbf{\boldmath 34} & \textbf{\boldmath 0.022} & \textbf{\boldmath yes} \\
+bfloat16 & MNLI & Gemma-9B-I & \texttt{struct\_inst\_first} & $+14.4$ & $[+11.3, +17.5]$ & 379 & 1.000 & no \\
+bfloat16 & MNLI & Gemma-9B-I & \texttt{ctx\_role} & $-6.8$ & $[-8.7, -5.2]$ & 118 & 1.000 & no \\
+bfloat16 & MNLI & Gemma-9B-I & \texttt{ctx\_irrelevant} & $+1.0$ & $[-0.5, +2.5]$ & 80 & 1.000 & no \\
+bfloat16 & MNLI & Gemma-9B-I & \texttt{fmt\_caps} & $-2.6$ & $[-4.6, -0.7]$ & 141 & 1.000 & no \\
+bfloat16 & MNLI & Gemma-9B-I & \texttt{fmt\_separators} & $-0.3$ & $[-1.7, +1.2]$ & 73 & 0.258 & no \\
+bfloat16 & MNLI & Gemma-9B-I & \texttt{instruction\_rewrite} & $+8.3$ & $[+5.4, +11.2]$ & 323 & 1.000 & no \\
+bfloat16 & MNLI & Qwen-7B-I & \texttt{lex\_rewrite} & $+3.9$ & $[+2.3, +5.6]$ & 105 & 1.000 & no \\
+bfloat16 & MNLI & Qwen-7B-I & \texttt{lex\_typo} & $+1.4$ & $[-0.5, +3.4]$ & 141 & 1.000 & no \\
+bfloat16 & MNLI & Qwen-7B-I & \texttt{lex\_lowercase} & $-0.5$ & $[-1.5, +0.4]$ & 32 & 0.089 & no \\
+bfloat16 & MNLI & Qwen-7B-I & \texttt{struct\_inst\_first} & $+4.8$ & $[+2.9, +6.7]$ & 133 & 1.000 & no \\
+bfloat16 & MNLI & Qwen-7B-I & \texttt{ctx\_role} & $+0.8$ & $[-0.3, +2.0]$ & 44 & 0.619 & no \\
+bfloat16 & MNLI & Qwen-7B-I & \texttt{ctx\_irrelevant} & $-0.6$ & $[-1.5, +0.2]$ & 23 & 0.067 & no \\
+bfloat16 & MNLI & Qwen-7B-I & \texttt{fmt\_caps} & $+0.4$ & $[-1.4, +2.3]$ & 127 & 1.000 & no \\
+bfloat16 & MNLI & Qwen-7B-I & \texttt{fmt\_separators} & $+3.8$ & $[+2.3, +5.3]$ & 81 & 1.000 & no \\
+bfloat16 & MNLI & Qwen-7B-I & \texttt{instruction\_rewrite} & $+5.2$ & $[+3.6, +6.9]$ & 104 & 1.000 & no \\
+bfloat16 & ARC & Llama-8B-I & \texttt{lex\_rewrite} & $-0.7$ & $[-1.9, +0.4]$ & 24 & 0.498 & no \\
+bfloat16 & ARC & Llama-8B-I & \texttt{lex\_typo} & $-2.9$ & $[-4.9, -0.9]$ & 75 & 1.000 & no \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{lex\_lowercase}} & \textbf{\boldmath $+0.3$} & \textbf{\boldmath $[-0.4, +1.2]$} & \textbf{\boldmath 9} & \textbf{\boldmath 0.031} & \textbf{\boldmath yes} \\
+bfloat16 & ARC & Llama-8B-I & \texttt{struct\_inst\_first} & $-1.5$ & $[-3.2, +0.2]$ & 55 & 1.000 & no \\
+bfloat16 & ARC & Llama-8B-I & \texttt{ctx\_role} & $+1.0$ & $[-0.3, +2.4]$ & 33 & 1.000 & no \\
+bfloat16 & ARC & Llama-8B-I & \texttt{ctx\_irrelevant} & $+0.8$ & $[-0.5, +2.2]$ & 31 & 1.000 & no \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{fmt\_caps}} & \textbf{\boldmath $+0.1$} & \textbf{\boldmath $[-0.9, +1.2]$} & \textbf{\boldmath 19} & \textbf{\boldmath 0.040} & \textbf{\boldmath yes} \\
+bfloat16 & ARC & Llama-8B-I & \texttt{fmt\_separators} & $+0.2$ & $[-1.3, +1.8]$ & 42 & 0.342 & no \\
+bfloat16 & ARC & Llama-8B-I & \texttt{instruction\_rewrite} & $+0.5$ & $[-0.7, +1.7]$ & 24 & 0.236 & no \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{lex\_rewrite}} & \textbf{\boldmath $+0.3$} & \textbf{\boldmath $[-0.5, +1.2]$} & \textbf{\boldmath 11} & \textbf{\boldmath 0.040} & \textbf{\boldmath yes} \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{lex\_typo}} & \textbf{\boldmath $+0.1$} & \textbf{\boldmath $[-0.7, +1.0]$} & \textbf{\boldmath 11} & \textbf{\boldmath 0.014} & \textbf{\boldmath yes} \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{lex\_lowercase}} & \textbf{\boldmath $+0.1$} & \textbf{\boldmath $[-0.3, +0.6]$} & \textbf{\boldmath 1} & \textbf{\boldmath 0.002} & \textbf{\boldmath yes} \\
+bfloat16 & ARC & Gemma-9B-I & \texttt{struct\_inst\_first} & $+0.5$ & $[-0.5, +1.5]$ & 16 & 0.115 & no \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{ctx\_role}} & \textbf{\boldmath $+0.1$} & \textbf{\boldmath $[-0.7, +1.0]$} & \textbf{\boldmath 11} & \textbf{\boldmath 0.014} & \textbf{\boldmath yes} \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{ctx\_irrelevant}} & \textbf{\boldmath $+0.3$} & \textbf{\boldmath $[-0.4, +1.2]$} & \textbf{\boldmath 9} & \textbf{\boldmath 0.031} & \textbf{\boldmath yes} \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{fmt\_caps}} & \textbf{\boldmath $+0.1$} & \textbf{\boldmath $[-0.4, +0.7]$} & \textbf{\boldmath 3} & \textbf{\boldmath 0.003} & \textbf{\boldmath yes} \\
+bfloat16 & ARC & Gemma-9B-I & \texttt{fmt\_separators} & $+0.5$ & $[-0.5, +1.5]$ & 18 & 0.140 & no \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{instruction\_rewrite}} & \textbf{\boldmath $+0.1$} & \textbf{\boldmath $[-0.7, +0.9]$} & \textbf{\boldmath 9} & \textbf{\boldmath 0.010} & \textbf{\boldmath yes} \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{lex\_rewrite}} & \textbf{\boldmath $+0.3$} & \textbf{\boldmath $[-0.4, +1.2]$} & \textbf{\boldmath 9} & \textbf{\boldmath 0.031} & \textbf{\boldmath yes} \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{lex\_typo}} & \textbf{\boldmath $+0.1$} & \textbf{\boldmath $[-0.7, +0.9]$} & \textbf{\boldmath 9} & \textbf{\boldmath 0.010} & \textbf{\boldmath yes} \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{lex\_lowercase}} & \textbf{\boldmath $-0.1$} & \textbf{\boldmath $[-0.7, +0.4]$} & \textbf{\boldmath 3} & \textbf{\boldmath 0.003} & \textbf{\boldmath yes} \\
+bfloat16 & ARC & Qwen-7B-I & \texttt{struct\_inst\_first} & $+0.1$ & $[-1.1, +1.3]$ & 25 & 0.074 & no \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{ctx\_role}} & \textbf{\boldmath $+0.5$} & \textbf{\boldmath $[-0.2, +1.3]$} & \textbf{\boldmath 8} & \textbf{\boldmath 0.044} & \textbf{\boldmath yes} \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{ctx\_irrelevant}} & \textbf{\boldmath $+0.1$} & \textbf{\boldmath $[-0.5, +0.8]$} & \textbf{\boldmath 5} & \textbf{\boldmath 0.005} & \textbf{\boldmath yes} \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{fmt\_caps}} & \textbf{\boldmath $-0.2$} & \textbf{\boldmath $[-1.0, +0.5]$} & \textbf{\boldmath 8} & \textbf{\boldmath 0.015} & \textbf{\boldmath yes} \\
+bfloat16 & ARC & Qwen-7B-I & \texttt{fmt\_separators} & $+0.2$ & $[-0.8, +1.3]$ & 20 & 0.071 & no \\
+\textbf{\boldmath bfloat16} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{instruction\_rewrite}} & \textbf{\boldmath $+0.1$} & \textbf{\boldmath $[-0.6, +0.9]$} & \textbf{\boldmath 7} & \textbf{\boldmath 0.007} & \textbf{\boldmath yes} \\
+NF4 & MNLI & Llama-8B-I & \texttt{lex\_rewrite} & $+15.8$ & $[+12.8, +18.9]$ & 378 & 1.000 & no \\
+NF4 & MNLI & Llama-8B-I & \texttt{lex\_typo} & $-0.9$ & $[-3.9, +2.0]$ & 325 & 1.000 & no \\
+NF4 & MNLI & Llama-8B-I & \texttt{lex\_lowercase} & $+5.0$ & $[+3.6, +6.6]$ & 84 & 1.000 & no \\
+NF4 & MNLI & Llama-8B-I & \texttt{struct\_inst\_first} & $+12.6$ & $[+9.8, +15.4]$ & 321 & 1.000 & no \\
+NF4 & MNLI & Llama-8B-I & \texttt{ctx\_role} & $+2.3$ & $[-0.1, +4.8]$ & 226 & 1.000 & no \\
+NF4 & MNLI & Llama-8B-I & \texttt{ctx\_irrelevant} & $-1.2$ & $[-2.5, +0.1]$ & 64 & 1.000 & no \\
+NF4 & MNLI & Llama-8B-I & \texttt{fmt\_caps} & $-5.9$ & $[-7.6, -4.4]$ & 97 & 1.000 & no \\
+NF4 & MNLI & Llama-8B-I & \texttt{fmt\_separators} & $+6.1$ & $[+4.4, +7.9]$ & 119 & 1.000 & no \\
+NF4 & MNLI & Llama-8B-I & \texttt{instruction\_rewrite} & $+16.3$ & $[+13.3, +19.4]$ & 376 & 1.000 & no \\
+NF4 & MNLI & Gemma-9B-I & \texttt{lex\_rewrite} & $+5.8$ & $[+2.8, +8.9]$ & 356 & 1.000 & no \\
+NF4 & MNLI & Gemma-9B-I & \texttt{lex\_typo} & $-2.0$ & $[-4.1, +0.1]$ & 168 & 1.000 & no \\
+NF4 & MNLI & Gemma-9B-I & \texttt{lex\_lowercase} & $+0.7$ & $[-0.4, +1.8]$ & 44 & 0.396 & no \\
+NF4 & MNLI & Gemma-9B-I & \texttt{struct\_inst\_first} & $+14.3$ & $[+11.2, +17.3]$ & 381 & 1.000 & no \\
+NF4 & MNLI & Gemma-9B-I & \texttt{ctx\_role} & $-7.2$ & $[-9.2, -5.3]$ & 148 & 1.000 & no \\
+NF4 & MNLI & Gemma-9B-I & \texttt{ctx\_irrelevant} & $+0.7$ & $[-0.9, +2.2]$ & 88 & 1.000 & no \\
+NF4 & MNLI & Gemma-9B-I & \texttt{fmt\_caps} & $-2.8$ & $[-4.9, -0.8]$ & 152 & 1.000 & no \\
+NF4 & MNLI & Gemma-9B-I & \texttt{fmt\_separators} & $+1.3$ & $[-0.2, +2.8]$ & 83 & 1.000 & no \\
+NF4 & MNLI & Gemma-9B-I & \texttt{instruction\_rewrite} & $+7.1$ & $[+4.3, +9.9]$ & 299 & 1.000 & no \\
+NF4 & MNLI & Qwen-7B-I & \texttt{lex\_rewrite} & $+3.8$ & $[+2.0, +5.6]$ & 117 & 1.000 & no \\
+NF4 & MNLI & Qwen-7B-I & \texttt{lex\_typo} & $+1.3$ & $[-0.9, +3.6]$ & 186 & 1.000 & no \\
+\textbf{\boldmath NF4} & \textbf{\boldmath MNLI} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{lex\_lowercase}} & \textbf{\boldmath $+0.2$} & \textbf{\boldmath $[-0.5, +0.9]$} & \textbf{\boldmath 16} & \textbf{\boldmath 0.002} & \textbf{\boldmath yes} \\
+NF4 & MNLI & Qwen-7B-I & \texttt{struct\_inst\_first} & $+3.3$ & $[+1.5, +5.1]$ & 117 & 1.000 & no \\
+NF4 & MNLI & Qwen-7B-I & \texttt{ctx\_role} & $+0.8$ & $[-0.5, +2.2]$ & 68 & 1.000 & no \\
+NF4 & MNLI & Qwen-7B-I & \texttt{ctx\_irrelevant} & $-1.4$ & $[-2.5, -0.5]$ & 35 & 1.000 & no \\
+NF4 & MNLI & Qwen-7B-I & \texttt{fmt\_caps} & $+1.7$ & $[+0.4, +3.0]$ & 64 & 1.000 & no \\
+NF4 & MNLI & Qwen-7B-I & \texttt{fmt\_separators} & $+1.9$ & $[+0.4, +3.5]$ & 85 & 1.000 & no \\
+NF4 & MNLI & Qwen-7B-I & \texttt{instruction\_rewrite} & $+5.3$ & $[+3.6, +7.1]$ & 115 & 1.000 & no \\
+NF4 & ARC & Llama-8B-I & \texttt{lex\_rewrite} & $-0.1$ & $[-1.7, +1.4]$ & 43 & 0.305 & no \\
+NF4 & ARC & Llama-8B-I & \texttt{lex\_typo} & $-4.7$ & $[-7.0, -2.5]$ & 97 & 1.000 & no \\
+NF4 & ARC & Llama-8B-I & \texttt{lex\_lowercase} & $+0.5$ & $[-0.5, +1.5]$ & 18 & 0.167 & no \\
+NF4 & ARC & Llama-8B-I & \texttt{struct\_inst\_first} & $-0.7$ & $[-2.5, +1.1]$ & 62 & 1.000 & no \\
+NF4 & ARC & Llama-8B-I & \texttt{ctx\_role} & $-0.6$ & $[-2.1, +0.9]$ & 39 & 0.914 & no \\
+NF4 & ARC & Llama-8B-I & \texttt{ctx\_irrelevant} & $-0.3$ & $[-1.6, +0.9]$ & 29 & 0.276 & no \\
+NF4 & ARC & Llama-8B-I & \texttt{fmt\_caps} & $+0.9$ & $[-0.5, +2.4]$ & 36 & 1.000 & no \\
+NF4 & ARC & Llama-8B-I & \texttt{fmt\_separators} & $-2.5$ & $[-4.4, -0.7]$ & 64 & 1.000 & no \\
+NF4 & ARC & Llama-8B-I & \texttt{instruction\_rewrite} & $+1.5$ & $[+0.1, +3.0]$ & 39 & 1.000 & no \\
+NF4 & ARC & Gemma-9B-I & \texttt{lex\_rewrite} & $-0.5$ & $[-1.3, +0.3]$ & 10 & 0.066 & no \\
+NF4 & ARC & Gemma-9B-I & \texttt{lex\_typo} & $-0.8$ & $[-1.7, -0.1]$ & 11 & 0.307 & no \\
+\textbf{\boldmath NF4} & \textbf{\boldmath ARC} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{lex\_lowercase}} & \textbf{\boldmath $+0.1$} & \textbf{\boldmath $[-0.3, +0.6]$} & \textbf{\boldmath 1} & \textbf{\boldmath 0.002} & \textbf{\boldmath yes} \\
+NF4 & ARC & Gemma-9B-I & \texttt{struct\_inst\_first} & $-0.5$ & $[-1.5, +0.5]$ & 18 & 0.167 & no \\
+NF4 & ARC & Gemma-9B-I & \texttt{ctx\_role} & $-0.5$ & $[-1.3, +0.2]$ & 8 & 0.051 & no \\
+\textbf{\boldmath NF4} & \textbf{\boldmath ARC} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{ctx\_irrelevant}} & \textbf{\boldmath $-0.2$} & \textbf{\boldmath $[-1.1, +0.6]$} & \textbf{\boldmath 10} & \textbf{\boldmath 0.022} & \textbf{\boldmath yes} \\
+\textbf{\boldmath NF4} & \textbf{\boldmath ARC} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{fmt\_caps}} & \textbf{\boldmath $-0.2$} & \textbf{\boldmath $[-0.9, +0.3]$} & \textbf{\boldmath 4} & \textbf{\boldmath 0.007} & \textbf{\boldmath yes} \\
+NF4 & ARC & Gemma-9B-I & \texttt{fmt\_separators} & $-0.3$ & $[-1.4, +0.6]$ & 17 & 0.093 & no \\
+NF4 & ARC & Gemma-9B-I & \texttt{instruction\_rewrite} & $-0.6$ & $[-1.5, +0.2]$ & 11 & 0.125 & no \\
+\textbf{\boldmath NF4} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{lex\_rewrite}} & \textbf{\boldmath $+0.0$} & \textbf{\boldmath $[-0.6, +0.6]$} & \textbf{\boldmath 4} & \textbf{\boldmath 0.002} & \textbf{\boldmath yes} \\
+\textbf{\boldmath NF4} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{lex\_typo}} & \textbf{\boldmath $+0.3$} & \textbf{\boldmath $[-0.5, +1.2]$} & \textbf{\boldmath 11} & \textbf{\boldmath 0.045} & \textbf{\boldmath yes} \\
+\textbf{\boldmath NF4} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{lex\_lowercase}} & \textbf{\boldmath $+0.3$} & \textbf{\boldmath $[-0.1, +1.0]$} & \textbf{\boldmath 3} & \textbf{\boldmath 0.012} & \textbf{\boldmath yes} \\
+NF4 & ARC & Qwen-7B-I & \texttt{struct\_inst\_first} & $+0.5$ & $[-0.7, +1.7]$ & 24 & 0.276 & no \\
+\textbf{\boldmath NF4} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{ctx\_role}} & \textbf{\boldmath $+0.3$} & \textbf{\boldmath $[-0.4, +1.2]$} & \textbf{\boldmath 9} & \textbf{\boldmath 0.034} & \textbf{\boldmath yes} \\
+\textbf{\boldmath NF4} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{ctx\_irrelevant}} & \textbf{\boldmath $+0.3$} & \textbf{\boldmath $[-0.2, +1.1]$} & \textbf{\boldmath 5} & \textbf{\boldmath 0.017} & \textbf{\boldmath yes} \\
+NF4 & ARC & Qwen-7B-I & \texttt{fmt\_caps} & $+0.5$ & $[-0.2, +1.3]$ & 8 & 0.051 & no \\
+NF4 & ARC & Qwen-7B-I & \texttt{fmt\_separators} & $+0.1$ & $[-1.0, +1.3]$ & 23 & 0.069 & no \\
+\textbf{\boldmath NF4} & \textbf{\boldmath ARC} & \textbf{\boldmath Qwen-7B-I} & \textbf{\boldmath \texttt{instruction\_rewrite}} & \textbf{\boldmath $+0.3$} & \textbf{\boldmath $[-0.2, +1.1]$} & \textbf{\boldmath 5} & \textbf{\boldmath 0.017} & \textbf{\boldmath yes} \\
+\end{longtable}
+}

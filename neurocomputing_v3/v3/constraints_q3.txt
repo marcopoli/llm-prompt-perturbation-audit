@@ -1,0 +1,8 @@
+accelerate==1.15.0
+bitsandbytes==0.50.2
+huggingface-hub==1.33.0
+safetensors==0.8.0
+tokenizers==0.23.3
+torch==2.8.0+cu129
+transformers==5.18.0
+torchao==0.16.0

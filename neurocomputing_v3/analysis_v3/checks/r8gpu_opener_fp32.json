@@ -1,0 +1,33 @@
+{
+ "llama32-3b-it": {
+  "rows": 456,
+  "openers": [
+   " ("
+  ],
+  "max_abs_diff": 0.00014118274379804063,
+  "median_abs_diff": 7.629393078634195e-06,
+  "n_labels": 1596,
+  "argmax_agree": 1.0
+ },
+ "qwen25-3b-it": {
+  "rows": 456,
+  "openers": [
+   " ("
+  ],
+  "max_abs_diff": 0.00027847290035154515,
+  "median_abs_diff": 1.9073486369869386e-05,
+  "n_labels": 1596,
+  "argmax_agree": 1.0
+ },
+ "gemma2-2b-it": {
+  "rows": 456,
+  "openers": [
+   " (",
+   "("
+  ],
+  "max_abs_diff": 0.00014567274196863877,
+  "median_abs_diff": 6.675797012800633e-06,
+  "n_labels": 1596,
+  "argmax_agree": 1.0
+ }
+}

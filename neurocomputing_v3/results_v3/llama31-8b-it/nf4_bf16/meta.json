@@ -1,0 +1,217 @@
+{
+ "hf": "unsloth/Meta-Llama-3.1-8B-Instruct",
+ "revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+ "type": "instruct",
+ "fmt": "nf4_bf16",
+ "mode": "std",
+ "attn": "sdpa",
+ "skip": "",
+ "torch": "2.8.0+cu129",
+ "cuda": "12.9",
+ "transformers": "5.18.0",
+ "accelerate": "1.15.0",
+ "bitsandbytes": "0.50.2",
+ "gpu": "NVIDIA GB10",
+ "python": "3.12.15",
+ "variants": {
+  "A": [
+   [
+    "bare",
+    [
+     "A"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " A"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(A"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "A"
+    ]
+   ]
+  ],
+  "B": [
+   [
+    "bare",
+    [
+     "B"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " B"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(B"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "B"
+    ]
+   ]
+  ],
+  "C": [
+   [
+    "bare",
+    [
+     "C"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " C"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(C"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "C"
+    ]
+   ]
+  ],
+  "D": [
+   [
+    "bare",
+    [
+     "D"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " D"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(D"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "D"
+    ]
+   ]
+  ],
+  "E": [
+   [
+    "bare",
+    [
+     "E"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " E"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(E"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "E"
+    ]
+   ]
+  ],
+  "F": [
+   [
+    "bare",
+    [
+     "F"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " F"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(F"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "F"
+    ]
+   ]
+  ]
+ },
+ "dropped": [],
+ "openers": [
+  " ("
+ ],
+ "last_hidden_normed": true,
+ "lens_err": 0.08762741088867188,
+ "has_system_role": true,
+ "args": {
+  "key": "llama31-8b-it",
+  "hf": "",
+  "fmt": "nf4_bf16",
+  "mode": "std",
+  "skip": "",
+  "partial": "",
+  "tag": "",
+  "tasks": "mnli",
+  "sets": "rep",
+  "conds": "orig",
+  "conds_rep": "orig",
+  "limit": 0,
+  "tokens": 24000,
+  "check": 0,
+  "no_hidden": false,
+  "no_lens": false,
+  "no_cf": false,
+  "noise_sets": "disc",
+  "items": ""
+ },
+ "base_scoring": null,
+ "quantized_linear": 224,
+ "linear_classes": [
+  "Linear",
+  "Linear4bit"
+ ],
+ "gptqmodel": null,
+ "started": "2026-12-10 08:53:36",
+ "skip_resolved": null
+}

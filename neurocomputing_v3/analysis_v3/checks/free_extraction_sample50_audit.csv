@@ -1,0 +1,51 @@
+no,model,fmt,task,cond,idx,extracted,stated,equal,sentence
+1,llama31-8b-it,nf4,mnli,lex_typo,126,A,A,1,"Therefore, the correct answer is A for entailment."
+2,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,194,C,C,1,"**Therefore, the answer is (C).**"
+3,gemma2-9b-it,nf4,arc,lex_rewrite,216,B,B,1,**Answer: (B)**
+4,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,3,E,E,1,**Answer:** E
+5,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,29,D,D,1,"Therefore, the correct answer is **(D) 02/16/2010**."
+6,llama31-8b-it,nf4,bbh_date,lex_typo,179,A,A,1,The correct answer is (A) 04/01/2008.
+7,llama31-8b-it,nf4,bbh_date,instruction_rewrite,100,C,C,1,The correct option is (C).
+8,llama31-8b-it,nf4,bbh_date,instruction_rewrite,36,A,A,1,The correct option is (A).
+9,gemma2-9b-it,nf4,bbh_date,lex_typo,133,F,F,1,**Answer:** F
+10,llama31-8b-it,nf4,bbh_date,fmt_caps,161,A,A,1,The correct answer is (A).
+11,gemma2-9b-it,bf16,bbh_date,instruction_rewrite,210,B,B,1,**Answer: B**
+12,gemma2-9b-it,bf16,bbh_date,instruction_rewrite,170,C,C,1,**Answer:** C
+13,llama31-8b-it,nf4,mnli,instruction_rewrite,165,A,A,1,The relation between the premise and the hypothesis is A for entailment.
+14,llama31-8b-it,bf16,bbh_date,instruction_rewrite,246,D,D,1,The correct option is (D).
+15,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,72,F,F,1,**Answer:** F
+16,gemma2-9b-it,bf16,bbh_date,instruction_rewrite,229,A,A,1,**Answer: A**
+17,gemma2-9b-it,bf16,bbh_date,instruction_rewrite,11,B,B,1,"**Therefore, the answer is (B).**"
+18,gemma2-9b-it,bf16,bbh_date,instruction_rewrite,134,C,C,1,**Answer:** C
+19,gemma2-9b-it,nf4,arc,lex_rewrite,2,A,A,1,**The Correct Answer:**
+20,llama31-8b-it,bf16,mnli,lex_typo,164,B,B,1,"The premise ""Why isn't a lookalike good enough for them?"" is neutral to the hypothesis."
+21,gemma2-9b-it,bf16,bbh_date,instruction_rewrite,118,F,F,1,The correct answer is **(F)**.
+22,llama31-8b-it,bf16,bbh_date,instruction_rewrite,222,A,A,1,The correct option is (A).
+23,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,5,A,A,1,The answer is **(A) 08/16/2009**.
+24,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,210,B,B,1,**Answer: B**
+25,llama31-8b-it,nf4,bbh_date,lex_typo,135,B,B,1,The correct answer is B.
+26,llama31-8b-it,nf4,bbh_date,instruction_rewrite,139,E,E,1,The correct option is (E).
+27,llama31-8b-it,nf4,bbh_date,lex_typo,47,E,E,1,The correct answer is E.
+28,llama31-8b-it,nf4,bbh_date,instruction_rewrite,135,B,B,1,The correct option is (B).
+29,llama31-8b-it,nf4,bbh_date,instruction_rewrite,2,C,C,1,The correct option is (C).
+30,llama31-8b-it,bf16,bbh_date,lex_typo,110,A,A,1,"So, the correct answer is (A) 01/13/2020"
+31,gemma2-9b-it,nf4,arc,lex_rewrite,74,A,A,1,**Answer:** A
+32,llama31-8b-it,nf4,bbh_date,lex_typo,225,E,E,1,"So, the correct answer is E) 10/08/1924."
+33,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,134,C,C,1,"**Therefore, the correct answer is (C).**"
+34,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,104,B,B,1,**Answer:**  (B)
+35,llama31-8b-it,nf4,mnli,instruction_rewrite,91,A,A,1,"The premise provides specific information about the time required to reach each of the three Carbet falls, implying that the paths to each fall are of different lengths. The hypothesis, however, claim"
+36,llama31-8b-it,nf4,bbh_date,lex_typo,134,C,C,1,The correct answer is C.
+37,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,77,A,A,1,* **The correct answer is (A) 06/27/2002**
+38,gemma2-9b-it,bf16,bbh_date,instruction_rewrite,150,A,A,1,**Answer:** A
+39,llama31-8b-it,nf4,bbh_date,instruction_rewrite,93,C,C,1,The correct option is (C).
+40,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,133,F,F,1,**Answer:** F
+41,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,184,D,D,1,**Answer:** D
+42,llama31-8b-it,nf4,bbh_date,instruction_rewrite,98,B,B,1,The correct option is (B).
+43,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,237,A,A,1,**Answer:** A
+44,gemma2-9b-it,bf16,bbh_date,instruction_rewrite,85,C,C,1,**Answer:** C
+45,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,40,B,B,1,**Answer: B**
+46,gemma2-9b-it,nf4,bbh_date,lex_typo,121,B,B,1,**Answer:** B
+47,gemma2-9b-it,bf16,bbh_date,instruction_rewrite,173,D,D,1,The answer is **(D) 02/11/2010**.
+48,llama31-8b-it,nf4,bbh_date,lex_typo,76,A,none,0,"Considering the options provided, the closest answer would be 09/06/2019, but this is not the correct answer."
+49,llama31-8b-it,nf4,bbh_date,instruction_rewrite,47,E,E,1,"So, the correct option is (E)."
+50,gemma2-9b-it,nf4,bbh_date,instruction_rewrite,58,F,F,1,**Answer:** F

@@ -1,0 +1,144 @@
+{
+ "hf": "microsoft/Phi-3.5-mini-instruct",
+ "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+ "type": "instruct",
+ "fmt": "bf16",
+ "mode": "std",
+ "attn": "sdpa",
+ "skip": "",
+ "torch": "2.8.0+cu129",
+ "cuda": "12.9",
+ "transformers": "5.18.0",
+ "accelerate": "1.15.0",
+ "bitsandbytes": "0.50.2",
+ "gpu": "NVIDIA GB10",
+ "python": "3.12.15",
+ "variants": {
+  "A": [
+   [
+    "bare",
+    [
+     "A"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "A"
+    ]
+   ]
+  ],
+  "B": [
+   [
+    "bare",
+    [
+     "B"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "B"
+    ]
+   ]
+  ],
+  "C": [
+   [
+    "bare",
+    [
+     "C"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "C"
+    ]
+   ]
+  ],
+  "D": [
+   [
+    "bare",
+    [
+     "D"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "D"
+    ]
+   ]
+  ],
+  "E": [
+   [
+    "bare",
+    [
+     "E"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "E"
+    ]
+   ]
+  ],
+  "F": [
+   [
+    "bare",
+    [
+     "F"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "F"
+    ]
+   ]
+  ]
+ },
+ "dropped": [],
+ "openers": [
+  "("
+ ],
+ "last_hidden_normed": true,
+ "lens_err": 0.2515430450439453,
+ "has_system_role": true,
+ "args": {
+  "key": "phi35-mini-it",
+  "hf": "",
+  "fmt": "bf16",
+  "mode": "std",
+  "skip": "",
+  "partial": "",
+  "tag": "",
+  "tasks": "mnli,bbh_date,arc",
+  "sets": "disc",
+  "conds": "orig",
+  "conds_rep": "orig",
+  "limit": 0,
+  "tokens": 24000,
+  "check": 0,
+  "no_hidden": false,
+  "no_lens": false,
+  "no_cf": false,
+  "noise_sets": "disc",
+  "items": ""
+ },
+ "base_scoring": null,
+ "quantized_linear": 0,
+ "linear_classes": [
+  "Linear"
+ ],
+ "gptqmodel": null,
+ "started": "2026-12-09 14:19:34",
+ "skip_resolved": null
+}

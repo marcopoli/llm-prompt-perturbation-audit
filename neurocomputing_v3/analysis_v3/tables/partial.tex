@@ -1,0 +1,41 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize\setlength{\tabcolsep}{2.4pt}
+\caption{Partial quantization on MultiNLI (Section~\ref{subsec4.7}; settings in \ref{secA3a}), 1{,}500 items (discovery and replication items pooled). Every configuration computes in bfloat16 except the last column, NF4 in all layers with float16 compute (the NF4 format of the main experiment). Layer ranges count the decoder layers from the input. Baseline accuracy and share of the most frequent bfloat16 baseline label in \%; bold: differs from bfloat16 (exact McNemar test, Holm over the eight configurations of a model, separately for accuracy and share). Changed answers: baseline predictions that differ from bfloat16. Lower rows: paired accuracy change (pp) of the nine perturbations; bold: $p_{\mathrm{Holm}}<0.05$ (exact McNemar test, Holm over the nine perturbations of a configuration).}\label{tab:partial}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{NF4 weights in layers} & \multicolumn{4}{c}{NF4 weights in} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+ & bfloat16 & 1--8 & 9--16 & 17--24 & 25--32 & attention & MLP & all & all, float16 \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Llama 3.1 8B Instruct}} \\
+Baseline accuracy & 64.0 & \textbf{\boldmath 59.7} & \textbf{\boldmath 55.7} & 62.9 & 63.9 & \textbf{\boldmath 55.5} & \textbf{\boldmath 60.5} & \textbf{\boldmath 44.1} & \textbf{\boldmath 43.8} \\
+Share of A (entailment) & 45.0 & \textbf{\boldmath 62.8} & \textbf{\boldmath 60.4} & \textbf{\boldmath 48.9} & \textbf{\boldmath 42.7} & \textbf{\boldmath 70.0} & \textbf{\boldmath 57.2} & \textbf{\boldmath 86.1} & \textbf{\boldmath 86.2} \\
+Changed answers & -- & 316 & 324 & 74 & 51 & 399 & 264 & 645 & 645 \\
+\cmidrule(lr){2-10}
+\texttt{lex\_rewrite} & $-0.5$ & \textbf{\boldmath $+2.9$} & \textbf{\boldmath $+4.8$} & $+0.5$ & $-0.5$ & \textbf{\boldmath $+3.9$} & $-0.1$ & \textbf{\boldmath $+16.3$} & \textbf{\boldmath $+16.4$} \\
+\texttt{lex\_typo} & \textbf{\boldmath $-16.8$} & \textbf{\boldmath $-14.0$} & \textbf{\boldmath $-12.6$} & \textbf{\boldmath $-16.3$} & \textbf{\boldmath $-15.3$} & \textbf{\boldmath $-14.5$} & \textbf{\boldmath $-14.1$} & $-1.7$ & $-1.3$ \\
+\texttt{lex\_lowercase} & $+0.1$ & \textbf{\boldmath $+2.3$} & \textbf{\boldmath $+4.0$} & $+0.4$ & $+0.2$ & $+1.1$ & $+1.5$ & \textbf{\boldmath $+4.2$} & \textbf{\boldmath $+5.1$} \\
+\texttt{struct\_inst\_first} & $+2.9$ & \textbf{\boldmath $+6.1$} & \textbf{\boldmath $+5.7$} & \textbf{\boldmath $+3.9$} & $+2.6$ & \textbf{\boldmath $+8.0$} & $+3.0$ & \textbf{\boldmath $+12.1$} & \textbf{\boldmath $+12.7$} \\
+\texttt{ctx\_role} & \textbf{\boldmath $-4.8$} & $-2.8$ & \textbf{\boldmath $-6.5$} & $-2.5$ & \textbf{\boldmath $-4.1$} & \textbf{\boldmath $-6.1$} & $-2.1$ & $+1.8$ & $+2.0$ \\
+\texttt{ctx\_irrelevant} & \textbf{\boldmath $-2.7$} & \textbf{\boldmath $-3.5$} & $-1.3$ & $-1.8$ & \textbf{\boldmath $-2.2$} & \textbf{\boldmath $-3.1$} & $-1.7$ & $-1.1$ & $-0.8$ \\
+\texttt{fmt\_caps} & \textbf{\boldmath $-6.7$} & \textbf{\boldmath $-5.3$} & \textbf{\boldmath $-10.1$} & \textbf{\boldmath $-5.1$} & \textbf{\boldmath $-5.3$} & \textbf{\boldmath $-13.7$} & \textbf{\boldmath $-5.3$} & \textbf{\boldmath $-5.9$} & \textbf{\boldmath $-5.7$} \\
+\texttt{fmt\_separators} & $-1.3$ & $+0.7$ & \textbf{\boldmath $+3.2$} & $-0.1$ & $-1.7$ & $-0.7$ & $-0.7$ & \textbf{\boldmath $+6.0$} & \textbf{\boldmath $+6.4$} \\
+\texttt{instruction\_rewrite} & $-1.1$ & $+2.5$ & \textbf{\boldmath $+4.3$} & $-0.5$ & $-1.1$ & \textbf{\boldmath $+2.7$} & $-0.2$ & \textbf{\boldmath $+15.8$} & \textbf{\boldmath $+16.3$} \\
+\midrule \multicolumn{10}{@{}l}{\emph{OLMo 2 7B Instruct}} \\
+Baseline accuracy & 51.2 & \textbf{\boldmath 54.7} & \textbf{\boldmath 56.1} & \textbf{\boldmath 56.7} & \textbf{\boldmath 52.3} & 50.6 & \textbf{\boldmath 62.9} & \textbf{\boldmath 65.5} & \textbf{\boldmath 65.7} \\
+Share of B (neutral) & 77.9 & \textbf{\boldmath 74.3} & \textbf{\boldmath 72.7} & \textbf{\boldmath 71.8} & \textbf{\boldmath 76.5} & 79.1 & \textbf{\boldmath 61.7} & \textbf{\boldmath 59.0} & \textbf{\boldmath 59.3} \\
+Changed answers & -- & 102 & 152 & 156 & 33 & 86 & 281 & 330 & 328 \\
+\cmidrule(lr){2-10}
+\texttt{lex\_rewrite} & \textbf{\boldmath $+24.2$} & \textbf{\boldmath $+23.6$} & \textbf{\boldmath $+14.7$} & \textbf{\boldmath $+19.9$} & \textbf{\boldmath $+22.6$} & \textbf{\boldmath $+25.4$} & \textbf{\boldmath $+10.7$} & \textbf{\boldmath $+9.5$} & \textbf{\boldmath $+9.1$} \\
+\texttt{lex\_typo} & \textbf{\boldmath $+12.7$} & \textbf{\boldmath $+9.3$} & \textbf{\boldmath $+6.0$} & \textbf{\boldmath $+11.0$} & \textbf{\boldmath $+11.3$} & \textbf{\boldmath $+18.2$} & $-2.6$ & $-1.7$ & $-1.7$ \\
+\texttt{lex\_lowercase} & \textbf{\boldmath $+3.0$} & \textbf{\boldmath $+5.0$} & $+1.4$ & \textbf{\boldmath $+3.3$} & \textbf{\boldmath $+2.7$} & \textbf{\boldmath $+4.9$} & \textbf{\boldmath $+2.1$} & \textbf{\boldmath $+2.7$} & \textbf{\boldmath $+2.1$} \\
+\texttt{struct\_inst\_first} & \textbf{\boldmath $+19.8$} & \textbf{\boldmath $+18.1$} & \textbf{\boldmath $+8.2$} & \textbf{\boldmath $+16.2$} & \textbf{\boldmath $+17.8$} & \textbf{\boldmath $+16.2$} & \textbf{\boldmath $+6.7$} & $+1.5$ & $+1.5$ \\
+\texttt{ctx\_role} & \textbf{\boldmath $+12.9$} & \textbf{\boldmath $+13.5$} & \textbf{\boldmath $+12.2$} & \textbf{\boldmath $+10.3$} & \textbf{\boldmath $+11.9$} & \textbf{\boldmath $+12.1$} & \textbf{\boldmath $+9.8$} & \textbf{\boldmath $+7.9$} & \textbf{\boldmath $+7.6$} \\
+\texttt{ctx\_irrelevant} & $+0.3$ & \textbf{\boldmath $+4.5$} & \textbf{\boldmath $+3.0$} & \textbf{\boldmath $-2.0$} & $-0.9$ & \textbf{\boldmath $+2.5$} & \textbf{\boldmath $+2.6$} & $-0.1$ & $-0.2$ \\
+\texttt{fmt\_caps} & \textbf{\boldmath $+17.5$} & \textbf{\boldmath $+13.9$} & \textbf{\boldmath $+14.3$} & \textbf{\boldmath $+17.3$} & \textbf{\boldmath $+16.8$} & \textbf{\boldmath $+19.8$} & \textbf{\boldmath $+7.5$} & \textbf{\boldmath $+8.1$} & \textbf{\boldmath $+7.5$} \\
+\texttt{fmt\_separators} & \textbf{\boldmath $+10.2$} & \textbf{\boldmath $+11.0$} & \textbf{\boldmath $+7.4$} & \textbf{\boldmath $+10.2$} & \textbf{\boldmath $+9.1$} & \textbf{\boldmath $+14.1$} & \textbf{\boldmath $+3.3$} & \textbf{\boldmath $+4.5$} & \textbf{\boldmath $+4.3$} \\
+\texttt{instruction\_rewrite} & \textbf{\boldmath $+25.7$} & \textbf{\boldmath $+24.3$} & \textbf{\boldmath $+14.7$} & \textbf{\boldmath $+21.7$} & \textbf{\boldmath $+23.7$} & \textbf{\boldmath $+26.4$} & \textbf{\boldmath $+12.1$} & \textbf{\boldmath $+10.1$} & \textbf{\boldmath $+9.8$} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,55 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Free-form generation, core instruction models, discovery items (Sections~\ref{subsec3.4} and~\ref{subsec4.9}). Agreement: share of the answers (all ten conditions) whose label equals the constrained prediction; no label: share without a label (counted as wrong); solution first: share with the label after at least 40 characters. Baseline accuracy in \%; perturbation rows: paired accuracy changes in pp. Bold: $p_{\mathrm{Holm}}<0.05$ (exact McNemar test, Holm over the 27 tests of a model and format; Holm over the 81 tests of a format gives the same set). $^{\ast}$: $p_{\mathrm{Holm}}<0.05$ for the constrained predictions (Tables~\ref{tab:cells_bf16} and~\ref{tab:cells_nf4}).}\label{tab:free}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Llama 3.1 8B} & \multicolumn{2}{c}{Gemma 2 9B} & \multicolumn{2}{c}{Qwen 2.5 7B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & bfloat16 & NF4 & bfloat16 & NF4 & bfloat16 & NF4 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{MultiNLI (300 items)}} \\
+Agreement (\%) & 97.4 & 99.3 & 99.4 & 99.9 & 99.4 & 99.6 \\
+No label (\%) & 0.0 & 0.0 & 0.0 & 0.0 & 0.1 & 0.2 \\
+Solution first (\%) & 0.2 & 0.7 & 0.0 & 0.0 & 0.0 & 0.0 \\
+Baseline accuracy & 65.3 & 44.3 & 58.0 & 58.3 & 81.3 & 80.3 \\
+\texttt{lex\_rewrite} & $+0.7$ & \textbf{\boldmath $+19.3^{\ast}$} & $+4.0$ & $+1.7$ & $+4.3$ & $+4.3$ \\
+\texttt{lex\_typo} & \textbf{\boldmath $-15.3^{\ast}$} & $-3.0$ & $-0.7$ & $-3.3$ & $+4.7$ & $+1.3$ \\
+\texttt{lex\_lowercase} & $-0.3$ & \textbf{\boldmath $+5.7^{\ast}$} & $+1.3$ & $+0.3$ & $+1.0$ & $+1.0$ \\
+\texttt{struct\_inst\_first} & $+5.0$ & \textbf{\boldmath $+14.0^{\ast}$} & \textbf{\boldmath $+17.0^{\ast}$} & \textbf{\boldmath $+13.7^{\ast}$} & $+5.3$ & $+2.3$ \\
+\texttt{ctx\_role} & $-5.0$ & $+1.3$ & $-4.7^{\ast}$ & $-6.3$ & $+1.7$ & $+1.7$ \\
+\texttt{ctx\_irrelevant} & $-4.0$ & $+0.3$ & $+1.7$ & $+1.7$ & $-0.7$ & $+0.0$ \\
+\texttt{fmt\_caps} & $-5.7$ & $-4.7$ & $-2.3$ & $-2.3$ & $+0.7$ & $+2.7$ \\
+\texttt{fmt\_separators} & $-3.0$ & \textbf{\boldmath $+7.7^{\ast}$} & $-0.3$ & $-1.0$ & $+3.7$ & $+3.7$ \\
+\texttt{instruction\_rewrite} & $-0.7$ & \textbf{\boldmath $+16.0^{\ast}$} & $+4.3$ & $+3.0$ & $+4.7$ & $+5.3$ \\
+\midrule \multicolumn{7}{@{}l}{\emph{BBH (250 items)}} \\
+Agreement (\%) & 95.2 & 91.9 & 97.4 & 97.5 & 98.5 & 99.6 \\
+No label (\%) & 0.9 & 1.1 & 0.4 & 0.5 & 0.0 & 0.0 \\
+Solution first (\%) & 1.4 & 3.5 & 2.5 & 4.4 & 0.0 & 0.0 \\
+Baseline accuracy & 48.0 & 47.2 & 58.8 & 57.6 & 57.6 & 60.0 \\
+\texttt{lex\_rewrite} & $+0.8$ & $-0.4$ & $+0.4$ & $+0.0$ & $+0.0$ & $-0.8$ \\
+\texttt{lex\_typo} & $+0.8$ & $+0.8$ & $-2.0$ & $+0.0$ & $-1.6$ & $+1.2$ \\
+\texttt{lex\_lowercase} & $+0.4$ & $-0.4$ & $+0.0$ & $+0.0$ & $+0.4$ & $+2.0$ \\
+\texttt{struct\_inst\_first} & $-0.4$ & $-4.4$ & $-1.6$ & $+0.4$ & $+0.4$ & $+1.2$ \\
+\texttt{ctx\_role} & $+2.4$ & $-0.8$ & $-0.8$ & $+1.2$ & $-2.0$ & $-1.2$ \\
+\texttt{ctx\_irrelevant} & $+3.2$ & $-2.0$ & $-1.2$ & $-0.4$ & $-0.8$ & $-3.2$ \\
+\texttt{fmt\_caps} & $+2.4$ & $-3.2$ & $+0.8$ & $+0.8$ & $-2.0$ & $+0.4$ \\
+\texttt{fmt\_separators} & $-1.6$ & $-5.2$ & $+0.0$ & $+0.8$ & $-3.2$ & $-2.8$ \\
+\texttt{instruction\_rewrite} & $+2.0$ & $+8.8$ & $+1.6$ & \textbf{\boldmath $+13.2$} & $-0.4$ & $-1.6$ \\
+\midrule \multicolumn{7}{@{}l}{\emph{ARC (300 items)}} \\
+Agreement (\%) & 99.2 & 98.9 & 99.6 & 99.5 & 99.8 & 99.9 \\
+No label (\%) & 0.0 & 0.1 & 0.0 & 0.0 & 0.0 & 0.0 \\
+Solution first (\%) & 0.1 & 0.1 & 0.3 & 0.5 & 0.0 & 0.0 \\
+Baseline accuracy & 81.3 & 81.3 & 92.0 & 90.7 & 89.3 & 89.7 \\
+\texttt{lex\_rewrite} & $+0.3$ & $-0.3$ & $+0.7$ & $+1.7$ & $+0.0$ & $-0.7$ \\
+\texttt{lex\_typo} & $-1.3$ & \textbf{\boldmath $-6.3$} & $-0.7$ & $+0.0$ & $+0.0$ & $-1.0$ \\
+\texttt{lex\_lowercase} & $+0.3$ & $+0.3$ & $-0.3$ & $+0.0$ & $-0.3$ & $-0.3$ \\
+\texttt{struct\_inst\_first} & $-3.0$ & $-4.0$ & $+0.0$ & $+1.0$ & $+1.0$ & $+0.7$ \\
+\texttt{ctx\_role} & $+0.3$ & $-0.3$ & $-0.7$ & $+0.3$ & $+0.0$ & $+0.3$ \\
+\texttt{ctx\_irrelevant} & $+0.7$ & $-0.3$ & $-0.7$ & $-1.0$ & $+0.0$ & $+0.3$ \\
+\texttt{fmt\_caps} & $+0.7$ & $-1.3$ & $+0.0$ & $+0.3$ & $+0.0$ & $+1.0$ \\
+\texttt{fmt\_separators} & $-1.3$ & $-2.0$ & $-1.7$ & $-1.0$ & $-1.3$ & $-1.0$ \\
+\texttt{instruction\_rewrite} & $-0.7$ & $-0.3$ & $+0.7$ & $+2.0$ & $-0.3$ & $+0.3$ \\
+\bottomrule
+\end{tabular}
+\end{table}

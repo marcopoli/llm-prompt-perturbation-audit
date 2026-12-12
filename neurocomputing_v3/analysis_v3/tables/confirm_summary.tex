@@ -1,0 +1,15 @@
+\begin{table}[!htb]
+\centering
+\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Summary of the primary family (81 exact McNemar tests per format on the discovery set, Holm-corrected within the format) and of the replication and equivalence tests. Scoring: all label forms (primary) or bare letters only. Sig.: Holm-significant tests, split into improvements (Impr.) and harms; Repl.: significant MultiNLI and ARC effects that replicate (same sign, Holm $p<0.05$ on the replication items); Eq.\ disc.: cells equivalent to no effect within $\pm2$\,pp on the discovery set (unadjusted); Eq.\ rep.: equivalent cells on the replication set (Holm over 54 tests); Underp.: tests with fewer than 20 discordant pairs.}\label{tab:confirm}
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+Format & Scoring & Tests & Sig. & Impr. & Harm & Repl. & Eq.\ disc. & Eq.\ rep. & Underp. \\
+\midrule
+bfloat16 & all forms & 81 & 3 & 1 & 2 & 3/3 & 20 & 17/54 & 52 \\
+bfloat16 & bare & 81 & 3 & 1 & 2 & 3/3 & 20 & 15/54 & 52 \\
+NF4 & all forms & 81 & 6 & 6 & 0 & 6/6 & 16 & 10/54 & 52 \\
+NF4 & bare & 81 & 7 & 6 & 1 & 7/7 & 17 & 14/54 & 52 \\
+\bottomrule
+\end{tabular}
+\end{table}

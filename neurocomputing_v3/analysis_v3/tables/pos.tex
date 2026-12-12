@@ -1,0 +1,71 @@
+{\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}lrrrrrr@{}}
+\caption{Instruction position for the three core instruction models on the discovery items (Section~\ref{subsec4.8}; constructions in \ref{secA4}). Accuracies in \%, label mass as the median over the items, all other values are paired accuracy differences in pp. First $-$ last: instruction before the body minus instruction after the body, with $k$ lines of hyphens between them ($k=0$ compares the prompts of \texttt{struct\_inst\_first} and the baseline). Instruction repeated: instruction before and after the body. Body mask and end mask: instruction first, and the body tokens, or the tokens after the body, cannot attend to the instruction. Mid and pre layout (MultiNLI only): instruction / filler / body and filler / instruction / body; the masks stop the body tokens from attending to the instruction or to the filler, which has the same number of tokens, and the differences are taken against the same layout without a mask. Quarters: the mid-layout masks in one quarter of the decoder layers only, from the first (Quarter~1) to the last. Bold: $p_{\mathrm{Holm}}<0.05$ (exact McNemar test, Holm over the 33 tests of a model and format).}\label{tab:pos}\\
+\toprule
+ & \multicolumn{2}{c}{Llama 3.1 8B} & \multicolumn{2}{c}{Gemma 2 9B} & \multicolumn{2}{c}{Qwen 2.5 7B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & bfloat16 & NF4 & bfloat16 & NF4 & bfloat16 & NF4 \\
+\midrule
+\endfirsthead
+\multicolumn{7}{@{}l}{\emph{Table~\ref{tab:pos} continued from previous page}}\\
+\toprule
+ & \multicolumn{2}{c}{Llama 3.1 8B} & \multicolumn{2}{c}{Gemma 2 9B} & \multicolumn{2}{c}{Qwen 2.5 7B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & bfloat16 & NF4 & bfloat16 & NF4 & bfloat16 & NF4 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r@{}}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{7}{@{}l}{\emph{MultiNLI (300 items)}} \\
+Accuracy, instruction last & 65.3 & 44.3 & 59.3 & 58.3 & 81.3 & 80.3 \\
+Accuracy, instruction first & 69.0 & 58.0 & 74.7 & 72.0 & 86.3 & 82.7 \\
+First $-$ last, $k=0$ & $+3.7$ & \textbf{\boldmath $+13.7$} & \textbf{\boldmath $+15.3$} & \textbf{\boldmath $+13.7$} & $+5.0$ & $+2.3$ \\
+\quad $k=4$ & $+7.7$ & \textbf{\boldmath $+16.0$} & \textbf{\boldmath $+16.0$} & \textbf{\boldmath $+12.0$} & $+5.0$ & $+4.7$ \\
+\quad $k=16$ & $+8.0$ & \textbf{\boldmath $+16.7$} & \textbf{\boldmath $+16.3$} & \textbf{\boldmath $+11.3$} & $+5.7$ & $+4.3$ \\
+\quad $k=48$ & $+6.3$ & \textbf{\boldmath $+18.0$} & \textbf{\boldmath $+15.3$} & \textbf{\boldmath $+10.7$} & $+6.7$ & $+7.0$ \\
+Instruction repeated $-$ last & $+3.7$ & \textbf{\boldmath $+13.7$} & \textbf{\boldmath $+16.3$} & \textbf{\boldmath $+17.0$} & $+3.3$ & $+0.0$ \\
+Body mask $-$ first & \textbf{\boldmath $-12.7$} & \textbf{\boldmath $-9.0$} & $-6.7$ & $-4.3$ & $+0.3$ & $+1.3$ \\
+End mask $-$ first & \textbf{\boldmath $-35.7$} & \textbf{\boldmath $-24.7$} & \textbf{\boldmath $-41.0$} & \textbf{\boldmath $-33.3$} & \textbf{\boldmath $-54.0$} & \textbf{\boldmath $-49.7$} \\
+\quad label mass, end mask & 0.001 & 0.002 & 0.599 & 0.310 & 0.000 & 0.000 \\
+Mid layout: accuracy & 66.7 & 59.7 & 61.7 & 63.3 & 79.7 & 76.7 \\
+\quad instruction mask & $-2.7$ & $+1.7$ & $+6.3$ & $+2.7$ & $-0.7$ & $-3.3$ \\
+\quad filler mask & $+0.0$ & \textbf{\boldmath $-10.0$} & $-4.7$ & \textbf{\boldmath $-5.7$} & \textbf{\boldmath $-4.3$} & $-3.3$ \\
+Pre layout: accuracy & 51.3 & 38.0 & 64.0 & 60.7 & 84.0 & 82.0 \\
+\quad instruction mask & \textbf{\boldmath $-12.7$} & $-3.7$ & $-0.3$ & $+0.3$ & $+0.0$ & $-2.0$ \\
+\quad filler mask & $+1.3$ & $+0.0$ & $-3.3$ & $-0.7$ & $-1.3$ & $-2.0$ \\
+Quarter 1: instruction mask & $+1.3$ & $+2.7$ & $+1.0$ & $+0.7$ & $+0.7$ & $-0.3$ \\
+\quad filler mask & $+1.7$ & $+0.7$ & $+1.0$ & $-0.3$ & $-0.3$ & $+0.7$ \\
+Quarter 2: instruction mask & $+1.7$ & $+2.0$ & \textbf{\boldmath $+9.0$} & $+6.0$ & $+1.0$ & $-0.3$ \\
+\quad filler mask & $-2.3$ & $-5.7$ & \textbf{\boldmath $-5.0$} & \textbf{\boldmath $-7.0$} & $+1.0$ & $+1.3$ \\
+Quarter 3: instruction mask & $+0.3$ & $+0.0$ & $-0.3$ & $+0.3$ & $-1.7$ & $-2.3$ \\
+\quad filler mask & $+0.3$ & $+0.0$ & $-0.3$ & $+0.0$ & \textbf{\boldmath $-4.7$} & $-3.0$ \\
+Quarter 4: instruction mask & $+0.3$ & $+0.0$ & $+0.0$ & $+0.0$ & $+0.3$ & $+0.3$ \\
+\quad filler mask & $+0.3$ & $+0.0$ & $+0.0$ & $+0.0$ & $+0.0$ & $+0.3$ \\
+\midrule \multicolumn{7}{@{}l}{\emph{BBH (250 items)}} \\
+Accuracy, instruction last & 48.0 & 46.4 & 58.4 & 57.6 & 57.2 & 59.6 \\
+Accuracy, instruction first & 49.2 & 43.6 & 58.0 & 57.6 & 58.0 & 61.2 \\
+First $-$ last, $k=0$ & $+1.2$ & $-2.8$ & $-0.4$ & $+0.0$ & $+0.8$ & $+1.6$ \\
+\quad $k=4$ & $+2.0$ & $+0.4$ & $+0.0$ & $-0.8$ & $-3.2$ & $+0.0$ \\
+\quad $k=16$ & $+0.4$ & $-1.6$ & $+0.4$ & $-0.4$ & $-2.0$ & $+3.2$ \\
+\quad $k=48$ & $+4.0$ & $-4.8$ & $+1.2$ & $+1.2$ & $+1.2$ & $+2.8$ \\
+Instruction repeated $-$ last & $+0.0$ & $+0.4$ & $-2.0$ & $-2.4$ & $-0.8$ & $+2.0$ \\
+Body mask $-$ first & $-3.2$ & $+2.4$ & $+2.0$ & $+1.2$ & $-3.2$ & $-3.2$ \\
+End mask $-$ first & \textbf{\boldmath $-25.6$} & \textbf{\boldmath $-16.8$} & \textbf{\boldmath $-26.8$} & \textbf{\boldmath $-26.0$} & \textbf{\boldmath $-33.2$} & \textbf{\boldmath $-33.6$} \\
+\quad label mass, end mask & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+\midrule \multicolumn{7}{@{}l}{\emph{ARC (300 items)}} \\
+Accuracy, instruction last & 81.0 & 80.7 & 91.7 & 90.7 & 89.3 & 89.7 \\
+Accuracy, instruction first & 78.0 & 77.3 & 92.0 & 91.3 & 90.0 & 90.3 \\
+First $-$ last, $k=0$ & $-3.0$ & $-3.3$ & $+0.3$ & $+0.7$ & $+0.7$ & $+0.7$ \\
+\quad $k=4$ & $-3.7$ & $-4.0$ & $+0.0$ & $+1.3$ & $+0.3$ & $+0.0$ \\
+\quad $k=16$ & $-4.3$ & $-3.3$ & $+0.0$ & $+2.0$ & $+0.3$ & $+0.3$ \\
+\quad $k=48$ & $-2.0$ & $-4.7$ & $-0.3$ & $+0.3$ & $+1.0$ & $+0.3$ \\
+Instruction repeated $-$ last & $-0.7$ & $-1.3$ & $+0.0$ & $+0.0$ & $+0.7$ & $+0.0$ \\
+Body mask $-$ first & $+0.3$ & $-0.3$ & $-1.0$ & $-0.7$ & $-0.3$ & $-0.7$ \\
+End mask $-$ first & $-1.0$ & \textbf{\boldmath $-9.7$} & $-0.7$ & $+1.0$ & \textbf{\boldmath $-7.3$} & \textbf{\boldmath $-7.3$} \\
+\quad label mass, end mask & 0.006 & 0.011 & 0.042 & 0.062 & 0.035 & 0.048 \\
+\end{longtable}
+}

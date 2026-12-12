@@ -1,0 +1,101 @@
+{\scriptsize
+\setlength{\tabcolsep}{1.4pt}
+\begin{longtable}{l l l r c r r r r c}
+\caption{Instruction-tuned models, discovery set, NF4: all 81 tests of the primary family. $\Delta_{\mathrm{acc}}$ in percentage points, positive values are improvements; 95\% CI: paired Tango score interval; FR: paired flip rate; $d_{\mathrm{sem}}$: MiniLM semantic distance of the instruction; $p_{\mathrm{Holm}}$: exact McNemar test, Holm-corrected over the 81 tests of this format; bold rows are significant; $^{\dagger}$: fewer than 20 discordant pairs (underpowered). Rep.: whether the effect replicates on the new items (MNLI and ARC only); --: not tested (not significant on the discovery items, or BBH). The unadjusted equivalence counts of Section~\ref{subsec4.2} correspond to a 90\% interval inside $\pm2$\,pp.}\label{tab:cells_nf4}\\
+\toprule
+Task & Model & Perturbation & $\Delta_{\mathrm{acc}}$ & 95\% CI & FR & $d_{\mathrm{sem}}$ & $n_{\mathrm{disc}}$ & $p_{\mathrm{Holm}}$ & Rep. \\
+\midrule
+\endfirsthead
+\multicolumn{10}{l}{\emph{Table~\ref{tab:cells_nf4} continued from previous page}}\\
+\toprule
+Task & Model & Perturbation & $\Delta_{\mathrm{acc}}$ & 95\% CI & FR & $d_{\mathrm{sem}}$ & $n_{\mathrm{disc}}$ & $p_{\mathrm{Holm}}$ & Rep. \\
+\midrule
+\endhead
+\midrule
+\multicolumn{10}{r}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{lex\_rewrite}} & \textbf{\boldmath $+18.7$} & \textbf{\boldmath $[+12.8, +24.7]$} & \textbf{\boldmath 0.407} & \textbf{\boldmath 0.111} & \textbf{\boldmath 92} & \textbf{\boldmath $<$0.001} & \textbf{\boldmath yes} \\
+MNLI & Llama-8B-I & \texttt{lex\_typo} & $-3.0$ & $[-8.3, +2.2]$ & 0.320 & 0.504 & 63 & 1.000 & -- \\
+\textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{lex\_lowercase}} & \textbf{\boldmath $+5.7$} & \textbf{\boldmath $[+3.2, +9.0]$} & \textbf{\boldmath 0.070} & \textbf{\boldmath 0.000} & \textbf{\boldmath 19$^{\dagger}$} & \textbf{\boldmath 0.006} & \textbf{\boldmath yes} \\
+\textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{struct\_inst\_first}} & \textbf{\boldmath $+13.3$} & \textbf{\boldmath $[+7.6, +19.2]$} & \textbf{\boldmath 0.400} & \textbf{\boldmath 0.000} & \textbf{\boldmath 82} & \textbf{\boldmath $<$0.001} & \textbf{\boldmath yes} \\
+MNLI & Llama-8B-I & \texttt{ctx\_role} & $+0.7$ & $[-4.3, +5.7]$ & 0.290 & 0.036 & 56 & 1.000 & -- \\
+MNLI & Llama-8B-I & \texttt{ctx\_irrelevant} & $+0.7$ & $[-2.4, +3.9]$ & 0.080 & 0.061 & 20 & 1.000 & -- \\
+MNLI & Llama-8B-I & \texttt{fmt\_caps} & $-4.7$ & $[-8.3, -1.4]$ & 0.097 & 0.000 & 26 & 0.674 & -- \\
+\textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{fmt\_separators}} & \textbf{\boldmath $+7.7$} & \textbf{\boldmath $[+4.7, +11.4]$} & \textbf{\boldmath 0.100} & \textbf{\boldmath 0.000} & \textbf{\boldmath 27} & \textbf{\boldmath $<$0.001} & \textbf{\boldmath yes} \\
+\textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{instruction\_rewrite}} & \textbf{\boldmath $+16.3$} & \textbf{\boldmath $[+10.6, +22.2]$} & \textbf{\boldmath 0.390} & \textbf{\boldmath 0.148} & \textbf{\boldmath 85} & \textbf{\boldmath $<$0.001} & \textbf{\boldmath yes} \\
+MNLI & Gemma-9B-I & \texttt{lex\_rewrite} & $+1.7$ & $[-4.6, +7.9]$ & 0.317 & 0.111 & 91 & 1.000 & -- \\
+MNLI & Gemma-9B-I & \texttt{lex\_typo} & $-2.7$ & $[-7.7, +2.3]$ & 0.200 & 0.504 & 56 & 1.000 & -- \\
+MNLI & Gemma-9B-I & \texttt{lex\_lowercase} & $+0.0$ & $[-2.6, +2.6]$ & 0.040 & 0.000 & 12$^{\dagger}$ & 1.000 & -- \\
+\textbf{\boldmath MNLI} & \textbf{\boldmath Gemma-9B-I} & \textbf{\boldmath \texttt{struct\_inst\_first}} & \textbf{\boldmath $+13.7$} & \textbf{\boldmath $[+7.8, +19.6]$} & \textbf{\boldmath 0.293} & \textbf{\boldmath 0.000} & \textbf{\boldmath 85} & \textbf{\boldmath $<$0.001} & \textbf{\boldmath yes} \\
+MNLI & Gemma-9B-I & \texttt{ctx\_role} & $-6.3$ & $[-10.8, -2.1]$ & 0.143 & 0.036 & 43 & 0.400 & -- \\
+MNLI & Gemma-9B-I & \texttt{ctx\_irrelevant} & $+1.7$ & $[-1.1, +4.7]$ & 0.057 & 0.061 & 17$^{\dagger}$ & 1.000 & -- \\
+MNLI & Gemma-9B-I & \texttt{fmt\_caps} & $-2.3$ & $[-6.3, +1.5]$ & 0.113 & 0.000 & 33 & 1.000 & -- \\
+MNLI & Gemma-9B-I & \texttt{fmt\_separators} & $-1.0$ & $[-3.6, +1.4]$ & 0.037 & 0.000 & 11$^{\dagger}$ & 1.000 & -- \\
+MNLI & Gemma-9B-I & \texttt{instruction\_rewrite} & $+3.0$ & $[-2.8, +8.9]$ & 0.273 & 0.148 & 79 & 1.000 & -- \\
+MNLI & Qwen-7B-I & \texttt{lex\_rewrite} & $+4.3$ & $[+0.9, +8.2]$ & 0.100 & 0.111 & 29 & 1.000 & -- \\
+MNLI & Qwen-7B-I & \texttt{lex\_typo} & $+2.3$ & $[-2.6, +7.3]$ & 0.190 & 0.504 & 55 & 1.000 & -- \\
+MNLI & Qwen-7B-I & \texttt{lex\_lowercase} & $+1.3$ & $[-0.6, +3.7]$ & 0.030 & 0.000 & 8$^{\dagger}$ & 1.000 & -- \\
+MNLI & Qwen-7B-I & \texttt{struct\_inst\_first} & $+2.0$ & $[-2.5, +6.6]$ & 0.157 & 0.000 & 46 & 1.000 & -- \\
+MNLI & Qwen-7B-I & \texttt{ctx\_role} & $+1.7$ & $[-1.0, +4.6]$ & 0.053 & 0.036 & 15$^{\dagger}$ & 1.000 & -- \\
+MNLI & Qwen-7B-I & \texttt{ctx\_irrelevant} & $+0.0$ & $[-2.4, +2.4]$ & 0.033 & 0.061 & 10$^{\dagger}$ & 1.000 & -- \\
+MNLI & Qwen-7B-I & \texttt{fmt\_caps} & $+3.0$ & $[-0.1, +6.5]$ & 0.087 & 0.000 & 23 & 1.000 & -- \\
+MNLI & Qwen-7B-I & \texttt{fmt\_separators} & $+3.7$ & $[+0.3, +7.4]$ & 0.090 & 0.000 & 27 & 1.000 & -- \\
+MNLI & Qwen-7B-I & \texttt{instruction\_rewrite} & $+5.0$ & $[+1.6, +8.8]$ & 0.097 & 0.148 & 29 & 0.593 & -- \\
+BBH & Llama-8B-I & \texttt{lex\_rewrite} & $-0.8$ & $[-2.9, +0.7]$ & 0.020 & 0.068 & 2$^{\dagger}$ & 1.000 & -- \\
+BBH & Llama-8B-I & \texttt{lex\_typo} & $-4.4$ & $[-9.5, +0.5]$ & 0.240 & 0.568 & 39 & 1.000 & -- \\
+BBH & Llama-8B-I & \texttt{lex\_lowercase} & $+0.8$ & $[-1.7, +3.6]$ & 0.040 & 0.000 & 8$^{\dagger}$ & 1.000 & -- \\
+BBH & Llama-8B-I & \texttt{struct\_inst\_first} & $-2.8$ & $[-7.6, +1.8]$ & 0.200 & 0.000 & 33 & 1.000 & -- \\
+BBH & Llama-8B-I & \texttt{ctx\_role} & $-1.2$ & $[-5.0, +2.4]$ & 0.096 & 0.416 & 19$^{\dagger}$ & 1.000 & -- \\
+BBH & Llama-8B-I & \texttt{ctx\_irrelevant} & $-0.8$ & $[-4.5, +2.8]$ & 0.124 & 0.375 & 18$^{\dagger}$ & 1.000 & -- \\
+BBH & Llama-8B-I & \texttt{fmt\_caps} & $-4.0$ & $[-8.3, +0.0]$ & 0.172 & 0.000 & 26 & 1.000 & -- \\
+BBH & Llama-8B-I & \texttt{fmt\_separators} & $-4.0$ & $[-8.5, +0.2]$ & 0.164 & 0.000 & 28 & 1.000 & -- \\
+BBH & Llama-8B-I & \texttt{instruction\_rewrite} & $-2.4$ & $[-7.1, +2.1]$ & 0.224 & 0.498 & 32 & 1.000 & -- \\
+BBH & Gemma-9B-I & \texttt{lex\_rewrite} & $+0.0$ & $[-1.5, +1.5]$ & 0.000 & 0.068 & 0$^{\dagger}$ & 1.000 & -- \\
+BBH & Gemma-9B-I & \texttt{lex\_typo} & $+0.8$ & $[-1.5, +3.3]$ & 0.036 & 0.568 & 6$^{\dagger}$ & 1.000 & -- \\
+BBH & Gemma-9B-I & \texttt{lex\_lowercase} & $+0.0$ & $[-1.5, +1.5]$ & 0.012 & 0.000 & 0$^{\dagger}$ & 1.000 & -- \\
+BBH & Gemma-9B-I & \texttt{struct\_inst\_first} & $+0.0$ & $[-3.4, +3.4]$ & 0.108 & 0.000 & 16$^{\dagger}$ & 1.000 & -- \\
+BBH & Gemma-9B-I & \texttt{ctx\_role} & $+1.2$ & $[-0.8, +3.7]$ & 0.040 & 0.416 & 5$^{\dagger}$ & 1.000 & -- \\
+BBH & Gemma-9B-I & \texttt{ctx\_irrelevant} & $-0.4$ & $[-2.2, +1.1]$ & 0.028 & 0.375 & 1$^{\dagger}$ & 1.000 & -- \\
+BBH & Gemma-9B-I & \texttt{fmt\_caps} & $+0.8$ & $[-1.1, +3.1]$ & 0.028 & 0.000 & 4$^{\dagger}$ & 1.000 & -- \\
+BBH & Gemma-9B-I & \texttt{fmt\_separators} & $+0.8$ & $[-2.8, +4.5]$ & 0.100 & 0.000 & 18$^{\dagger}$ & 1.000 & -- \\
+BBH & Gemma-9B-I & \texttt{instruction\_rewrite} & $+1.6$ & $[-1.7, +5.1]$ & 0.096 & 0.498 & 16$^{\dagger}$ & 1.000 & -- \\
+BBH & Qwen-7B-I & \texttt{lex\_rewrite} & $+0.0$ & $[-1.5, +1.5]$ & 0.004 & 0.068 & 0$^{\dagger}$ & 1.000 & -- \\
+BBH & Qwen-7B-I & \texttt{lex\_typo} & $+1.2$ & $[-1.6, +4.3]$ & 0.064 & 0.568 & 11$^{\dagger}$ & 1.000 & -- \\
+BBH & Qwen-7B-I & \texttt{lex\_lowercase} & $+2.4$ & $[+0.9, +5.1]$ & 0.032 & 0.000 & 6$^{\dagger}$ & 1.000 & -- \\
+BBH & Qwen-7B-I & \texttt{struct\_inst\_first} & $+1.6$ & $[-2.7, +6.0]$ & 0.136 & 0.000 & 28 & 1.000 & -- \\
+BBH & Qwen-7B-I & \texttt{ctx\_role} & $-1.2$ & $[-4.3, +1.6]$ & 0.048 & 0.416 & 11$^{\dagger}$ & 1.000 & -- \\
+BBH & Qwen-7B-I & \texttt{ctx\_irrelevant} & $-3.2$ & $[-6.5, -0.6]$ & 0.048 & 0.375 & 12$^{\dagger}$ & 1.000 & -- \\
+BBH & Qwen-7B-I & \texttt{fmt\_caps} & $+0.8$ & $[-1.5, +3.3]$ & 0.032 & 0.000 & 6$^{\dagger}$ & 1.000 & -- \\
+BBH & Qwen-7B-I & \texttt{fmt\_separators} & $-2.8$ & $[-6.9, +1.0]$ & 0.128 & 0.000 & 23 & 1.000 & -- \\
+BBH & Qwen-7B-I & \texttt{instruction\_rewrite} & $-1.6$ & $[-5.3, +1.9]$ & 0.092 & 0.498 & 18$^{\dagger}$ & 1.000 & -- \\
+ARC & Llama-8B-I & \texttt{lex\_rewrite} & $-0.7$ & $[-3.1, +1.6]$ & 0.043 & 0.287 & 10$^{\dagger}$ & 1.000 & -- \\
+ARC & Llama-8B-I & \texttt{lex\_typo} & $-5.7$ & $[-9.4, -2.5]$ & 0.123 & 0.585 & 27 & 0.114 & -- \\
+ARC & Llama-8B-I & \texttt{lex\_lowercase} & $+1.0$ & $[-0.7, +3.1]$ & 0.020 & 0.000 & 5$^{\dagger}$ & 1.000 & -- \\
+ARC & Llama-8B-I & \texttt{struct\_inst\_first} & $-3.3$ & $[-6.6, -0.5]$ & 0.097 & 0.000 & 20 & 1.000 & -- \\
+ARC & Llama-8B-I & \texttt{ctx\_role} & $+0.0$ & $[-2.4, +2.4]$ & 0.040 & 0.400 & 10$^{\dagger}$ & 1.000 & -- \\
+ARC & Llama-8B-I & \texttt{ctx\_irrelevant} & $-0.3$ & $[-2.7, +1.9]$ & 0.033 & 0.385 & 9$^{\dagger}$ & 1.000 & -- \\
+ARC & Llama-8B-I & \texttt{fmt\_caps} & $-0.7$ & $[-3.0, +1.4]$ & 0.040 & 0.000 & 8$^{\dagger}$ & 1.000 & -- \\
+ARC & Llama-8B-I & \texttt{fmt\_separators} & $-1.3$ & $[-4.4, +1.6]$ & 0.080 & 0.000 & 18$^{\dagger}$ & 1.000 & -- \\
+ARC & Llama-8B-I & \texttt{instruction\_rewrite} & $+0.3$ & $[-2.3, +3.0]$ & 0.057 & 0.338 & 13$^{\dagger}$ & 1.000 & -- \\
+ARC & Gemma-9B-I & \texttt{lex\_rewrite} & $+0.3$ & $[-1.5, +2.3]$ & 0.017 & 0.287 & 5$^{\dagger}$ & 1.000 & -- \\
+ARC & Gemma-9B-I & \texttt{lex\_typo} & $-0.7$ & $[-2.6, +1.0]$ & 0.013 & 0.585 & 4$^{\dagger}$ & 1.000 & -- \\
+ARC & Gemma-9B-I & \texttt{lex\_lowercase} & $-0.3$ & $[-1.9, +0.9]$ & 0.003 & 0.000 & 1$^{\dagger}$ & 1.000 & -- \\
+ARC & Gemma-9B-I & \texttt{struct\_inst\_first} & $+0.3$ & $[-1.5, +2.3]$ & 0.020 & 0.000 & 5$^{\dagger}$ & 1.000 & -- \\
+ARC & Gemma-9B-I & \texttt{ctx\_role} & $+0.0$ & $[-2.0, +2.0]$ & 0.027 & 0.400 & 6$^{\dagger}$ & 1.000 & -- \\
+ARC & Gemma-9B-I & \texttt{ctx\_irrelevant} & $-1.3$ & $[-3.6, +0.4]$ & 0.020 & 0.385 & 6$^{\dagger}$ & 1.000 & -- \\
+ARC & Gemma-9B-I & \texttt{fmt\_caps} & $+0.0$ & $[-1.6, +1.6]$ & 0.007 & 0.000 & 2$^{\dagger}$ & 1.000 & -- \\
+ARC & Gemma-9B-I & \texttt{fmt\_separators} & $-1.7$ & $[-4.0, +0.1]$ & 0.023 & 0.000 & 7$^{\dagger}$ & 1.000 & -- \\
+ARC & Gemma-9B-I & \texttt{instruction\_rewrite} & $+0.7$ & $[-1.2, +2.8]$ & 0.020 & 0.338 & 6$^{\dagger}$ & 1.000 & -- \\
+ARC & Qwen-7B-I & \texttt{lex\_rewrite} & $-0.7$ & $[-2.4, +0.6]$ & 0.010 & 0.287 & 2$^{\dagger}$ & 1.000 & -- \\
+ARC & Qwen-7B-I & \texttt{lex\_typo} & $-0.7$ & $[-2.8, +1.2]$ & 0.023 & 0.585 & 6$^{\dagger}$ & 1.000 & -- \\
+ARC & Qwen-7B-I & \texttt{lex\_lowercase} & $-0.3$ & $[-1.9, +0.9]$ & 0.003 & 0.000 & 1$^{\dagger}$ & 1.000 & -- \\
+ARC & Qwen-7B-I & \texttt{struct\_inst\_first} & $+0.7$ & $[-1.4, +3.0]$ & 0.027 & 0.000 & 8$^{\dagger}$ & 1.000 & -- \\
+ARC & Qwen-7B-I & \texttt{ctx\_role} & $+0.7$ & $[-0.6, +2.4]$ & 0.007 & 0.400 & 2$^{\dagger}$ & 1.000 & -- \\
+ARC & Qwen-7B-I & \texttt{ctx\_irrelevant} & $+0.7$ & $[-0.6, +2.4]$ & 0.007 & 0.385 & 2$^{\dagger}$ & 1.000 & -- \\
+ARC & Qwen-7B-I & \texttt{fmt\_caps} & $+1.0$ & $[-0.3, +2.9]$ & 0.010 & 0.000 & 3$^{\dagger}$ & 1.000 & -- \\
+ARC & Qwen-7B-I & \texttt{fmt\_separators} & $-0.7$ & $[-3.4, +2.0]$ & 0.047 & 0.000 & 14$^{\dagger}$ & 1.000 & -- \\
+ARC & Qwen-7B-I & \texttt{instruction\_rewrite} & $+0.3$ & $[-0.9, +1.9]$ & 0.003 & 0.338 & 1$^{\dagger}$ & 1.000 & -- \\
+\end{longtable}
+}

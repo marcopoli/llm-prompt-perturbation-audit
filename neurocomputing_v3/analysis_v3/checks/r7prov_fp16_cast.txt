@@ -1,0 +1,4 @@
+unsloth/Meta-Llama-3.1-8B-Instruct elements 8030261248 changed 3772070 share 4.697e-04 max_abs_change 2.980e-08 nonzero_below_2^-17 5166097 above_fp16_max 0
+   tensors with changes: 231 top: [('model.embed_tokens.weight', 1265386), ('lm_head.weight', 159176), ('model.layers.0.self_attn.q_proj.weight', 52748)]
+google/gemma-2-9b-it elements 9241705984 changed 6261418 share 6.775e-04 max_abs_change 2.980e-08 nonzero_below_2^-17 9372916 above_fp16_max 0
+   tensors with changes: 296 top: [('model.embed_tokens.weight', 147957), ('model.layers.8.mlp.down_proj.weight', 44219), ('model.layers.7.mlp.up_proj.weight', 44179)]

@@ -1,0 +1,36 @@
+\begin{table}[!htb]
+\centering
+\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Models, Hugging Face repositories, and revisions. Parameters are counted from the weight files. The Llama~3.1 weights come from the \texttt{unsloth} mirror; their files are byte-identical to the Meta release (equal SHA-256). Formats: runs in bfloat16 (B), NF4 (N), and further weight formats or compute types, including partial quantization (F; Sections~\ref{subsec4.7} and~\ref{subsec4.9}). No parameter count is given for the pre-quantized AWQ and GPTQ checkpoints, whose weights are packed.}\label{tab:models}
+\begin{tabular}{@{}lr>{\raggedright\arraybackslash}p{0.42\textwidth}ll@{}}
+\toprule
+Model & Params & Repository & Revision & Runs \\
+\midrule
+Llama 3.1 8B Instruct & 8.03B & \texttt{unsloth/\allowbreak Meta-Llama-3.1-8B-Instruct} & \texttt{a285619} & BNF \\
+Llama 3.1 8B & 8.03B & \texttt{unsloth/\allowbreak Meta-Llama-3.1-8B} & \texttt{e9a141a} & BN \\
+Qwen 2.5 7B Instruct & 7.62B & \texttt{Qwen/\allowbreak Qwen2.5-7B-Instruct} & \texttt{a09a354} & BN \\
+Qwen 2.5 7B & 7.62B & \texttt{Qwen/\allowbreak Qwen2.5-7B} & \texttt{d149729} & BN \\
+Gemma 2 9B IT & 9.24B & \texttt{google/\allowbreak gemma-2-9b-it} & \texttt{11c9b30} & BNF \\
+Gemma 2 9B & 9.24B & \texttt{google/\allowbreak gemma-2-9b} & \texttt{33c1930} & BN \\
+Llama 3.2 3B Instruct & 3.21B & \texttt{meta-llama/\allowbreak Llama-3.2-3B-Instruct} & \texttt{0cb88a4} & BN \\
+Gemma 2 2B IT & 2.61B & \texttt{google/\allowbreak gemma-2-2b-it} & \texttt{299a856} & BN \\
+Qwen 2.5 0.5B Instruct & 0.49B & \texttt{Qwen/\allowbreak Qwen2.5-0.5B-Instruct} & \texttt{7ae5576} & BN \\
+Qwen 2.5 0.5B & 0.49B & \texttt{Qwen/\allowbreak Qwen2.5-0.5B} & \texttt{060db64} & BN \\
+Qwen 2.5 1.5B Instruct & 1.54B & \texttt{Qwen/\allowbreak Qwen2.5-1.5B-Instruct} & \texttt{989aa79} & BN \\
+Qwen 2.5 1.5B & 1.54B & \texttt{Qwen/\allowbreak Qwen2.5-1.5B} & \texttt{8faed76} & BN \\
+Qwen 2.5 3B Instruct & 3.09B & \texttt{Qwen/\allowbreak Qwen2.5-3B-Instruct} & \texttt{aa8e725} & BN \\
+Qwen 2.5 3B & 3.09B & \texttt{Qwen/\allowbreak Qwen2.5-3B} & \texttt{3aab1f1} & BN \\
+Qwen 2.5 14B Instruct & 14.77B & \texttt{Qwen/\allowbreak Qwen2.5-14B-Instruct} & \texttt{cf98f3b} & BN \\
+Mistral 7B Instruct v0.3 & 7.25B & \texttt{mistralai/\allowbreak Mistral-7B-Instruct-v0.3} & \texttt{c170c70} & BN \\
+OLMo 2 7B Instruct & 7.30B & \texttt{allenai/\allowbreak OLMo-2-1124-7B-Instruct} & \texttt{470b1fb} & BNF \\
+OLMo 2 13B Instruct & 13.72B & \texttt{allenai/\allowbreak OLMo-2-1124-13B-Instruct} & \texttt{3a5c85b} & BN \\
+Phi-3.5-mini Instruct & 3.82B & \texttt{microsoft/\allowbreak Phi-3.5-mini-instruct} & \texttt{2fe1924} & BN \\
+Falcon3 7B Instruct & 7.46B & \texttt{tiiuae/\allowbreak Falcon3-7B-Instruct} & \texttt{1e57a0e} & BN \\
+Granite 3.1 8B Instruct & 8.17B & \texttt{ibm-granite/\allowbreak granite-3.1-8b-instruct} & \texttt{4009206} & BN \\
+Yi-1.5 9B Chat & 8.83B & \texttt{01-ai/\allowbreak Yi-1.5-9B-Chat} & \texttt{1a0fc69} & BN \\
+SmolLM2 1.7B Instruct & 1.71B & \texttt{HuggingFaceTB/\allowbreak SmolLM2-1.7B-Instruct} & \texttt{31b70e2} & BN \\
+Llama 3.1 8B Instruct AWQ & -- & \texttt{hugging-quants/\allowbreak Meta-Llama-3.1-8B-Instruct-AWQ-INT4} & \texttt{db1f81a} & F \\
+Llama 3.1 8B Instruct GPTQ & -- & \texttt{hugging-quants/\allowbreak Meta-Llama-3.1-8B-Instruct-GPTQ-INT4} & \texttt{f184d2b} & F \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,155 @@
+{\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{l l l l r r r r r}
+\caption{Does a perturbation act differently in the two formats? $\Delta$ in percentage points; Difference $=\Delta^{\mathrm{NF4}}-\Delta^{\mathrm{bf16}}$; $n_{\neq 0}$: items whose change in correctness differs between the formats; $p_{\mathrm{Holm}}$: sign-flip test, Holm-corrected over the cells of each set (81 discovery, 54 replication); bold rows are significant.}\label{tab:interaction}\\
+\toprule
+Set & Task & Model & Perturbation & $\Delta^{\mathrm{NF4}}$ & $\Delta^{\mathrm{bf16}}$ & Difference & $n_{\neq 0}$ & $p_{\mathrm{Holm}}$ \\
+\midrule
+\endfirsthead
+\multicolumn{9}{l}{\emph{Table~\ref{tab:interaction} continued from previous page}}\\
+\toprule
+Set & Task & Model & Perturbation & $\Delta^{\mathrm{NF4}}$ & $\Delta^{\mathrm{bf16}}$ & Difference & $n_{\neq 0}$ & $p_{\mathrm{Holm}}$ \\
+\midrule
+\endhead
+\midrule
+\multicolumn{9}{r}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{\boldmath discovery} & \textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{lex\_rewrite}} & \textbf{\boldmath $+18.7$} & \textbf{\boldmath $+0.0$} & \textbf{\boldmath $+18.7$} & \textbf{\boldmath 103} & \textbf{\boldmath $<$0.001} \\
+discovery & MNLI & Llama-8B-I & \texttt{lex\_typo} & $-3.0$ & $-15.0$ & $+12.0$ & 109 & 0.153 \\
+discovery & MNLI & Llama-8B-I & \texttt{lex\_lowercase} & $+5.7$ & $+0.7$ & $+5.0$ & 31 & 0.822 \\
+discovery & MNLI & Llama-8B-I & \texttt{struct\_inst\_first} & $+13.3$ & $+4.7$ & $+8.7$ & 107 & 1.000 \\
+discovery & MNLI & Llama-8B-I & \texttt{ctx\_role} & $+0.7$ & $-5.3$ & $+6.0$ & 108 & 1.000 \\
+discovery & MNLI & Llama-8B-I & \texttt{ctx\_irrelevant} & $+0.7$ & $-3.7$ & $+4.3$ & 41 & 1.000 \\
+discovery & MNLI & Llama-8B-I & \texttt{fmt\_caps} & $-4.7$ & $-4.0$ & $-0.7$ & 72 & 1.000 \\
+\textbf{\boldmath discovery} & \textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{fmt\_separators}} & \textbf{\boldmath $+7.7$} & \textbf{\boldmath $-3.0$} & \textbf{\boldmath $+10.7$} & \textbf{\boldmath 44} & \textbf{\boldmath $<$0.001} \\
+\textbf{\boldmath discovery} & \textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{instruction\_rewrite}} & \textbf{\boldmath $+16.3$} & \textbf{\boldmath $-2.0$} & \textbf{\boldmath $+18.3$} & \textbf{\boldmath 104} & \textbf{\boldmath $<$0.001} \\
+discovery & MNLI & Gemma-9B-I & \texttt{lex\_rewrite} & $+1.7$ & $+2.3$ & $-0.7$ & 36 & 1.000 \\
+discovery & MNLI & Gemma-9B-I & \texttt{lex\_typo} & $-2.7$ & $-2.7$ & $+0.0$ & 45 & 1.000 \\
+discovery & MNLI & Gemma-9B-I & \texttt{lex\_lowercase} & $+0.0$ & $-0.3$ & $+0.3$ & 19 & 1.000 \\
+discovery & MNLI & Gemma-9B-I & \texttt{struct\_inst\_first} & $+13.7$ & $+15.3$ & $-1.7$ & 44 & 1.000 \\
+discovery & MNLI & Gemma-9B-I & \texttt{ctx\_role} & $-6.3$ & $-7.0$ & $+0.7$ & 34 & 1.000 \\
+discovery & MNLI & Gemma-9B-I & \texttt{ctx\_irrelevant} & $+1.7$ & $+0.3$ & $+1.3$ & 30 & 1.000 \\
+discovery & MNLI & Gemma-9B-I & \texttt{fmt\_caps} & $-2.3$ & $-3.7$ & $+1.3$ & 32 & 1.000 \\
+discovery & MNLI & Gemma-9B-I & \texttt{fmt\_separators} & $-1.0$ & $-2.0$ & $+1.0$ & 21 & 1.000 \\
+discovery & MNLI & Gemma-9B-I & \texttt{instruction\_rewrite} & $+3.0$ & $+3.0$ & $+0.0$ & 35 & 1.000 \\
+discovery & MNLI & Qwen-7B-I & \texttt{lex\_rewrite} & $+4.3$ & $+4.3$ & $+0.0$ & 24 & 1.000 \\
+discovery & MNLI & Qwen-7B-I & \texttt{lex\_typo} & $+2.3$ & $+5.0$ & $-2.7$ & 40 & 1.000 \\
+discovery & MNLI & Qwen-7B-I & \texttt{lex\_lowercase} & $+1.3$ & $+1.0$ & $+0.3$ & 15 & 1.000 \\
+discovery & MNLI & Qwen-7B-I & \texttt{struct\_inst\_first} & $+2.0$ & $+4.7$ & $-2.7$ & 36 & 1.000 \\
+discovery & MNLI & Qwen-7B-I & \texttt{ctx\_role} & $+1.7$ & $+2.0$ & $-0.3$ & 21 & 1.000 \\
+discovery & MNLI & Qwen-7B-I & \texttt{ctx\_irrelevant} & $+0.0$ & $-0.3$ & $+0.3$ & 13 & 1.000 \\
+discovery & MNLI & Qwen-7B-I & \texttt{fmt\_caps} & $+3.0$ & $+0.3$ & $+2.7$ & 37 & 1.000 \\
+discovery & MNLI & Qwen-7B-I & \texttt{fmt\_separators} & $+3.7$ & $+3.3$ & $+0.3$ & 21 & 1.000 \\
+discovery & MNLI & Qwen-7B-I & \texttt{instruction\_rewrite} & $+5.0$ & $+4.0$ & $+1.0$ & 22 & 1.000 \\
+discovery & BBH & Llama-8B-I & \texttt{lex\_rewrite} & $-0.8$ & $+0.0$ & $-0.8$ & 8 & 1.000 \\
+discovery & BBH & Llama-8B-I & \texttt{lex\_typo} & $-4.4$ & $-1.6$ & $-2.8$ & 42 & 1.000 \\
+discovery & BBH & Llama-8B-I & \texttt{lex\_lowercase} & $+0.8$ & $+0.4$ & $+0.4$ & 13 & 1.000 \\
+discovery & BBH & Llama-8B-I & \texttt{struct\_inst\_first} & $-2.8$ & $+0.8$ & $-3.6$ & 45 & 1.000 \\
+discovery & BBH & Llama-8B-I & \texttt{ctx\_role} & $-1.2$ & $+1.6$ & $-2.8$ & 29 & 1.000 \\
+discovery & BBH & Llama-8B-I & \texttt{ctx\_irrelevant} & $-0.8$ & $+2.8$ & $-3.6$ & 25 & 1.000 \\
+discovery & BBH & Llama-8B-I & \texttt{fmt\_caps} & $-4.0$ & $+0.8$ & $-4.8$ & 37 & 1.000 \\
+discovery & BBH & Llama-8B-I & \texttt{fmt\_separators} & $-4.0$ & $-0.8$ & $-3.2$ & 42 & 1.000 \\
+discovery & BBH & Llama-8B-I & \texttt{instruction\_rewrite} & $-2.4$ & $-1.2$ & $-1.2$ & 39 & 1.000 \\
+discovery & BBH & Gemma-9B-I & \texttt{lex\_rewrite} & $+0.0$ & $+0.4$ & $-0.4$ & 3 & 1.000 \\
+discovery & BBH & Gemma-9B-I & \texttt{lex\_typo} & $+0.8$ & $-0.4$ & $+1.2$ & 11 & 1.000 \\
+discovery & BBH & Gemma-9B-I & \texttt{lex\_lowercase} & $+0.0$ & $+0.4$ & $-0.4$ & 1 & 1.000 \\
+discovery & BBH & Gemma-9B-I & \texttt{struct\_inst\_first} & $+0.0$ & $-0.8$ & $+0.8$ & 20 & 1.000 \\
+discovery & BBH & Gemma-9B-I & \texttt{ctx\_role} & $+1.2$ & $-0.4$ & $+1.6$ & 6 & 1.000 \\
+discovery & BBH & Gemma-9B-I & \texttt{ctx\_irrelevant} & $-0.4$ & $+0.4$ & $-0.8$ & 4 & 1.000 \\
+discovery & BBH & Gemma-9B-I & \texttt{fmt\_caps} & $+0.8$ & $+0.4$ & $+0.4$ & 5 & 1.000 \\
+discovery & BBH & Gemma-9B-I & \texttt{fmt\_separators} & $+0.8$ & $+0.0$ & $+0.8$ & 22 & 1.000 \\
+discovery & BBH & Gemma-9B-I & \texttt{instruction\_rewrite} & $+1.6$ & $-0.4$ & $+2.0$ & 19 & 1.000 \\
+discovery & BBH & Qwen-7B-I & \texttt{lex\_rewrite} & $+0.0$ & $+0.4$ & $-0.4$ & 3 & 1.000 \\
+discovery & BBH & Qwen-7B-I & \texttt{lex\_typo} & $+1.2$ & $-0.8$ & $+2.0$ & 22 & 1.000 \\
+discovery & BBH & Qwen-7B-I & \texttt{lex\_lowercase} & $+2.4$ & $+0.8$ & $+1.6$ & 8 & 1.000 \\
+discovery & BBH & Qwen-7B-I & \texttt{struct\_inst\_first} & $+1.6$ & $+0.0$ & $+1.6$ & 36 & 1.000 \\
+discovery & BBH & Qwen-7B-I & \texttt{ctx\_role} & $-1.2$ & $-2.0$ & $+0.8$ & 18 & 1.000 \\
+discovery & BBH & Qwen-7B-I & \texttt{ctx\_irrelevant} & $-3.2$ & $-0.4$ & $-2.8$ & 13 & 1.000 \\
+discovery & BBH & Qwen-7B-I & \texttt{fmt\_caps} & $+0.8$ & $-2.0$ & $+2.8$ & 17 & 1.000 \\
+discovery & BBH & Qwen-7B-I & \texttt{fmt\_separators} & $-2.8$ & $-2.8$ & $+0.0$ & 38 & 1.000 \\
+discovery & BBH & Qwen-7B-I & \texttt{instruction\_rewrite} & $-1.6$ & $+0.0$ & $-1.6$ & 26 & 1.000 \\
+discovery & ARC & Llama-8B-I & \texttt{lex\_rewrite} & $-0.7$ & $-0.7$ & $+0.0$ & 18 & 1.000 \\
+discovery & ARC & Llama-8B-I & \texttt{lex\_typo} & $-5.7$ & $-2.0$ & $-3.7$ & 25 & 1.000 \\
+discovery & ARC & Llama-8B-I & \texttt{lex\_lowercase} & $+1.0$ & $+0.7$ & $+0.3$ & 7 & 1.000 \\
+discovery & ARC & Llama-8B-I & \texttt{struct\_inst\_first} & $-3.3$ & $-3.0$ & $-0.3$ & 25 & 1.000 \\
+discovery & ARC & Llama-8B-I & \texttt{ctx\_role} & $+0.0$ & $+0.0$ & $+0.0$ & 12 & 1.000 \\
+discovery & ARC & Llama-8B-I & \texttt{ctx\_irrelevant} & $-0.3$ & $+0.3$ & $-0.7$ & 14 & 1.000 \\
+discovery & ARC & Llama-8B-I & \texttt{fmt\_caps} & $-0.7$ & $+0.7$ & $-1.3$ & 16 & 1.000 \\
+discovery & ARC & Llama-8B-I & \texttt{fmt\_separators} & $-1.3$ & $-0.7$ & $-0.7$ & 17 & 1.000 \\
+discovery & ARC & Llama-8B-I & \texttt{instruction\_rewrite} & $+0.3$ & $-0.3$ & $+0.7$ & 20 & 1.000 \\
+discovery & ARC & Gemma-9B-I & \texttt{lex\_rewrite} & $+0.3$ & $-0.3$ & $+0.7$ & 4 & 1.000 \\
+discovery & ARC & Gemma-9B-I & \texttt{lex\_typo} & $-0.7$ & $-0.3$ & $-0.3$ & 3 & 1.000 \\
+discovery & ARC & Gemma-9B-I & \texttt{lex\_lowercase} & $-0.3$ & $-0.3$ & $+0.0$ & 0 & 1.000 \\
+discovery & ARC & Gemma-9B-I & \texttt{struct\_inst\_first} & $+0.3$ & $+0.0$ & $+0.3$ & 5 & 1.000 \\
+discovery & ARC & Gemma-9B-I & \texttt{ctx\_role} & $+0.0$ & $-1.0$ & $+1.0$ & 5 & 1.000 \\
+discovery & ARC & Gemma-9B-I & \texttt{ctx\_irrelevant} & $-1.3$ & $-0.7$ & $-0.7$ & 4 & 1.000 \\
+discovery & ARC & Gemma-9B-I & \texttt{fmt\_caps} & $+0.0$ & $+0.0$ & $+0.0$ & 2 & 1.000 \\
+discovery & ARC & Gemma-9B-I & \texttt{fmt\_separators} & $-1.7$ & $-1.7$ & $+0.0$ & 4 & 1.000 \\
+discovery & ARC & Gemma-9B-I & \texttt{instruction\_rewrite} & $+0.7$ & $+0.0$ & $+0.7$ & 6 & 1.000 \\
+discovery & ARC & Qwen-7B-I & \texttt{lex\_rewrite} & $-0.7$ & $+0.0$ & $-0.7$ & 2 & 1.000 \\
+discovery & ARC & Qwen-7B-I & \texttt{lex\_typo} & $-0.7$ & $+0.3$ & $-1.0$ & 5 & 1.000 \\
+discovery & ARC & Qwen-7B-I & \texttt{lex\_lowercase} & $-0.3$ & $-0.7$ & $+0.3$ & 3 & 1.000 \\
+discovery & ARC & Qwen-7B-I & \texttt{struct\_inst\_first} & $+0.7$ & $+0.7$ & $+0.0$ & 8 & 1.000 \\
+discovery & ARC & Qwen-7B-I & \texttt{ctx\_role} & $+0.7$ & $+0.0$ & $+0.7$ & 2 & 1.000 \\
+discovery & ARC & Qwen-7B-I & \texttt{ctx\_irrelevant} & $+0.7$ & $+0.3$ & $+0.3$ & 1 & 1.000 \\
+discovery & ARC & Qwen-7B-I & \texttt{fmt\_caps} & $+1.0$ & $+0.0$ & $+1.0$ & 3 & 1.000 \\
+discovery & ARC & Qwen-7B-I & \texttt{fmt\_separators} & $-0.7$ & $-1.0$ & $+0.3$ & 13 & 1.000 \\
+discovery & ARC & Qwen-7B-I & \texttt{instruction\_rewrite} & $+0.3$ & $+0.0$ & $+0.3$ & 1 & 1.000 \\
+\textbf{\boldmath replication} & \textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{lex\_rewrite}} & \textbf{\boldmath $+15.8$} & \textbf{\boldmath $-0.6$} & \textbf{\boldmath $+16.4$} & \textbf{\boldmath 436} & \textbf{\boldmath $<$0.001} \\
+\textbf{\boldmath replication} & \textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{lex\_typo}} & \textbf{\boldmath $-0.9$} & \textbf{\boldmath $-17.3$} & \textbf{\boldmath $+16.3$} & \textbf{\boldmath 479} & \textbf{\boldmath $<$0.001} \\
+\textbf{\boldmath replication} & \textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{lex\_lowercase}} & \textbf{\boldmath $+5.0$} & \textbf{\boldmath $+0.0$} & \textbf{\boldmath $+5.0$} & \textbf{\boldmath 158} & \textbf{\boldmath $<$0.001} \\
+\textbf{\boldmath replication} & \textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{struct\_inst\_first}} & \textbf{\boldmath $+12.6$} & \textbf{\boldmath $+2.5$} & \textbf{\boldmath $+10.1$} & \textbf{\boldmath 430} & \textbf{\boldmath $<$0.001} \\
+\textbf{\boldmath replication} & \textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{ctx\_role}} & \textbf{\boldmath $+2.3$} & \textbf{\boldmath $-4.7$} & \textbf{\boldmath $+7.0$} & \textbf{\boldmath 386} & \textbf{\boldmath 0.001} \\
+replication & MNLI & Llama-8B-I & \texttt{ctx\_irrelevant} & $-1.2$ & $-2.4$ & $+1.3$ & 169 & 1.000 \\
+replication & MNLI & Llama-8B-I & \texttt{fmt\_caps} & $-5.9$ & $-7.4$ & $+1.5$ & 276 & 1.000 \\
+\textbf{\boldmath replication} & \textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{fmt\_separators}} & \textbf{\boldmath $+6.1$} & \textbf{\boldmath $-0.9$} & \textbf{\boldmath $+7.0$} & \textbf{\boldmath 206} & \textbf{\boldmath $<$0.001} \\
+\textbf{\boldmath replication} & \textbf{\boldmath MNLI} & \textbf{\boldmath Llama-8B-I} & \textbf{\boldmath \texttt{instruction\_rewrite}} & \textbf{\boldmath $+16.3$} & \textbf{\boldmath $-0.9$} & \textbf{\boldmath $+17.3$} & \textbf{\boldmath 431} & \textbf{\boldmath $<$0.001} \\
+replication & MNLI & Gemma-9B-I & \texttt{lex\_rewrite} & $+5.8$ & $+8.5$ & $-2.7$ & 137 & 0.471 \\
+replication & MNLI & Gemma-9B-I & \texttt{lex\_typo} & $-2.0$ & $-1.3$ & $-0.7$ & 127 & 1.000 \\
+replication & MNLI & Gemma-9B-I & \texttt{lex\_lowercase} & $+0.7$ & $+0.2$ & $+0.5$ & 56 & 1.000 \\
+replication & MNLI & Gemma-9B-I & \texttt{struct\_inst\_first} & $+14.3$ & $+14.4$ & $-0.2$ & 127 & 1.000 \\
+replication & MNLI & Gemma-9B-I & \texttt{ctx\_role} & $-7.2$ & $-6.8$ & $-0.3$ & 105 & 1.000 \\
+replication & MNLI & Gemma-9B-I & \texttt{ctx\_irrelevant} & $+0.7$ & $+1.0$ & $-0.3$ & 85 & 1.000 \\
+replication & MNLI & Gemma-9B-I & \texttt{fmt\_caps} & $-2.8$ & $-2.6$ & $-0.3$ & 114 & 1.000 \\
+replication & MNLI & Gemma-9B-I & \texttt{fmt\_separators} & $+1.3$ & $-0.3$ & $+1.5$ & 94 & 1.000 \\
+replication & MNLI & Gemma-9B-I & \texttt{instruction\_rewrite} & $+7.1$ & $+8.3$ & $-1.2$ & 130 & 1.000 \\
+replication & MNLI & Qwen-7B-I & \texttt{lex\_rewrite} & $+3.8$ & $+3.9$ & $-0.2$ & 113 & 1.000 \\
+replication & MNLI & Qwen-7B-I & \texttt{lex\_typo} & $+1.3$ & $+1.4$ & $-0.1$ & 149 & 1.000 \\
+replication & MNLI & Qwen-7B-I & \texttt{lex\_lowercase} & $+0.2$ & $-0.5$ & $+0.7$ & 48 & 1.000 \\
+replication & MNLI & Qwen-7B-I & \texttt{struct\_inst\_first} & $+3.3$ & $+4.8$ & $-1.5$ & 112 & 1.000 \\
+replication & MNLI & Qwen-7B-I & \texttt{ctx\_role} & $+0.8$ & $+0.8$ & $+0.0$ & 80 & 1.000 \\
+replication & MNLI & Qwen-7B-I & \texttt{ctx\_irrelevant} & $-1.4$ & $-0.6$ & $-0.8$ & 48 & 1.000 \\
+replication & MNLI & Qwen-7B-I & \texttt{fmt\_caps} & $+1.7$ & $+0.4$ & $+1.3$ & 130 & 1.000 \\
+replication & MNLI & Qwen-7B-I & \texttt{fmt\_separators} & $+1.9$ & $+3.8$ & $-1.8$ & 93 & 1.000 \\
+replication & MNLI & Qwen-7B-I & \texttt{instruction\_rewrite} & $+5.3$ & $+5.2$ & $+0.1$ & 102 & 1.000 \\
+replication & ARC & Llama-8B-I & \texttt{lex\_rewrite} & $-0.1$ & $-0.7$ & $+0.6$ & 64 & 1.000 \\
+replication & ARC & Llama-8B-I & \texttt{lex\_typo} & $-4.7$ & $-2.9$ & $-1.8$ & 103 & 1.000 \\
+replication & ARC & Llama-8B-I & \texttt{lex\_lowercase} & $+0.5$ & $+0.3$ & $+0.1$ & 25 & 1.000 \\
+replication & ARC & Llama-8B-I & \texttt{struct\_inst\_first} & $-0.7$ & $-1.5$ & $+0.8$ & 85 & 1.000 \\
+replication & ARC & Llama-8B-I & \texttt{ctx\_role} & $-0.6$ & $+1.0$ & $-1.6$ & 64 & 1.000 \\
+replication & ARC & Llama-8B-I & \texttt{ctx\_irrelevant} & $-0.3$ & $+0.8$ & $-1.1$ & 52 & 1.000 \\
+replication & ARC & Llama-8B-I & \texttt{fmt\_caps} & $+0.9$ & $+0.1$ & $+0.8$ & 52 & 1.000 \\
+replication & ARC & Llama-8B-I & \texttt{fmt\_separators} & $-2.5$ & $+0.2$ & $-2.8$ & 79 & 0.487 \\
+replication & ARC & Llama-8B-I & \texttt{instruction\_rewrite} & $+1.5$ & $+0.5$ & $+1.0$ & 51 & 1.000 \\
+replication & ARC & Gemma-9B-I & \texttt{lex\_rewrite} & $-0.5$ & $+0.3$ & $-0.8$ & 19 & 1.000 \\
+replication & ARC & Gemma-9B-I & \texttt{lex\_typo} & $-0.8$ & $+0.1$ & $-0.9$ & 14 & 1.000 \\
+replication & ARC & Gemma-9B-I & \texttt{lex\_lowercase} & $+0.1$ & $+0.1$ & $+0.0$ & 2 & 1.000 \\
+replication & ARC & Gemma-9B-I & \texttt{struct\_inst\_first} & $-0.5$ & $+0.5$ & $-0.9$ & 22 & 1.000 \\
+replication & ARC & Gemma-9B-I & \texttt{ctx\_role} & $-0.5$ & $+0.1$ & $-0.6$ & 11 & 1.000 \\
+replication & ARC & Gemma-9B-I & \texttt{ctx\_irrelevant} & $-0.2$ & $+0.3$ & $-0.6$ & 15 & 1.000 \\
+replication & ARC & Gemma-9B-I & \texttt{fmt\_caps} & $-0.2$ & $+0.1$ & $-0.3$ & 7 & 1.000 \\
+replication & ARC & Gemma-9B-I & \texttt{fmt\_separators} & $-0.3$ & $+0.5$ & $-0.8$ & 19 & 1.000 \\
+replication & ARC & Gemma-9B-I & \texttt{instruction\_rewrite} & $-0.6$ & $+0.1$ & $-0.7$ & 16 & 1.000 \\
+replication & ARC & Qwen-7B-I & \texttt{lex\_rewrite} & $+0.0$ & $+0.3$ & $-0.3$ & 7 & 1.000 \\
+replication & ARC & Qwen-7B-I & \texttt{lex\_typo} & $+0.3$ & $+0.1$ & $+0.2$ & 18 & 1.000 \\
+replication & ARC & Qwen-7B-I & \texttt{lex\_lowercase} & $+0.3$ & $-0.1$ & $+0.5$ & 4 & 1.000 \\
+replication & ARC & Qwen-7B-I & \texttt{struct\_inst\_first} & $+0.5$ & $+0.1$ & $+0.3$ & 27 & 1.000 \\
+replication & ARC & Qwen-7B-I & \texttt{ctx\_role} & $+0.3$ & $+0.5$ & $-0.1$ & 11 & 1.000 \\
+replication & ARC & Qwen-7B-I & \texttt{ctx\_irrelevant} & $+0.3$ & $+0.1$ & $+0.2$ & 6 & 1.000 \\
+replication & ARC & Qwen-7B-I & \texttt{fmt\_caps} & $+0.5$ & $-0.2$ & $+0.7$ & 12 & 1.000 \\
+replication & ARC & Qwen-7B-I & \texttt{fmt\_separators} & $+0.1$ & $+0.2$ & $-0.1$ & 25 & 1.000 \\
+replication & ARC & Qwen-7B-I & \texttt{instruction\_rewrite} & $+0.3$ & $+0.1$ & $+0.2$ & 10 & 1.000 \\
+\end{longtable}
+}

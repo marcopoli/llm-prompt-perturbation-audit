@@ -1,0 +1,223 @@
+{
+ "hf": "google/gemma-2-2b-it",
+ "revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+ "type": "instruct",
+ "fmt": "bf16",
+ "mode": "std",
+ "attn": "eager",
+ "skip": "",
+ "torch": "2.8.0+cu129",
+ "cuda": "12.9",
+ "transformers": "5.18.0",
+ "accelerate": "1.15.0",
+ "bitsandbytes": "0.50.2",
+ "gpu": "NVIDIA GB10",
+ "python": "3.12.15",
+ "variants": {
+  "A": [
+   [
+    "bare",
+    [
+     "A"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " A"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "A"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "A"
+    ]
+   ]
+  ],
+  "B": [
+   [
+    "bare",
+    [
+     "B"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " B"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "B"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "B"
+    ]
+   ]
+  ],
+  "C": [
+   [
+    "bare",
+    [
+     "C"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " C"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "C"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "C"
+    ]
+   ]
+  ],
+  "D": [
+   [
+    "bare",
+    [
+     "D"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " D"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "D"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "D"
+    ]
+   ]
+  ],
+  "E": [
+   [
+    "bare",
+    [
+     "E"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " E"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "E"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "E"
+    ]
+   ]
+  ],
+  "F": [
+   [
+    "bare",
+    [
+     "F"
+    ]
+   ],
+   [
+    "bare",
+    [
+     " F"
+    ]
+   ],
+   [
+    "paren",
+    [
+     "(",
+     "F"
+    ]
+   ],
+   [
+    "paren",
+    [
+     " (",
+     "F"
+    ]
+   ]
+  ]
+ },
+ "dropped": [],
+ "openers": [
+  " (",
+  "("
+ ],
+ "last_hidden_normed": true,
+ "lens_err": 0.1567983627319336,
+ "has_system_role": false,
+ "args": {
+  "key": "gemma2-2b-it",
+  "hf": "",
+  "fmt": "bf16",
+  "mode": "std",
+  "skip": "",
+  "partial": "",
+  "tag": "",
+  "tasks": "mnli,bbh_date,arc",
+  "sets": "disc",
+  "conds": "orig",
+  "conds_rep": "orig",
+  "limit": 0,
+  "tokens": 24000,
+  "check": 0,
+  "no_hidden": false,
+  "no_lens": false,
+  "no_cf": false,
+  "noise_sets": "disc",
+  "items": ""
+ },
+ "base_scoring": null,
+ "quantized_linear": 0,
+ "linear_classes": [
+  "Linear"
+ ],
+ "gptqmodel": null,
+ "started": "2026-12-09 10:49:50",
+ "skip_resolved": null
+}

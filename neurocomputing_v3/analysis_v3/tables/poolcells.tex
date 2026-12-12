@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Primary effects on MultiNLI under each instruction of the pool (Section~\ref{subsec4.4}; discovery items). Rows: the effects that are significant in the primary analysis and whose perturbation can be applied to any instruction (all except the two rewrites of NF4 Llama~3.1), and the typo edit of NF4 Llama~3.1, which is not significant in the primary analysis (Section~\ref{subsec4.4}). Columns: candidate instruction (0: shared; Table~\ref{tab:pool}). Baseline accuracy in \%, paired accuracy changes in pp. Bold: $p_{\mathrm{Holm}}<0.05$ (exact McNemar test, Holm over the 63 tests of a format and instruction: three models, three tasks, seven perturbations). Candidate 0 repeats the prompts of the primary analysis in different batches, so its baseline accuracy and its effects differ from the primary analysis (Figure~\ref{fig:baseline}, Tables~\ref{tab:cells_bf16} and~\ref{tab:cells_nf4}) by at most 1.0 and 1.4\,pp (numerical noise).}\label{tab:poolcells}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Instruction & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 \\
+\midrule
+\multicolumn{11}{@{}l}{\emph{Llama 3.1 8B, bfloat16}} \\
+Baseline accuracy & 65.3 & 52.7 & 64.3 & 62.3 & 55.0 & 63.7 & 58.7 & 61.0 & 67.0 & 62.3 \\
+\texttt{lex\_typo} & \textbf{\boldmath $-14.7$} & \textbf{\boldmath $-15.0$} & $-9.0$ & $-9.0$ & $-7.3$ & \textbf{\boldmath $-22.3$} & \textbf{\boldmath $-13.7$} & \textbf{\boldmath $-12.7$} & \textbf{\boldmath $-13.0$} & \textbf{\boldmath $-14.7$} \\
+\midrule \multicolumn{11}{@{}l}{\emph{Gemma 2 9B, bfloat16}} \\
+Baseline accuracy & 58.3 & 58.3 & 68.0 & 66.3 & 63.7 & 70.3 & 66.0 & 62.0 & 62.0 & 61.0 \\
+\texttt{struct\_inst\_first} & \textbf{\boldmath $+16.3$} & \textbf{\boldmath $+16.0$} & \textbf{\boldmath $+9.0$} & \textbf{\boldmath $+10.7$} & \textbf{\boldmath $+12.0$} & $+4.7$ & $+7.7$ & \textbf{\boldmath $+14.3$} & \textbf{\boldmath $+14.0$} & \textbf{\boldmath $+13.7$} \\
+\texttt{ctx\_role} & \textbf{\boldmath $-6.0$} & \textbf{\boldmath $-7.0$} & $-3.0$ & $-6.0$ & $-5.3$ & $-2.7$ & $+2.0$ & $-3.0$ & \textbf{\boldmath $-8.3$} & $-1.3$ \\
+\midrule \multicolumn{11}{@{}l}{\emph{Llama 3.1 8B, NF4}} \\
+Baseline accuracy & 44.3 & 45.3 & 58.3 & 61.3 & 61.3 & 54.0 & 56.3 & 56.0 & 58.7 & 54.0 \\
+\texttt{struct\_inst\_first} & \textbf{\boldmath $+13.7$} & \textbf{\boldmath $+23.3$} & \textbf{\boldmath $+9.3$} & $+7.3$ & $+5.7$ & $+10.0$ & $-4.0$ & $+8.7$ & $+5.3$ & \textbf{\boldmath $+14.7$} \\
+\texttt{fmt\_separators} & \textbf{\boldmath $+7.7$} & $-1.0$ & $+1.7$ & $-0.3$ & $-0.3$ & \textbf{\boldmath $+10.7$} & $-6.0$ & $-5.3$ & $-1.0$ & $+2.0$ \\
+\texttt{lex\_lowercase} & \textbf{\boldmath $+5.7$} & $+8.3$ & $+0.0$ & $-3.7$ & $-1.0$ & $+0.0$ & $-6.0$ & $+3.7$ & $-0.3$ & $+3.0$ \\
+\texttt{lex\_typo} & $-2.7$ & $-2.3$ & $-7.7$ & $-8.3$ & \textbf{\boldmath $-13.3$} & \textbf{\boldmath $-10.7$} & \textbf{\boldmath $-17.0$} & $-10.7$ & \textbf{\boldmath $-10.7$} & $-8.7$ \\
+\midrule \multicolumn{11}{@{}l}{\emph{Gemma 2 9B, NF4}} \\
+Baseline accuracy & 58.3 & 59.0 & 66.3 & 63.0 & 62.0 & 68.3 & 64.3 & 56.3 & 60.3 & 58.3 \\
+\texttt{struct\_inst\_first} & \textbf{\boldmath $+13.7$} & \textbf{\boldmath $+13.0$} & \textbf{\boldmath $+9.0$} & \textbf{\boldmath $+13.7$} & \textbf{\boldmath $+13.0$} & $+8.0$ & $+6.0$ & \textbf{\boldmath $+17.3$} & \textbf{\boldmath $+14.7$} & \textbf{\boldmath $+14.7$} \\
+\bottomrule
+\end{tabular}
+\end{table}

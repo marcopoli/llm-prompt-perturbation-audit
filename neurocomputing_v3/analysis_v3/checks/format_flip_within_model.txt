@@ -1,0 +1,3 @@
+mnli n 4500 changed 845 pooled raw 0.9014 pooled within-model ranks 0.766 within-model pairs only 0.8293 median bf16 margin by model {'gemma2-9b-it': 5.49, 'llama31-8b-it': 0.77, 'qwen25-7b-it': 12.72}
+bbh_date n 750 changed 119 pooled raw 0.8163 pooled within-model ranks 0.8027 within-model pairs only 0.808 median bf16 margin by model {'gemma2-9b-it': 6.1, 'llama31-8b-it': 1.46, 'qwen25-7b-it': 5.37}
+arc n 3516 changed 167 pooled raw 0.9129 pooled within-model ranks 0.9163 within-model pairs only 0.925 median bf16 margin by model {'gemma2-9b-it': 10.09, 'llama31-8b-it': 6.18, 'qwen25-7b-it': 18.58}

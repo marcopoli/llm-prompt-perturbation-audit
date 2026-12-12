@@ -1,0 +1,38 @@
+{
+ "n_early": 457,
+ "at_start": 442,
+ "after_text": 15,
+ "eq_bare": 109,
+ "eq_bare_at_start": 106,
+ "start_chars_at_start": {
+  "B": 65,
+  "(B": 65,
+  "A": 63,
+  "C": 63,
+  "(A": 28,
+  "D": 23,
+  "A ": 20,
+  "(F": 20,
+  "E": 18,
+  "(D": 17
+ },
+ "starts_after_text": {
+  "The correct ": 11,
+  "The answer i": 3,
+  "The premise ": 1
+ },
+ "margin_median_early": 0.08799,
+ "margin_median_all": 5.9115850000000005,
+ "share_margin_lt05_early": 0.9431072210065645,
+ "share_margin_lt1_early": 0.9803063457330415,
+ "share_margin_lt05_all": 0.09025490196078431,
+ "share_margin_lt1_all": 0.1597843137254902,
+ "by_model_fmt": {
+  "gemma2-9b-it|bf16": 47,
+  "gemma2-9b-it|nf4": 14,
+  "llama31-8b-it|bf16": 167,
+  "llama31-8b-it|nf4": 148,
+  "qwen25-7b-it|bf16": 60,
+  "qwen25-7b-it|nf4": 21
+ }
+}

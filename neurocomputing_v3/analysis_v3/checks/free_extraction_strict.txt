@@ -1,0 +1,15 @@
+labels changed by the strict extraction: 3 of 51000 answers
+  changed: ('llama31-8b-it', 'bf16', 'bbh_date', 'instruction_rewrite', 76, 'A', 'A', nan)
+  changed: ('llama31-8b-it', 'nf4', 'bbh_date', 'instruction_rewrite', 173, 'A', 'A', nan)
+  changed: ('llama31-8b-it', 'nf4', 'bbh_date', 'lex_typo', 76, 'A', 'A', nan)
+solution-first answers 358 accuracy original 79.1 strict 78.2
+effects with a different delta: 3 max |diff| pp 0.4
+                                                acc_base       delta           p27             p81        
+ext                                                fpred spred fpred spred   fpred   spred   fpred   spred
+model         fmt  task     cond                                                                          
+llama31-8b-it bf16 bbh_date instruction_rewrite     48.0  48.0   2.0   1.6  1.0000  1.0000  1.0000  1.0000
+              nf4  bbh_date instruction_rewrite     47.2  47.2   8.8   8.4  0.0669  0.0966  0.2325  0.3359
+                            lex_typo                47.2  47.2   0.8   0.4  1.0000  1.0000  1.0000  1.0000
+p27 significant original 10 strict 10 same set True
+p81 significant original 10 strict 10 same set True
+Gemma NF4 BBH rewrite: {('acc_base', 'fpred'): 57.6, ('acc_base', 'spred'): 57.6, ('delta', 'fpred'): 13.2, ('delta', 'spred'): 13.2, ('p27', 'fpred'): 0.0, ('p27', 'spred'): 0.0, ('p81', 'fpred'): 0.0, ('p81', 'spred'): 0.0}

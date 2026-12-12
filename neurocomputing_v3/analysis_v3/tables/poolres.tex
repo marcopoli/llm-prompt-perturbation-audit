@@ -1,0 +1,43 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Instruction pool, core instruction models, discovery items (Section~\ref{subsec4.4}; instructions in Table~\ref{tab:pool}). Baseline accuracy (\%) of the shared instruction (candidate 0), of the best and the worst of the ten instructions, and rank of the shared instruction (1: best; ties share the better rank). Selected: accuracy on the held-out half of the instruction that is best on the other half. $\Delta_{\max}$ and $\Delta_{\min}$: paired accuracy change (pp) on the held-out half of the automatic perturbation (of seven) with the largest and with the smallest change on the other half, under the shared and under the selected instruction. Choosing the perturbation on the other half avoids the upward bias of a maximum taken on the held-out half; where no perturbation has a real effect, $\Delta_{\max}$ can therefore be negative and $\Delta_{\min}$ positive. Held-out values are means over both directions of 1{,}000 random half splits (descriptive, without a test). Candidate 0 repeats the prompts of the primary analysis in different batches, so its accuracy differs from the primary baselines (Figure~\ref{fig:baseline}) by at most 1.0\,pp (numerical noise).}\label{tab:poolres}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Llama 3.1 8B} & \multicolumn{2}{c}{Gemma 2 9B} & \multicolumn{2}{c}{Qwen 2.5 7B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & bfloat16 & NF4 & bfloat16 & NF4 & bfloat16 & NF4 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{MultiNLI (300 items)}} \\
+Shared instruction & 65.3 & 44.3 & 58.3 & 58.3 & 81.3 & 80.3 \\
+Best of ten & 67.0 & 61.3 & 70.3 & 68.3 & 86.7 & 85.0 \\
+Worst of ten & 52.7 & 44.3 & 58.3 & 56.3 & 67.0 & 68.3 \\
+Rank of the shared & 2 & 10 & 9 & 8 & 9 & 8 \\
+Selected (held out) & 64.2 & 59.4 & 68.7 & 66.6 & 85.2 & 83.1 \\
+$\Delta_{\max}$, shared & $+3.2$ & $+13.4$ & $+16.3$ & $+13.7$ & $+4.3$ & $+1.1$ \\
+$\Delta_{\max}$, selected & $+3.7$ & $+7.5$ & $+5.8$ & $+8.9$ & $+1.2$ & $+0.9$ \\
+$\Delta_{\min}$, shared & $-14.6$ & $-3.1$ & $-5.4$ & $-5.4$ & $+0.7$ & $+2.4$ \\
+$\Delta_{\min}$, selected & $-13.3$ & $-9.2$ & $-1.2$ & $-2.6$ & $-3.6$ & $-0.1$ \\
+\midrule \multicolumn{7}{@{}l}{\emph{BBH (250 items)}} \\
+Shared instruction & 48.0 & 46.0 & 58.4 & 57.6 & 57.6 & 60.0 \\
+Best of ten & 48.0 & 47.6 & 59.2 & 58.8 & 58.8 & 60.0 \\
+Worst of ten & 39.6 & 41.2 & 56.0 & 54.4 & 55.2 & 57.2 \\
+Rank of the shared & 1 & 5 & 3 & 5 & 5 & 1 \\
+Selected (held out) & 45.9 & 45.0 & 58.1 & 57.4 & 57.4 & 58.5 \\
+$\Delta_{\max}$, shared & $+0.4$ & $+0.2$ & $-1.1$ & $-0.5$ & $-0.9$ & $+0.7$ \\
+$\Delta_{\max}$, selected & $+1.4$ & $+0.4$ & $+0.7$ & $+0.0$ & $+0.0$ & $+1.2$ \\
+$\Delta_{\min}$, shared & $+1.1$ & $-2.4$ & $+0.8$ & $+1.3$ & $-0.6$ & $-2.5$ \\
+$\Delta_{\min}$, selected & $+1.1$ & $-0.8$ & $-0.3$ & $+0.3$ & $-1.9$ & $-0.6$ \\
+\midrule \multicolumn{7}{@{}l}{\emph{ARC (300 items)}} \\
+Shared instruction & 81.7 & 80.3 & 92.0 & 91.0 & 89.3 & 89.7 \\
+Best of ten & 84.7 & 81.7 & 92.0 & 91.7 & 89.3 & 90.3 \\
+Worst of ten & 80.0 & 77.7 & 90.7 & 90.0 & 89.0 & 88.3 \\
+Rank of the shared & 6 & 4 & 1 & 5 & 1 & 4 \\
+Selected (held out) & 84.3 & 80.8 & 91.8 & 90.8 & 89.1 & 89.5 \\
+$\Delta_{\max}$, shared & $-0.5$ & $+0.8$ & $-0.6$ & $-0.5$ & $+0.2$ & $+0.1$ \\
+$\Delta_{\max}$, selected & $-1.0$ & $+0.1$ & $-0.5$ & $+0.1$ & $+0.2$ & $+0.3$ \\
+$\Delta_{\min}$, shared & $-1.9$ & $-4.9$ & $-0.9$ & $-0.9$ & $-0.7$ & $+0.0$ \\
+$\Delta_{\min}$, selected & $-2.4$ & $-4.8$ & $-0.8$ & $-0.9$ & $-0.3$ & $-0.3$ \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,1359 @@
+{
+ "falcon3-7b-it": {
+  "hf": "tiiuae/Falcon3-7B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "1e57a0ecd176c7c139f289c60a74e57f887c3dfb"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.03127861022949219,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 14:47:56"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.002510547637939453,
+    "quantized_linear": 196,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 15:06:34"
+   }
+  },
+  "dropped": [
+   "[' (A', 3]",
+   "[' (B', 3]",
+   "[' (C', 3]",
+   "[' (D', 3]",
+   "[' (E', 3]",
+   "[' (F', 3]"
+  ],
+  "openers": [
+   "("
+  ],
+  "has_system_role": true,
+  "params": 7455550464
+ },
+ "gemma2-2b-it": {
+  "hf": "google/gemma-2-2b-it",
+  "type": "instruct",
+  "revisions": [
+   "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8"
+  ],
+  "attn": [
+   "eager"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.1567983627319336,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 10:49:50"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.011708259582519531,
+    "quantized_linear": 182,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 11:00:35"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " (",
+   "("
+  ],
+  "has_system_role": false,
+  "params": 2614341888
+ },
+ "gemma2-9b-base": {
+  "hf": "google/gemma-2-9b",
+  "type": "base",
+  "revisions": [
+   "33c193028431c2fde6c6e51f29e6f17b60cbfac6"
+  ],
+  "attn": [
+   "eager"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.17218255996704102,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 02:56:21"
+   },
+   "bf16_cue": {
+    "fmt": "bf16",
+    "mode": "cue",
+    "lens_err": 0.17218255996704102,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 08:03:27"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.018603801727294922,
+    "quantized_linear": 294,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 04:47:50"
+   },
+   "nf4_cue": {
+    "fmt": "nf4",
+    "mode": "cue",
+    "lens_err": 0.018603801727294922,
+    "quantized_linear": 294,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 08:32:38"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " (",
+   "("
+  ],
+  "has_system_role": false,
+  "params": 9241705984
+ },
+ "gemma2-9b-it": {
+  "hf": "google/gemma-2-9b-it",
+  "type": "instruct",
+  "revisions": [
+   "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+  ],
+  "attn": [
+   "eager"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.15747737884521484,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-08 17:58:16"
+   },
+   "bf16_pool": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.15747737884521484,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-11 06:15:07"
+   },
+   "fp16": {
+    "fmt": "fp16",
+    "mode": "std",
+    "lens_err": 0.020420074462890625,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-10 05:25:58"
+   },
+   "fp4": {
+    "fmt": "fp4",
+    "mode": "std",
+    "lens_err": 0.015423774719238281,
+    "quantized_linear": 294,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 02:41:39"
+   },
+   "int8": {
+    "fmt": "int8",
+    "mode": "std",
+    "lens_err": 0.020934104919433594,
+    "quantized_linear": 294,
+    "linear_classes": [
+     "Linear",
+     "Linear8bitLt"
+    ],
+    "started": "2026-12-10 03:19:10"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.009791374206542969,
+    "quantized_linear": 294,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-08 19:53:43"
+   },
+   "nf4_bf16": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.1685647964477539,
+    "quantized_linear": 294,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 04:52:43"
+   },
+   "nf4_pool": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.009791374206542969,
+    "quantized_linear": 294,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-11 08:30:43"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " (",
+   "("
+  ],
+  "has_system_role": false,
+  "params": 9241705984
+ },
+ "granite31-8b-it": {
+  "hf": "ibm-granite/granite-3.1-8b-instruct",
+  "type": "instruct",
+  "revisions": [
+   "4009206d5fc95d2e65a7b7633e159d6e97e25d35"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.05521345138549805,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 15:30:01"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.0076732635498046875,
+    "quantized_linear": 280,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 16:03:17"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " (",
+   "("
+  ],
+  "has_system_role": true,
+  "params": 8170848256
+ },
+ "llama31-8b-base": {
+  "hf": "unsloth/Meta-Llama-3.1-8B",
+  "type": "base",
+  "revisions": [
+   "e9a141a2091ea561b96483212645a2a05e6f99fc"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.06742143630981445,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-08 23:31:25"
+   },
+   "bf16_cue": {
+    "fmt": "bf16",
+    "mode": "cue",
+    "lens_err": 0.06742143630981445,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 06:55:50"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.004547595977783203,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 00:36:13"
+   },
+   "nf4_cue": {
+    "fmt": "nf4",
+    "mode": "cue",
+    "lens_err": 0.004547595977783203,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 07:12:04"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": false,
+  "params": 8030261248
+ },
+ "llama31-8b-it-awq": {
+  "hf": "hugging-quants/Meta-Llama-3.1-8B-Instruct-AWQ-INT4",
+  "type": "instruct",
+  "revisions": [
+   "db1f81ad4b8c7e39777509fac66c652eb0a52f91"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "awq": {
+    "fmt": "awq",
+    "mode": "std",
+    "lens_err": 0.010800361633300781,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "AwqTorchLinear",
+     "Linear"
+    ],
+    "started": "2026-12-10 06:03:33"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": null
+ },
+ "llama31-8b-it-gptq": {
+  "hf": "hugging-quants/Meta-Llama-3.1-8B-Instruct-GPTQ-INT4",
+  "type": "instruct",
+  "revisions": [
+   "f184d2b18e2b7c257af79aa0bc53ef3ee505caa2"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "gptq": {
+    "fmt": "gptq",
+    "mode": "std",
+    "lens_err": 0.014760017395019531,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "TorchLinear"
+    ],
+    "started": "2026-12-10 07:42:14"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": null
+ },
+ "llama31-8b-it": {
+  "hf": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "a2856192dd7c25b842431f39c179a6c2c2f627d1"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.08359265327453613,
+    "quantized_linear": 0,
+    "linear_classes": null,
+    "started": "2026-12-08 12:21:59"
+   },
+   "bf16_nosys": {
+    "fmt": "bf16",
+    "mode": "nosys",
+    "lens_err": 0.08359265327453613,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 23:20:50"
+   },
+   "bf16_pool": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.08359265327453613,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-10 22:47:54"
+   },
+   "fp16": {
+    "fmt": "fp16",
+    "mode": "std",
+    "lens_err": 0.009235382080078125,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-10 02:16:49"
+   },
+   "fp4": {
+    "fmt": "fp4",
+    "mode": "std",
+    "lens_err": 0.008424758911132812,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 01:05:01"
+   },
+   "int8": {
+    "fmt": "int8",
+    "mode": "std",
+    "lens_err": 0.013566970825195312,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "Linear8bitLt"
+    ],
+    "started": "2026-12-10 01:29:53"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.011313438415527344,
+    "quantized_linear": 224,
+    "linear_classes": null,
+    "started": "2026-12-08 13:28:33"
+   },
+   "nf4_bf16": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.08762741088867188,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 08:53:36"
+   },
+   "nf4_bf16_p_attn": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.10794258117675781,
+    "quantized_linear": 128,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 11:16:04"
+   },
+   "nf4_bf16_p_mlp": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.11635684967041016,
+    "quantized_linear": 96,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 11:45:45"
+   },
+   "nf4_bf16_p_q0": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.14995384216308594,
+    "quantized_linear": 56,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 09:16:39"
+   },
+   "nf4_bf16_p_q1": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.06995773315429688,
+    "quantized_linear": 56,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 09:46:49"
+   },
+   "nf4_bf16_p_q2": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.1134786605834961,
+    "quantized_linear": 56,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 10:16:44"
+   },
+   "nf4_bf16_p_q3": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.15873050689697266,
+    "quantized_linear": 56,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 10:46:28"
+   },
+   "nf4_nosys": {
+    "fmt": "nf4",
+    "mode": "nosys",
+    "lens_err": 0.011313438415527344,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 23:40:16"
+   },
+   "nf4_pool": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.011313438415527344,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-11 00:27:58"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": 8030261248
+ },
+ "llama32-3b-it": {
+  "hf": "meta-llama/Llama-3.2-3B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "0cb88a4f764b7a12671c53f0838cd831a0843b95"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.09071159362792969,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 10:29:23"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.008146286010742188,
+    "quantized_linear": 196,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 10:38:50"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": 3212749824
+ },
+ "mistral-7b-it": {
+  "hf": "mistralai/Mistral-7B-Instruct-v0.3",
+  "type": "instruct",
+  "revisions": [
+   "c170c708c41dac9275d15a8fff4eca08d52bab71"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.04297065734863281,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 09:06:33"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.0046367645263671875,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 09:26:49"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   "("
+  ],
+  "has_system_role": true,
+  "params": 7248023552
+ },
+ "olmo2-13b-it": {
+  "hf": "allenai/OLMo-2-1124-13B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "3a5c85baefbb1896a54d56fe2e76c0395627ddf4"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.036744117736816406,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 13:04:08"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.0018939971923828125,
+    "quantized_linear": 280,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 13:40:50"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": 13716198400
+ },
+ "olmo2-7b-it": {
+  "hf": "allenai/OLMo-2-1124-7B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "470b1fba1ae01581f270116362ee4aa1b97f4c84"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.05383872985839844,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-10 12:14:35"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.008717060089111328,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 12:34:16"
+   },
+   "nf4_bf16": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.02796459197998047,
+    "quantized_linear": 224,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 12:59:25"
+   },
+   "nf4_bf16_p_attn": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.029352664947509766,
+    "quantized_linear": 128,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 15:22:52"
+   },
+   "nf4_bf16_p_mlp": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.06459808349609375,
+    "quantized_linear": 96,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 15:51:07"
+   },
+   "nf4_bf16_p_q0": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.04117250442504883,
+    "quantized_linear": 56,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 13:27:31"
+   },
+   "nf4_bf16_p_q1": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.04259347915649414,
+    "quantized_linear": 56,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 13:57:06"
+   },
+   "nf4_bf16_p_q2": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.08294868469238281,
+    "quantized_linear": 56,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 14:25:41"
+   },
+   "nf4_bf16_p_q3": {
+    "fmt": "nf4_bf16",
+    "mode": "std",
+    "lens_err": 0.0878448486328125,
+    "quantized_linear": 56,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 14:54:30"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": 7298617344
+ },
+ "phi35-mini-it": {
+  "hf": "microsoft/Phi-3.5-mini-instruct",
+  "type": "instruct",
+  "revisions": [
+   "2fe192450127e6a83f7441aef6e3ca586c338b77"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.2515430450439453,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 14:19:34"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.022075653076171875,
+    "quantized_linear": 128,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 14:31:56"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   "("
+  ],
+  "has_system_role": true,
+  "params": 3821079552
+ },
+ "qwen25-0.5b-base": {
+  "hf": "Qwen/Qwen2.5-0.5B",
+  "type": "base",
+  "revisions": [
+   "060db6499f32faf8b98477b0a26969ef7d8b9987"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.04468870162963867,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 18:26:21"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.004444599151611328,
+    "quantized_linear": 168,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 18:29:39"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": false,
+  "params": 494032768
+ },
+ "qwen25-0.5b-it": {
+  "hf": "Qwen/Qwen2.5-0.5B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "7ae557604adf67be50417f59c2c2f167def9a775"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.05366945266723633,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 18:03:51"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.005970954895019531,
+    "quantized_linear": 168,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 18:07:28"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": 494032768
+ },
+ "qwen25-1.5b-base": {
+  "hf": "Qwen/Qwen2.5-1.5B",
+  "type": "base",
+  "revisions": [
+   "8faed761d45a263340a0528343f099c05c9a4323"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.06925487518310547,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 18:33:40"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.007441043853759766,
+    "quantized_linear": 196,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 18:39:35"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": false,
+  "params": 1543714304
+ },
+ "qwen25-1.5b-it": {
+  "hf": "Qwen/Qwen2.5-1.5B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.1220388412475586,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 18:11:45"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.01587677001953125,
+    "quantized_linear": 196,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 18:18:35"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": 1543714304
+ },
+ "qwen25-14b-it": {
+  "hf": "Qwen/Qwen2.5-14B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.1630401611328125,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 11:32:59"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.012432098388671875,
+    "quantized_linear": 336,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 12:15:30"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": 14770033664
+ },
+ "qwen25-3b-base": {
+  "hf": "Qwen/Qwen2.5-3B",
+  "type": "base",
+  "revisions": [
+   "3aab1f1954e9cc14eb9509a215f9e5ca08227a9b"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.05747222900390625,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 18:46:51"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.009281635284423828,
+    "quantized_linear": 252,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 18:56:32"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": false,
+  "params": 3085938688
+ },
+ "qwen25-3b-it": {
+  "hf": "Qwen/Qwen2.5-3B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.14379501342773438,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 11:13:23"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.017993927001953125,
+    "quantized_linear": 252,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 11:21:44"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": 3085938688
+ },
+ "qwen25-7b-base": {
+  "hf": "Qwen/Qwen2.5-7B",
+  "type": "base",
+  "revisions": [
+   "d149729398750b98c0af14eb82c78cfe92750796"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.10046958923339844,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 01:57:26"
+   },
+   "bf16_cue": {
+    "fmt": "bf16",
+    "mode": "cue",
+    "lens_err": 0.10046958923339844,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 07:31:20"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.009454727172851562,
+    "quantized_linear": 196,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-08 22:14:32"
+   },
+   "nf4_cue": {
+    "fmt": "nf4",
+    "mode": "cue",
+    "lens_err": 0.009454727172851562,
+    "quantized_linear": 196,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 07:46:25"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": false,
+  "params": 7615616512
+ },
+ "qwen25-7b-it": {
+  "hf": "Qwen/Qwen2.5-7B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "a09a35458c702b33eeacc393d103063234e8bc28"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.12194252014160156,
+    "quantized_linear": 0,
+    "linear_classes": null,
+    "started": "2026-12-08 15:09:20"
+   },
+   "bf16_nosys": {
+    "fmt": "bf16",
+    "mode": "nosys",
+    "lens_err": 0.12194252014160156,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-10 00:02:10"
+   },
+   "bf16_pool": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.12194252014160156,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-11 02:37:45"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.021175384521484375,
+    "quantized_linear": 196,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-08 16:24:15"
+   },
+   "nf4_nosys": {
+    "fmt": "nf4",
+    "mode": "nosys",
+    "lens_err": 0.021175384521484375,
+    "quantized_linear": 196,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-10 00:20:41"
+   },
+   "nf4_pool": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.021175384521484375,
+    "quantized_linear": 196,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-11 04:08:40"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " ("
+  ],
+  "has_system_role": true,
+  "params": 7615616512
+ },
+ "smollm2-1.7b-it": {
+  "hf": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "type": "instruct",
+  "revisions": [
+   "31b70e2e869a7173562077fd711b654946d38674"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.05419802665710449,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 17:46:14"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.0062713623046875,
+    "quantized_linear": 168,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 17:54:22"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   " (",
+   "("
+  ],
+  "has_system_role": true,
+  "params": 1711376384
+ },
+ "yi15-9b-it": {
+  "hf": "01-ai/Yi-1.5-9B-Chat",
+  "type": "instruct",
+  "revisions": [
+   "1a0fc698cf883c4f5c325f026ca79f0ebd9955a5"
+  ],
+  "attn": [
+   "sdpa"
+  ],
+  "runs": {
+   "bf16": {
+    "fmt": "bf16",
+    "mode": "std",
+    "lens_err": 0.14438152313232422,
+    "quantized_linear": 0,
+    "linear_classes": [
+     "Linear"
+    ],
+    "started": "2026-12-09 16:43:53"
+   },
+   "nf4": {
+    "fmt": "nf4",
+    "mode": "std",
+    "lens_err": 0.013588905334472656,
+    "quantized_linear": 336,
+    "linear_classes": [
+     "Linear",
+     "Linear4bit"
+    ],
+    "started": "2026-12-09 17:14:16"
+   }
+  },
+  "dropped": [],
+  "openers": [
+   "("
+  ],
+  "has_system_role": true,
+  "params": 8829407232
+ }
+}

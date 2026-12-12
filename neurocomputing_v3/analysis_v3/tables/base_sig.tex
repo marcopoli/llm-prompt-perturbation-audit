@@ -1,0 +1,63 @@
+{\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}lllllrrrr@{}}
+\caption{Base models: all effects with Holm-corrected $p<0.05$ on the discovery set (exact McNemar test, Holm over the 27 tests of one model, format, and cue setting). Acc: baseline accuracy (\%); $\Delta_{\mathrm{acc}}$ in percentage points; FR: paired flip rate (\%).}\label{tab:base_sig}\\
+\toprule
+Model & Format & Cue & Task & Perturbation & Acc & $\Delta_{\mathrm{acc}}$ & FR & $p_{\mathrm{Holm}}$ \\
+\midrule
+\endfirsthead
+\multicolumn{9}{l}{\emph{Table~\ref{tab:base_sig} continued from previous page}}\\
+\toprule
+Model & Format & Cue & Task & Perturbation & Acc & $\Delta_{\mathrm{acc}}$ & FR & $p_{\mathrm{Holm}}$ \\
+\midrule
+\endhead
+\midrule
+\multicolumn{9}{r}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Llama 3.1 8B & bfloat16 & no & ARC & \texttt{fmt\_caps} & 25.3 & $+5.0$ & 5.3 & 0.002 \\
+Llama 3.1 8B & bfloat16 & yes & MNLI & \texttt{struct\_inst\_first} & 32.7 & $+15.0$ & 42.0 & $<$0.001 \\
+Llama 3.1 8B & NF4 & no & ARC & \texttt{fmt\_caps} & 24.0 & $+5.0$ & 5.0 & 0.002 \\
+Llama 3.1 8B & NF4 & yes & MNLI & \texttt{struct\_inst\_first} & 29.7 & $+8.0$ & 30.7 & 0.010 \\
+Gemma 2 9B & NF4 & no & ARC & \texttt{struct\_inst\_first} & 24.0 & $+8.7$ & 26.0 & 0.008 \\
+Qwen 2.5 7B & bfloat16 & no & MNLI & \texttt{ctx\_irrelevant} & 55.3 & $-18.0$ & 21.7 & $<$0.001 \\
+Qwen 2.5 7B & bfloat16 & no & MNLI & \texttt{struct\_inst\_first} & 55.3 & $+10.3$ & 32.0 & 0.005 \\
+Qwen 2.5 7B & bfloat16 & no & MNLI & \texttt{fmt\_caps} & 55.3 & $+15.3$ & 20.7 & $<$0.001 \\
+Qwen 2.5 7B & bfloat16 & no & MNLI & \texttt{lex\_rewrite} & 55.3 & $+24.3$ & 38.0 & $<$0.001 \\
+Qwen 2.5 7B & bfloat16 & no & MNLI & \texttt{instruction\_rewrite} & 55.3 & $+28.0$ & 37.3 & $<$0.001 \\
+Qwen 2.5 7B & bfloat16 & no & BBH & \texttt{lex\_lowercase} & 46.4 & $+8.4$ & 20.4 & 0.007 \\
+Qwen 2.5 7B & bfloat16 & no & BBH & \texttt{struct\_inst\_first} & 46.4 & $+13.2$ & 43.6 & 0.005 \\
+Qwen 2.5 7B & bfloat16 & no & ARC & \texttt{ctx\_role} & 89.7 & $-60.7$ & 68.0 & $<$0.001 \\
+Qwen 2.5 7B & bfloat16 & no & ARC & \texttt{lex\_rewrite} & 89.7 & $-47.3$ & 54.0 & $<$0.001 \\
+Qwen 2.5 7B & bfloat16 & no & ARC & \texttt{lex\_typo} & 89.7 & $-41.3$ & 47.0 & $<$0.001 \\
+Qwen 2.5 7B & bfloat16 & no & ARC & \texttt{fmt\_caps} & 89.7 & $-37.0$ & 43.3 & $<$0.001 \\
+Qwen 2.5 7B & bfloat16 & no & ARC & \texttt{fmt\_separators} & 89.7 & $-31.7$ & 36.7 & $<$0.001 \\
+Qwen 2.5 7B & bfloat16 & no & ARC & \texttt{ctx\_irrelevant} & 89.7 & $-7.3$ & 11.0 & 0.001 \\
+Qwen 2.5 7B & bfloat16 & no & ARC & \texttt{lex\_lowercase} & 89.7 & $-5.7$ & 8.7 & 0.007 \\
+Qwen 2.5 7B & bfloat16 & yes & MNLI & \texttt{ctx\_irrelevant} & 88.0 & $-5.7$ & 8.3 & 0.025 \\
+Qwen 2.5 7B & NF4 & no & MNLI & \texttt{ctx\_irrelevant} & 40.7 & $-5.7$ & 21.7 & 0.001 \\
+Qwen 2.5 7B & NF4 & no & MNLI & \texttt{struct\_inst\_first} & 40.7 & $+10.0$ & 36.3 & 0.007 \\
+Qwen 2.5 7B & NF4 & no & MNLI & \texttt{lex\_typo} & 40.7 & $+18.0$ & 33.7 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & MNLI & \texttt{lex\_rewrite} & 40.7 & $+19.0$ & 30.3 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & MNLI & \texttt{fmt\_caps} & 40.7 & $+19.3$ & 34.3 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & MNLI & \texttt{instruction\_rewrite} & 40.7 & $+21.7$ & 30.3 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & BBH & \texttt{ctx\_role} & 42.4 & $-16.8$ & 72.8 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & BBH & \texttt{lex\_typo} & 42.4 & $-13.6$ & 62.4 & 0.002 \\
+Qwen 2.5 7B & NF4 & no & BBH & \texttt{fmt\_caps} & 42.4 & $-13.6$ & 58.0 & 0.002 \\
+Qwen 2.5 7B & NF4 & no & BBH & \texttt{instruction\_rewrite} & 42.4 & $-10.0$ & 53.2 & 0.028 \\
+Qwen 2.5 7B & NF4 & no & BBH & \texttt{struct\_inst\_first} & 42.4 & $+15.2$ & 46.0 & 0.002 \\
+Qwen 2.5 7B & NF4 & no & ARC & \texttt{ctx\_role} & 84.3 & $-59.3$ & 68.0 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & ARC & \texttt{lex\_typo} & 84.3 & $-45.0$ & 53.3 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & ARC & \texttt{lex\_rewrite} & 84.3 & $-31.7$ & 39.0 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & ARC & \texttt{fmt\_separators} & 84.3 & $-27.7$ & 36.0 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & ARC & \texttt{fmt\_caps} & 84.3 & $-23.3$ & 30.0 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & ARC & \texttt{lex\_lowercase} & 84.3 & $-13.0$ & 19.0 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & no & ARC & \texttt{instruction\_rewrite} & 84.3 & $-8.3$ & 17.0 & 0.002 \\
+Qwen 2.5 7B & NF4 & no & ARC & \texttt{ctx\_irrelevant} & 84.3 & $-6.3$ & 13.0 & 0.013 \\
+Qwen 2.5 7B & NF4 & yes & MNLI & \texttt{struct\_inst\_first} & 88.0 & $-9.3$ & 17.0 & 0.002 \\
+Qwen 2.5 7B & NF4 & yes & MNLI & \texttt{ctx\_irrelevant} & 88.0 & $-7.7$ & 9.7 & $<$0.001 \\
+Qwen 2.5 7B & NF4 & yes & MNLI & \texttt{lex\_typo} & 88.0 & $-6.0$ & 9.3 & 0.013 \\
+Qwen 2.5 7B & NF4 & yes & MNLI & \texttt{fmt\_separators} & 88.0 & $-5.7$ & 9.0 & 0.036 \\
+\end{longtable}
+}

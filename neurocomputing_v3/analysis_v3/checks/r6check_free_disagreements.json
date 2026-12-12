@@ -1,0 +1,139 @@
+{
+ "n": 51000,
+ "disagree": 742,
+ "none": 82,
+ "early": 457,
+ "sol": 358,
+ "early_short": 430,
+ "sol_agree": 155,
+ "sol_disagree": 203,
+ "check_sum": 742,
+ "cue_noise": [
+  {
+   "model": "llama31-8b-base",
+   "fmt": "bf16",
+   "task": "mnli",
+   "noise_flip": 3.0,
+   "noise_n": 300
+  },
+  {
+   "model": "llama31-8b-base",
+   "fmt": "bf16",
+   "task": "bbh_date",
+   "noise_flip": 2.0,
+   "noise_n": 250
+  },
+  {
+   "model": "llama31-8b-base",
+   "fmt": "bf16",
+   "task": "arc",
+   "noise_flip": 0.0,
+   "noise_n": 300
+  },
+  {
+   "model": "llama31-8b-base",
+   "fmt": "nf4",
+   "task": "mnli",
+   "noise_flip": 0.33333333333333337,
+   "noise_n": 300
+  },
+  {
+   "model": "llama31-8b-base",
+   "fmt": "nf4",
+   "task": "bbh_date",
+   "noise_flip": 0.4,
+   "noise_n": 250
+  },
+  {
+   "model": "llama31-8b-base",
+   "fmt": "nf4",
+   "task": "arc",
+   "noise_flip": 0.33333333333333337,
+   "noise_n": 300
+  },
+  {
+   "model": "qwen25-7b-base",
+   "fmt": "bf16",
+   "task": "mnli",
+   "noise_flip": 0.0,
+   "noise_n": 300
+  },
+  {
+   "model": "qwen25-7b-base",
+   "fmt": "bf16",
+   "task": "bbh_date",
+   "noise_flip": 1.2,
+   "noise_n": 250
+  },
+  {
+   "model": "qwen25-7b-base",
+   "fmt": "bf16",
+   "task": "arc",
+   "noise_flip": 0.6666666666666667,
+   "noise_n": 300
+  },
+  {
+   "model": "qwen25-7b-base",
+   "fmt": "nf4",
+   "task": "mnli",
+   "noise_flip": 0.6666666666666667,
+   "noise_n": 300
+  },
+  {
+   "model": "qwen25-7b-base",
+   "fmt": "nf4",
+   "task": "bbh_date",
+   "noise_flip": 0.0,
+   "noise_n": 250
+  },
+  {
+   "model": "qwen25-7b-base",
+   "fmt": "nf4",
+   "task": "arc",
+   "noise_flip": 0.33333333333333337,
+   "noise_n": 300
+  },
+  {
+   "model": "gemma2-9b-base",
+   "fmt": "bf16",
+   "task": "mnli",
+   "noise_flip": 3.3333333333333335,
+   "noise_n": 300
+  },
+  {
+   "model": "gemma2-9b-base",
+   "fmt": "bf16",
+   "task": "bbh_date",
+   "noise_flip": 2.0,
+   "noise_n": 250
+  },
+  {
+   "model": "gemma2-9b-base",
+   "fmt": "bf16",
+   "task": "arc",
+   "noise_flip": 1.0,
+   "noise_n": 300
+  },
+  {
+   "model": "gemma2-9b-base",
+   "fmt": "nf4",
+   "task": "mnli",
+   "noise_flip": 1.3333333333333335,
+   "noise_n": 300
+  },
+  {
+   "model": "gemma2-9b-base",
+   "fmt": "nf4",
+   "task": "bbh_date",
+   "noise_flip": 0.8,
+   "noise_n": 250
+  },
+  {
+   "model": "gemma2-9b-base",
+   "fmt": "nf4",
+   "task": "arc",
+   "noise_flip": 0.0,
+   "noise_n": 300
+  }
+ ]
+}

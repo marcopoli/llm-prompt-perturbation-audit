@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Paired accuracy change (pp) of the nine perturbations on MultiNLI in every format of the weight-format panel, discovery items (Section~\ref{subsec4.9}; formats as in Table~\ref{tab:formats}). Bold: $p_{\mathrm{Holm}}<0.05$ (exact McNemar test, Holm over the 27 tests of a model and format on the three tasks). Underlined: the effect differs from bfloat16 (sign-flip test, Holm over the 27 cells of a model and format). These families are smaller than those of the primary tests (Tables~\ref{tab:cells_nf4} and~\ref{tab:interaction}), so the typo effects of NF4 Llama~3.1 (the MultiNLI difference and the ARC harm) count as significant here but not there. No effect on BBH is significant in any format; on ARC, the significant effects are \texttt{lex\_typo} of Llama~3.1 in NF4 ($-5.7$), NF4 with bfloat16 compute ($-6.7$), and AWQ ($-7.3$).}\label{tab:formatsmnli}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+\multicolumn{9}{@{}l}{\emph{Llama 3.1 8B Instruct}} \\
+Weights & bfloat16 & float16 & NF4 & NF4 & FP4 & INT8 & AWQ & GPTQ \\
+Compute & bfloat16 & float16 & float16 & bfloat16 & float16 & float16 & float16 & float16 \\
+\cmidrule(lr){2-9}
+Baseline accuracy & 65.7 & 66.0 & 44.3 & 44.3 & 61.3 & 63.3 & 59.7 & 61.0 \\
+\texttt{lex\_rewrite} & $+0.0$ & $+0.0$ & \underline{\textbf{\boldmath $+18.7$}} & \underline{\textbf{\boldmath $+19.3$}} & $+2.0$ & $+1.3$ & $-2.0$ & \underline{\textbf{\boldmath $-10.3$}} \\
+\texttt{lex\_typo} & \textbf{\boldmath $-15.0$} & \textbf{\boldmath $-15.3$} & \underline{$-3.0$} & \underline{$-2.3$} & \textbf{\boldmath $-13.3$} & \textbf{\boldmath $-14.3$} & \textbf{\boldmath $-10.3$} & \textbf{\boldmath $-15.3$} \\
+\texttt{lex\_lowercase} & $+0.7$ & $+0.3$ & \textbf{\boldmath $+5.7$} & \textbf{\boldmath $+5.3$} & $-2.0$ & $+0.7$ & $+1.7$ & $+0.0$ \\
+\texttt{struct\_inst\_first} & $+4.7$ & $+3.7$ & \textbf{\boldmath $+13.3$} & \textbf{\boldmath $+13.7$} & $+3.3$ & $+6.3$ & \textbf{\boldmath $+6.3$} & $+5.0$ \\
+\texttt{ctx\_role} & $-5.3$ & $-4.7$ & $+0.7$ & $+0.7$ & $-2.7$ & $-1.3$ & $-3.0$ & $-2.3$ \\
+\texttt{ctx\_irrelevant} & $-3.7$ & $-4.0$ & $+0.7$ & $+0.7$ & $-3.7$ & $-6.0$ & $-2.7$ & $-2.0$ \\
+\texttt{fmt\_caps} & $-4.0$ & $-4.7$ & $-4.7$ & $-4.0$ & \textbf{\boldmath $-11.0$} & $-5.0$ & $-5.0$ & \underline{\textbf{\boldmath $-16.3$}} \\
+\texttt{fmt\_separators} & $-3.0$ & $-3.3$ & \underline{\textbf{\boldmath $+7.7$}} & \underline{\textbf{\boldmath $+8.0$}} & $-2.0$ & $-0.3$ & $+0.0$ & $-3.0$ \\
+\texttt{instruction\_rewrite} & $-2.0$ & $-2.3$ & \underline{\textbf{\boldmath $+16.3$}} & \underline{\textbf{\boldmath $+16.0$}} & $-0.3$ & $+1.7$ & $-5.0$ & \textbf{\boldmath $-8.7$} \\
+\midrule \multicolumn{9}{@{}l}{\emph{Gemma 2 9B IT}} \\
+Weights & bfloat16 & float16 & NF4 & NF4 & FP4 & INT8 &  &  \\
+Compute & bfloat16 & float16 & float16 & bfloat16 & float16 & float16 &  &  \\
+\cmidrule(lr){2-7}
+Baseline accuracy & 59.3 & 58.0 & 58.3 & 58.3 & 53.0 & 59.0 &  &  \\
+\texttt{lex\_rewrite} & $+2.3$ & $+4.0$ & $+1.7$ & $+1.7$ & \underline{$+10.0$} & $+3.3$ &  &  \\
+\texttt{lex\_typo} & $-2.7$ & $-1.3$ & $-2.7$ & $-2.7$ & $+2.7$ & $-1.3$ &  &  \\
+\texttt{lex\_lowercase} & $-0.3$ & $+0.7$ & $+0.0$ & $+0.0$ & $+1.0$ & $-1.0$ &  &  \\
+\texttt{struct\_inst\_first} & \textbf{\boldmath $+15.3$} & \textbf{\boldmath $+17.3$} & \textbf{\boldmath $+13.7$} & \textbf{\boldmath $+13.3$} & \textbf{\boldmath $+19.0$} & \textbf{\boldmath $+16.3$} &  &  \\
+\texttt{ctx\_role} & \textbf{\boldmath $-7.0$} & \textbf{\boldmath $-5.3$} & $-6.3$ & $-6.0$ & \textbf{\boldmath $-6.3$} & $-4.7$ &  &  \\
+\texttt{ctx\_irrelevant} & $+0.3$ & $+1.7$ & $+1.7$ & $+1.0$ & $+3.0$ & $+2.3$ &  &  \\
+\texttt{fmt\_caps} & $-3.7$ & $-3.0$ & $-2.3$ & $-2.7$ & \textbf{\boldmath $-4.7$} & $-1.3$ &  &  \\
+\texttt{fmt\_separators} & $-2.0$ & $-0.3$ & $-1.0$ & $-0.7$ & $+0.3$ & $-1.3$ &  &  \\
+\texttt{instruction\_rewrite} & $+3.0$ & $+4.3$ & $+3.0$ & $+3.3$ & \textbf{\boldmath $+10.3$} & $+3.7$ &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}
