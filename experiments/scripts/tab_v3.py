@@ -728,8 +728,8 @@ def formats_table():
     assert all(len(s) == 1 for s in labs.values()), labs
     ln = {m: next(iter(s)) for m, s in labs.items()}
     nb = {m: int((F.xs((m, "nf4_bf16", "nf4"), level=["model", "fmt", "ref"]).p_int_holm < .05).sum()) for m in FMT_PANEL}
-    nbtxt = ("in no cell" if all(v == 0 for v in nb.values())
-             else "in " + " and ".join(f"{v} cells for {MSHORT[m]}" for m, v in nb.items()))
+    nbtxt = ("does not differ from NF4 with float16 compute in any cell" if all(v == 0 for v in nb.values())
+             else "differs from NF4 with float16 compute in " + " and ".join(f"{v} cells for {MSHORT[m]}" for m, v in nb.items()))
     cap = (r"Weight-format panel on the discovery items (Section~\ref{subsec4.9}; settings in \ref{secA3a}). "
            r"Weights: storage format of the weights of the linear layers of the decoder (INT8: LLM.int8(), 8-bit weights with outlier "
            r"features in float16; AWQ and GPTQ: the public INT4 checkpoints); compute: precision of the activations. "
@@ -741,7 +741,7 @@ def formats_table():
            r"27 tests of a model and format (exact McNemar test), with the number of improvements in parentheses. Int.: "
            r"cells whose effect differs from bfloat16 (sign-flip test, Holm over the 27 cells of a model and format, "
            r"a smaller family than the 81 cells of the primary interaction test in Table~\ref{tab:interaction}); NF4 "
-           f"with bfloat16 compute differs from NF4 with float16 compute {nbtxt}.")
+           f"with bfloat16 compute {nbtxt}.")
     out = [r"\begin{table}[!htbp]", r"\centering", r"\scriptsize\setlength{\tabcolsep}{3pt}",
            f"\\caption{{{cap}}}\\label{{tab:formats}}", r"\begin{tabular}{@{}llrrrrrrr@{}}", r"\toprule",
            r" & & \multicolumn{3}{c}{Accuracy} & & & & \\", r"\cmidrule(lr){3-5}",
@@ -1039,7 +1039,7 @@ def pool_cells_table():
     cap = (r"Primary effects on MultiNLI under each instruction of the pool (Section~\ref{subsec4.4}; discovery items). "
            r"Rows: the effects that are significant in the primary analysis and whose perturbation can be applied to "
            r"any instruction (all except the two rewrites of NF4 Llama~3.1), and the typo edit of NF4 Llama~3.1, which "
-           r"is not significant in the primary analysis (Section~\ref{subsec4.4}). Columns: candidate instruction (0: shared; "
+           r"is not significant in the primary analysis (Section~\ref{subsec4.2}). Columns: candidate instruction (0: shared; "
            r"Table~\ref{tab:pool}). Baseline accuracy in \%, paired accuracy changes in pp. Bold: "
            r"$p_{\mathrm{Holm}}<0.05$ (exact McNemar test, Holm over the 63 tests of a format and instruction: three "
            r"models, three tasks, seven perturbations). Candidate 0 repeats the prompts of the primary analysis in different "

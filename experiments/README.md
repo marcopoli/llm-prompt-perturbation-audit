@@ -48,7 +48,8 @@ floating-point rounding. Some files get additional rows (mainly OLMo 2-7B in `ce
 further models in `controls.csv`), because the released versions were written before those runs were finished. The
 tables of the paper do not use these rows.
 
-The `an_v3_repcheck.py` and `an_v3_r5check.py` to `an_v3_r9check.py` scripts write the files in `analysis/checks/`.
+The `an_v3_repcheck.py`, `an_v3_r5check.py` to `an_v3_r9check.py`, and `an_v3_r12check.py` scripts write the files in
+`analysis/checks/`. `an_v3_r12check.py` repeats the 15-model analyses with Qwen 2.5 0.5B and 1.5B Instruct added.
 Where two checks cover the same quantity, the later one is final. `an_v3_mech.py` needs the logit-lens arrays.
 `an_v3_meta.py`, `an_v3_r7prov.py`, and `an_v3_r7prov_cast.py` need the model checkpoints in the local Hugging Face
 cache. The comparison with the earlier, independent implementation (`an_v3_r8check.py`) needs the outputs of version
