@@ -24,7 +24,7 @@ Code and outputs for the re-analysis and extension study reported in the journal
 ## Reproduce
 
 ```bash
-cd neurocomputing_extension
+cd experiments_extension
 python scripts/analyze_orig.py
 python scripts/analyze_ext.py
 python scripts/fig15.py

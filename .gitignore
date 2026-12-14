@@ -1,4 +1,4 @@
 # logit-lens arrays are only in the Zenodo archive
-neurocomputing_v3/results_v3/**/*_lens.npz
+experiments_v3/results_v3/**/*_lens.npz
 __pycache__/
 .DS_Store

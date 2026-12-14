@@ -1,7 +1,7 @@
 import pandas as pd, numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from pathlib import Path
-BASE = Path(__file__).resolve().parents[1]  # neurocomputing_extension/
+BASE = Path(__file__).resolve().parents[1]  # experiments_extension/
 L = pd.read_csv(BASE / "outputs" / "ext_layer_profile.csv")
 L = L[L.layer > 0]  # skip embedding layer
 fig, ax = plt.subplots(1, 2, figsize=(9, 3.4))

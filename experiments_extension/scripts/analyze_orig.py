@@ -5,7 +5,7 @@ from scipy.stats import chi2, binomtest, spearmanr, pearsonr
 from sklearn.metrics import roc_auc_score
 
 from pathlib import Path
-BASE = Path(__file__).resolve().parents[1]  # neurocomputing_extension/
+BASE = Path(__file__).resolve().parents[1]  # experiments_extension/
 R = str(BASE.parent / "hcnlp_experiment_data" / "results")
 OUT = str(BASE / "outputs")
 os.makedirs(OUT, exist_ok=True)

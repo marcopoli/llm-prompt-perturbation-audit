@@ -7,7 +7,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import cross_val_predict, GroupKFold
 
 from pathlib import Path
-BASE = Path(__file__).resolve().parents[1]  # neurocomputing_extension/
+BASE = Path(__file__).resolve().parents[1]  # experiments_extension/
 EXT = str(BASE / "results_ext")
 ORIG = str(BASE.parent / "hcnlp_experiment_data" / "results")
 OUT = str(BASE / "outputs")
