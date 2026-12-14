@@ -1,4 +1,4 @@
-"""Checks after internal review round 7 (CPU only; writes only analysis_v3/checks/r7check_*.json and r7check_boot_precision.csv).
+"""Checks after internal review round 7 (CPU only; writes only analysis/checks/r7check_*.json and r7check_boot_precision.csv).
 A. Free-form answers of the core instruction models (discovery items, ten conditions) whose label appears within the
    first 40 characters but differs from the constrained prediction: position of the label (start of the answer or after
    other text), first characters, agreement with the bare-letter prediction, and the constrained decision margin (nats)

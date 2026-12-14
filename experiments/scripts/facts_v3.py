@@ -1,12 +1,12 @@
 """Fact sheet of the v3 results: every number needed for the Results section, grouped by subsection, written from
-the analysis_v3 outputs (no hand-copied numbers). Run locally with V3HOME pointing to the synced copy.
-Output: analysis_v3/facts.md
+the analysis outputs (no hand-copied numbers). Run locally with V3HOME pointing to the synced copy.
+Output: analysis/facts.md
 """
 import json, os
 import numpy as np, pandas as pd
 
 HOME = os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-A = os.path.join(HOME, "analysis_v3")
+A = os.path.join(HOME, "analysis")
 pd.set_option("display.width", 250); pd.set_option("display.max_rows", 500); pd.set_option("display.max_columns", 40)
 OUT = []
 
@@ -463,7 +463,7 @@ def s49():
 
 
 def checks_r4():
-    """Checks added after internal review round 4 (an_v3_repcheck.py; outputs in analysis_v3/checks)."""
+    """Checks added after internal review round 4 (an_v3_repcheck.py; outputs in analysis/checks)."""
     h("Checks after internal review round 4: replication items alone; format interaction across the 15 models")
     TA = rd("checks/repcheck_task_asymmetry_cells.csv"); PQ = rd("checks/repcheck_partial_quant.csv")
     I = rd("checks/interaction15_disc.csv"); B = rd("checks/interaction15_baselines.csv")

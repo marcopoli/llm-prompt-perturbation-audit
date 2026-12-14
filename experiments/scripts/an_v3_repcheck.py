@@ -1,4 +1,4 @@
-"""Checks added after internal review round 4 (2026-12-11). Writes only to analysis_v3/checks/; no other output changes.
+"""Checks added after internal review round 4 (2026-12-11). Writes only to analysis/checks/; no other output changes.
 
 A. Task asymmetry (as an_v3_items.part_c) on the replication items alone: MNLI, format-matched MNLI, ARC
    (exact McNemar tests, Holm over the nine edits of a model, format, and task).

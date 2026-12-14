@@ -1,4 +1,4 @@
-"""Checks after internal review round 9 (CPU only; writes analysis_v3/checks/r9check.json and r9check_auroc_cells.csv).
+"""Checks after internal review round 9 (CPU only; writes analysis/checks/r9check.json and r9check_auroc_cells.csv).
 A  mean absolute effect per task on the discovery items only (similar numbers of items: 300, 250, 300), next to the pooled
    values, and the root mean square effect with the sampling variance of every effect removed.
 B  flip AUROC within single models and tasks for every predictor: margin, d_sem with three encoders, token edit distance,

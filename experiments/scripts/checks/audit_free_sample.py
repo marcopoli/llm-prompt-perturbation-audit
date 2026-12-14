@@ -1,7 +1,7 @@
 """Print the full text of the 50 sampled solution-first answers (same sample as audit_free.py) for reading."""
 import json, os, sys
 import pandas as pd
-HOME = os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); RES = os.path.join(HOME, "results_v3")
+HOME = os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))); RES = os.path.join(HOME, "results")
 D = pd.read_csv(os.path.join(HOME, "scratch", "audit_free_solution_first.csv"))
 S = D.sample(50, random_state=7)
 T = {}

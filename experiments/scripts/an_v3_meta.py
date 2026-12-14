@@ -1,17 +1,17 @@
 """Model metadata of the v3 rerun for the model table (run on the GPU machine; reads only local files, no network).
 
-For every model directory in results_v3: Hugging Face repository, revision(s), model type, attention
+For every model directory in results: Hugging Face repository, revision(s), model type, attention
 implementation, runs (format directories), dropped label variants, openers, system-role support, logit-lens
 self-check per run, number of quantized linear layers per run, and the parameter count read from the
 safetensors headers of the cached snapshot, each tensor once: the files of model.safetensors.index.json if
 it exists (not for the pre-quantized AWQ/GPTQ checkpoints).
-Output: analysis_v3/models_meta.json
+Output: analysis/models_meta.json
 """
 import glob, json, os, re, struct
 import numpy as np
 
 HOME = os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-RES = os.path.join(HOME, "results_v3"); OUTD = os.path.join(HOME, "analysis_v3")
+RES = os.path.join(HOME, "results"); OUTD = os.path.join(HOME, "analysis")
 HUB = os.path.join(os.environ.get("HF_HOME", os.path.expanduser("~/.cache/huggingface")), "hub")
 
 

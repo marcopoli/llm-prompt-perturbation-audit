@@ -8,7 +8,7 @@ B. Controls on the discovery set: five typo seeds (lex_typo = seed 42 and typo_s
    instruction_rewrite2 vs instruction_rewrite), content-free calibration (lp_any - cf).
 C. Task asymmetry: original MNLI vs format-matched MNLI vs ARC (mean |delta| over the nine perturbations, number of
    Holm-significant effects within each model x format x task family of nine tests), on discovery + replication.
-Outputs: analysis_v3/items_summary.json and CSV tables.
+Outputs: analysis/items_summary.json and CSV tables.
 """
 import json, os
 import numpy as np, pandas as pd

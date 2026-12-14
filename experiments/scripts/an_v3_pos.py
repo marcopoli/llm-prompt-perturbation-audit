@@ -15,7 +15,7 @@ answers, and "solution first" answers, whose extracted label starts at character
 works through the task before it states the letter), with the number of these answers that are correct under
 free-form and under constrained scoring. The label position is found again with the patterns of
 run_v3_free.extract, and the label found must equal the stored one for every answer.
-Output: analysis_v3/pos_summary.json (keys e7 and e9)
+Output: analysis/pos_summary.json (keys e7 and e9)
 """
 import json, os, re
 import numpy as np, pandas as pd

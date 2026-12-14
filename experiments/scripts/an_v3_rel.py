@@ -16,7 +16,7 @@ C. Scale ladder (Qwen 2.5, 0.5B-14B), weight-format panel, base models with and 
    condition in nosys_tests.csv; paired change of the baseline itself in nosys_base). Weight-format panel in
    detail: every test with its effect under the reference format and the format x perturbation interaction in
    formats_tests.csv; paired change of the baseline against the reference format in formats_base.
-Outputs: analysis_v3/rel_summary.json and CSV tables.
+Outputs: analysis/rel_summary.json and CSV tables.
 """
 import json, os
 import numpy as np, pandas as pd

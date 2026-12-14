@@ -27,7 +27,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
 HOME = os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ITEMS = os.path.join(HOME, "items_v3.json")
-OUT = os.path.join(HOME, "results_v3")
+OUT = os.path.join(HOME, "results")
 DATE = "26 Jul 2024"     # pins the date line of the Llama 3.x templates (3.2 would otherwise print today's date)
 CUE = "\nAnswer:"
 LETTERS = "ABCDEF"

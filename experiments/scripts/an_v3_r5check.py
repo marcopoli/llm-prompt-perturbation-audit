@@ -1,4 +1,4 @@
-"""Checks after internal review round 5 (CPU only; writes only to analysis_v3/checks/).
+"""Checks after internal review round 5 (CPU only; writes only to analysis/checks/).
 
 A. Flip prediction within single models: AUROC of the negated baseline margin for the flips under the nine
    perturbations, per core instruction model, format, and task (and over the three tasks), with 95% percentile

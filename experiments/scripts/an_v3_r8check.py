@@ -1,4 +1,4 @@
-"""Checks after internal review round 8 (CPU only; writes analysis_v3/checks/r8check_*).
+"""Checks after internal review round 8 (CPU only; writes analysis/checks/r8check_*).
 A  cross-fitted relation in bfloat16: p-values over 20 random streams, each with 10,000 splits and 100,000 permutations
    (how stable is the decision at 0.05?).
 B  filler layouts against the instruction-first prompt on MultiNLI: all 12 comparisons (3 core instruction models,

@@ -1,10 +1,10 @@
-"""LaTeX tables of the v3 paper, written directly from the analysis_v3 outputs (no hand-copied numbers).
-Writes analysis_v3/tables/*.tex. Run locally with V3HOME pointing to the synced copy."""
+"""LaTeX tables of the v3 paper, written directly from the analysis outputs (no hand-copied numbers).
+Writes analysis/tables/*.tex. Run locally with V3HOME pointing to the synced copy."""
 import json, os
 import numpy as np, pandas as pd
 
 HOME = os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-A = os.path.join(HOME, "analysis_v3"); T = os.path.join(A, "tables"); os.makedirs(T, exist_ok=True)
+A = os.path.join(HOME, "analysis"); T = os.path.join(A, "tables"); os.makedirs(T, exist_ok=True)
 DSEM = os.environ.get("DSEM", os.path.join(HOME, "old_outputs", "dsem_encoders.csv"))
 PERT = ["lex_rewrite", "lex_typo", "lex_lowercase", "struct_inst_first", "ctx_role", "ctx_irrelevant",
         "fmt_caps", "fmt_separators", "instruction_rewrite"]
@@ -127,7 +127,7 @@ NAME = {"llama31-8b-it": "Llama 3.1 8B Instruct", "llama31-8b-base": "Llama 3.1 
 
 
 def models_table():
-    """Model table from analysis_v3/models_meta.json (repository, revision, parameters, runs)."""
+    """Model table from analysis/models_meta.json (repository, revision, parameters, runs)."""
     fn = os.path.join(A, "models_meta.json")
     if not os.path.exists(fn):
         return None

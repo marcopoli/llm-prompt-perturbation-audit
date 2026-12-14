@@ -1,4 +1,4 @@
-"""GPU check after internal review round 8 (writes only analysis_v3/checks/r8gpu_opener*.json).
+"""GPU check after internal review round 8 (writes only analysis/checks/r8gpu_opener*.json).
 Usage: an_v3_r8gpu_opener.py [bf16|fp32]. bf16: the three core instruction models. fp32: their smaller siblings with the
 same label forms (Llama 3.2-3B, Qwen 2.5-3B, Gemma 2-2B) in 32-bit arithmetic, where the rounding noise of another batch is
 negligible, so that the check tests the scoring logic itself.
@@ -54,4 +54,4 @@ for key in KEYS:
                     median_abs_diff=float(np.median(diffs)), n_labels=len(diffs), argmax_agree=float(np.mean(agree)))
     print(key, out[key], flush=True)
     del sc; torch.cuda.empty_cache()
-json.dump(out, open(os.path.join(HOME, "analysis_v3", "checks", "r8gpu_opener.json" if mode == "bf16" else "r8gpu_opener_fp32.json"), "w"), indent=1)
+json.dump(out, open(os.path.join(HOME, "analysis", "checks", "r8gpu_opener.json" if mode == "bf16" else "r8gpu_opener_fp32.json"), "w"), indent=1)

@@ -1,4 +1,4 @@
-"""Provenance of auxiliary numbers of the paper (internal review round 7; CPU only; writes only analysis_v3/checks/r7prov.json).
+"""Provenance of auxiliary numbers of the paper (internal review round 7; CPU only; writes only analysis/checks/r7prov.json).
 A. Share of the label probability on the parenthesized form, Llama 3.1-8B-Instruct, bfloat16, BBH discovery items
    (Section 3.5): median over the baseline rows and over the ten conditions.
 B. Baseline answers of NF4 Llama 3.1 that differ between float16 and bfloat16 compute (1,500 MultiNLI items, Section 4.7).

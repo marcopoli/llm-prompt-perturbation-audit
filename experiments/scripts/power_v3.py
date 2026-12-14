@@ -47,4 +47,4 @@ def latex(path):
     open(path, "w").write("\n".join(L) + "\n")
 
 
-latex(os.path.join(os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "analysis_v3", "power_table.tex"))
+latex(os.path.join(os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "analysis", "power_table.tex"))

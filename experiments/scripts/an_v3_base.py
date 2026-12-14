@@ -1,5 +1,5 @@
 """Per-cell results of the three core base models with and without the answer cue (discovery set).
-Writes analysis_v3/base_cue_cells.csv: one row per model, format, cue, task, and edit, with the Holm correction over
+Writes analysis/base_cue_cells.csv: one row per model, format, cue, task, and edit, with the Holm correction over
 the 27 tests (3 tasks x 9 edits) of one model, format, and cue setting, as in an_v3_rel.per_model_tests."""
 import os
 import pandas as pd

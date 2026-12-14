@@ -1,4 +1,4 @@
-"""Checks after internal review round 6 (CPU only; writes only analysis_v3/checks/r6check_free_disagreements.json).
+"""Checks after internal review round 6 (CPU only; writes only analysis/checks/r6check_free_disagreements.json).
 A. 
 Free-form vs constrained disagreements of the core instruction models (discovery items, ten conditions), split by
 where the extracted label appears: no label, label within the first 40 characters, label at character 40 or later

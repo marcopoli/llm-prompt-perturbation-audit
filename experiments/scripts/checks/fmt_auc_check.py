@@ -3,7 +3,7 @@ Same items and rule as format_flip_auc of an_v3_extra. Read only."""
 import json, os
 import numpy as np, pandas as pd
 from sklearn.metrics import roc_auc_score
-RES = os.path.join(os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "results_v3")
+RES = os.path.join(os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), "results")
 CORE = ["llama31-8b-it", "qwen25-7b-it", "gemma2-9b-it"]
 def load(m, f, t, s):
     fn = os.path.join(RES, m, f, f"{t}_{s}.jsonl")

@@ -1,0 +1,109 @@
+# phase 1: core grid (E1, E3) and base-model answer cue (E2)
+core_llama31-8b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt bf16 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+core_llama31-8b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+core_qwen25-7b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-7b-it --fmt bf16 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+core_qwen25-7b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-7b-it --fmt nf4 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+core_gemma2-9b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-it --fmt bf16 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+core_gemma2-9b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-it --fmt nf4 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+test_base_mask 20 .venv/bin/python scripts/run_v3.py --key qwen25-0.5b-base --fmt bf16 --tasks mnli,arc --sets disc --limit 10 --tag basetest
+core_llama31-8b-base_bf16 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-base --fmt bf16 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+core_llama31-8b-base_nf4 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-base --fmt nf4 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+core_qwen25-7b-base_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-7b-base --fmt bf16 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+core_qwen25-7b-base_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-7b-base --fmt nf4 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+core_gemma2-9b-base_bf16 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-base --fmt bf16 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+core_gemma2-9b-base_nf4 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-base --fmt nf4 --tasks mnli,bbh_date,arc,mnli_fm --sets disc,rep
+cue_llama31-8b-base_bf16 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-base --fmt bf16 --mode cue --conds orig --tasks mnli,bbh_date,arc --sets disc
+cue_llama31-8b-base_nf4 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-base --fmt nf4 --mode cue --conds orig --tasks mnli,bbh_date,arc --sets disc
+cue_qwen25-7b-base_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-7b-base --fmt bf16 --mode cue --conds orig --tasks mnli,bbh_date,arc --sets disc
+cue_qwen25-7b-base_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-7b-base --fmt nf4 --mode cue --conds orig --tasks mnli,bbh_date,arc --sets disc
+cue_gemma2-9b-base_bf16 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-base --fmt bf16 --mode cue --conds orig --tasks mnli,bbh_date,arc --sets disc
+cue_gemma2-9b-base_nf4 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-base --fmt nf4 --mode cue --conds orig --tasks mnli,bbh_date,arc --sets disc
+# phase 2: further instruction-tuned models (E4) and scale ladder, discovery set, original conditions
+e4_mistral-7b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key mistral-7b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_mistral-7b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key mistral-7b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_olmo2-7b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_olmo2-7b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_llama32-3b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key llama32-3b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_llama32-3b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key llama32-3b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_gemma2-2b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key gemma2-2b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_gemma2-2b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key gemma2-2b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-3b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-3b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-3b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-3b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-14b-it_bf16 55 .venv/bin/python scripts/run_v3.py --key qwen25-14b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-14b-it_nf4 55 .venv/bin/python scripts/run_v3.py --key qwen25-14b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_olmo2-13b-it_bf16 55 .venv/bin/python scripts/run_v3.py --key olmo2-13b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_olmo2-13b-it_nf4 55 .venv/bin/python scripts/run_v3.py --key olmo2-13b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_phi35-mini-it_bf16 40 .venv/bin/python scripts/run_v3.py --key phi35-mini-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_phi35-mini-it_nf4 40 .venv/bin/python scripts/run_v3.py --key phi35-mini-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_falcon3-7b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key falcon3-7b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_falcon3-7b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key falcon3-7b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_granite31-8b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key granite31-8b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_granite31-8b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key granite31-8b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_yi15-9b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key yi15-9b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_yi15-9b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key yi15-9b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_smollm2-1.7b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key smollm2-1.7b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_smollm2-1.7b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key smollm2-1.7b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-0.5b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-0.5b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-0.5b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-0.5b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-1.5b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-1.5b-it --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-1.5b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-1.5b-it --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-0.5b-base_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-0.5b-base --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-0.5b-base_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-0.5b-base --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-1.5b-base_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-1.5b-base --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-1.5b-base_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-1.5b-base --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-3b-base_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-3b-base --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+e4_qwen25-3b-base_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-3b-base --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+# not in the design (Qwen ladder only); disabled 2026-12-09: e4_gemma2-2b-base_bf16 40 .venv/bin/python scripts/run_v3.py --key gemma2-2b-base --fmt bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+# not in the design (Qwen ladder only); disabled 2026-12-09: e4_gemma2-2b-base_nf4 40 .venv/bin/python scripts/run_v3.py --key gemma2-2b-base --fmt nf4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+# phase 3: instruction position (E7), controls (E8), weight formats (E6), free-form (E9), pool (E8)
+mask_llama31-8b-it_bf16 40 .venv/bin/python scripts/run_v3_mask.py --key llama31-8b-it --fmt bf16
+mask_llama31-8b-it_nf4 40 .venv/bin/python scripts/run_v3_mask.py --key llama31-8b-it --fmt nf4
+mask_qwen25-7b-it_bf16 40 .venv/bin/python scripts/run_v3_mask.py --key qwen25-7b-it --fmt bf16
+mask_qwen25-7b-it_nf4 40 .venv/bin/python scripts/run_v3_mask.py --key qwen25-7b-it --fmt nf4
+mask_gemma2-9b-it_bf16 40 .venv/bin/python scripts/run_v3_mask.py --key gemma2-9b-it --fmt bf16
+mask_gemma2-9b-it_nf4 40 .venv/bin/python scripts/run_v3_mask.py --key gemma2-9b-it --fmt nf4
+nosys_llama31-8b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt bf16 --mode nosys --conds orig --tasks mnli,bbh_date,arc --sets disc
+nosys_llama31-8b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4 --mode nosys --conds orig --tasks mnli,bbh_date,arc --sets disc
+nosys_qwen25-7b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-7b-it --fmt bf16 --mode nosys --conds orig --tasks mnli,bbh_date,arc --sets disc
+nosys_qwen25-7b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-7b-it --fmt nf4 --mode nosys --conds orig --tasks mnli,bbh_date,arc --sets disc
+fmt_llama31-8b-it_nf4_bf16 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4_bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+fmt_llama31-8b-it_fp4 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt fp4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+fmt_llama31-8b-it_int8 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt int8 --conds orig --tasks mnli,bbh_date,arc --sets disc
+fmt_llama31-8b-it_fp16 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt fp16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+fmt_gemma2-9b-it_fp4 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-it --fmt fp4 --conds orig --tasks mnli,bbh_date,arc --sets disc
+fmt_gemma2-9b-it_int8 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-it --fmt int8 --conds orig --tasks mnli,bbh_date,arc --sets disc
+fmt_gemma2-9b-it_nf4_bf16 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-it --fmt nf4_bf16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+fmt_gemma2-9b-it_fp16 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-it --fmt fp16 --conds orig --tasks mnli,bbh_date,arc --sets disc
+fmt_llama31-8b-it_awq 40 env GPTQ_TORCH_TRITON_DEQUANT=0 TORCHDYNAMO_DISABLE=1 .venv_q/bin/python scripts/run_v3.py --key llama31-8b-it-awq --fmt awq --conds orig --tasks mnli,bbh_date,arc --sets disc
+fmt_llama31-8b-it_gptq 40 env GPTQ_TORCH_TRITON_DEQUANT=0 TORCHDYNAMO_DISABLE=1 .venv_q/bin/python scripts/run_v3.py --key llama31-8b-it-gptq --fmt gptq --conds orig --tasks mnli,bbh_date,arc --sets disc
+# E5: partial quantization (NF4 weights, bf16 compute) on MNLI, discovery + replication, original conditions
+e5_llama31-8b-it_full 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4_bf16 --tasks mnli --sets rep --conds orig
+e5_llama31-8b-it_q0 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4_bf16 --partial q0 --tasks mnli --sets disc,rep --conds orig
+e5_llama31-8b-it_q1 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4_bf16 --partial q1 --tasks mnli --sets disc,rep --conds orig
+e5_llama31-8b-it_q2 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4_bf16 --partial q2 --tasks mnli --sets disc,rep --conds orig
+e5_llama31-8b-it_q3 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4_bf16 --partial q3 --tasks mnli --sets disc,rep --conds orig
+e5_llama31-8b-it_attn 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4_bf16 --partial attn --tasks mnli --sets disc,rep --conds orig
+e5_llama31-8b-it_mlp 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4_bf16 --partial mlp --tasks mnli --sets disc,rep --conds orig
+e5anchor_olmo2-7b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt bf16 --tasks mnli --sets rep --conds orig
+e5anchor_olmo2-7b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt nf4 --tasks mnli --sets rep --conds orig
+e5_olmo2-7b-it_full 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt nf4_bf16 --tasks mnli --sets disc,rep --conds orig
+e5_olmo2-7b-it_q0 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt nf4_bf16 --partial q0 --tasks mnli --sets disc,rep --conds orig
+e5_olmo2-7b-it_q1 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt nf4_bf16 --partial q1 --tasks mnli --sets disc,rep --conds orig
+e5_olmo2-7b-it_q2 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt nf4_bf16 --partial q2 --tasks mnli --sets disc,rep --conds orig
+e5_olmo2-7b-it_q3 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt nf4_bf16 --partial q3 --tasks mnli --sets disc,rep --conds orig
+e5_olmo2-7b-it_attn 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt nf4_bf16 --partial attn --tasks mnli --sets disc,rep --conds orig
+e5_olmo2-7b-it_mlp 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt nf4_bf16 --partial mlp --tasks mnli --sets disc,rep --conds orig
+# duplicate of e5anchor_olmo2-7b-it_*; disabled 2026-12-09: e5_olmo2-7b-it_bf16rep 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt bf16 --tasks mnli --sets rep --conds orig
+# duplicate of e5anchor_olmo2-7b-it_*; disabled 2026-12-09: e5_olmo2-7b-it_nf4rep 40 .venv/bin/python scripts/run_v3.py --key olmo2-7b-it --fmt nf4 --tasks mnli --sets rep --conds orig
+free_llama31-8b-it_bf16 40 .venv/bin/python scripts/run_v3_free.py --key llama31-8b-it --fmt bf16
+free_llama31-8b-it_nf4 40 .venv/bin/python scripts/run_v3_free.py --key llama31-8b-it --fmt nf4
+free_qwen25-7b-it_bf16 40 .venv/bin/python scripts/run_v3_free.py --key qwen25-7b-it --fmt bf16
+free_qwen25-7b-it_nf4 40 .venv/bin/python scripts/run_v3_free.py --key qwen25-7b-it --fmt nf4
+free_gemma2-9b-it_bf16 40 .venv/bin/python scripts/run_v3_free.py --key gemma2-9b-it --fmt bf16
+free_gemma2-9b-it_nf4 40 .venv/bin/python scripts/run_v3_free.py --key gemma2-9b-it --fmt nf4
+pool_llama31-8b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt bf16 --items items_pool_v3.json --tag pool --tasks mnli,bbh_date,arc --sets disc --no_hidden --no_lens --no_cf
+pool_llama31-8b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key llama31-8b-it --fmt nf4 --items items_pool_v3.json --tag pool --tasks mnli,bbh_date,arc --sets disc --no_hidden --no_lens --no_cf
+pool_qwen25-7b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key qwen25-7b-it --fmt bf16 --items items_pool_v3.json --tag pool --tasks mnli,bbh_date,arc --sets disc --no_hidden --no_lens --no_cf
+pool_qwen25-7b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key qwen25-7b-it --fmt nf4 --items items_pool_v3.json --tag pool --tasks mnli,bbh_date,arc --sets disc --no_hidden --no_lens --no_cf
+pool_gemma2-9b-it_bf16 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-it --fmt bf16 --items items_pool_v3.json --tag pool --tasks mnli,bbh_date,arc --sets disc --no_hidden --no_lens --no_cf
+pool_gemma2-9b-it_nf4 40 .venv/bin/python scripts/run_v3.py --key gemma2-9b-it --fmt nf4 --items items_pool_v3.json --tag pool --tasks mnli,bbh_date,arc --sets disc --no_hidden --no_lens --no_cf

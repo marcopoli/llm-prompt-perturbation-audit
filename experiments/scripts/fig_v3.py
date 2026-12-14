@@ -1,5 +1,5 @@
-"""Figures of the v3 paper, drawn from the analysis_v3 outputs (run after the an_v3_*.py scripts).
-Writes figures_v3/*.pdf. Missing inputs skip the corresponding figure."""
+"""Figures of the v3 paper, drawn from the analysis outputs (run after the an_v3_*.py scripts).
+Writes figures/*.pdf. Missing inputs skip the corresponding figure."""
 import json, os
 import numpy as np, pandas as pd
 import matplotlib
@@ -7,7 +7,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HOME = os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-A = os.path.join(HOME, "analysis_v3"); F = os.path.join(HOME, "figures_v3"); os.makedirs(F, exist_ok=True)
+A = os.path.join(HOME, "analysis"); F = os.path.join(HOME, "figures"); os.makedirs(F, exist_ok=True)
 PERT = ["lex_rewrite", "lex_typo", "lex_lowercase", "struct_inst_first", "ctx_role", "ctx_irrelevant",
         "fmt_caps", "fmt_separators", "instruction_rewrite"]
 COL = {"llama31-8b-it": "#3f74b4", "gemma2-9b-it": "#5b9e8c", "qwen25-7b-it": "#c4893a",

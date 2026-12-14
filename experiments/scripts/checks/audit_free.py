@@ -5,9 +5,9 @@ Prints counts, all disagreements, and a fixed random sample of 50 answers for ma
 import json, os, re, sys
 import numpy as np, pandas as pd
 
-HOME = os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-RES = os.path.join(HOME, "results_v3")
-sys.path.insert(0, os.path.join(HOME, "v3"))
+HOME = os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+RES = os.path.join(HOME, "results")
+sys.path.insert(0, os.path.join(HOME, "scripts"))
 from an_v3_pos import PATS, WORD, SOL_CHARS, label_pos
 
 CORE = ["llama31-8b-it", "gemma2-9b-it", "qwen25-7b-it"]

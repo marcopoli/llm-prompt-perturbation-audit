@@ -10,7 +10,7 @@ B. Partial quantization (E5): MNLI baseline accuracy, top-label share and the ni
    on discovery + replication items, with Holm-adjusted p-values of the effects (nine per configuration) and the
    paired change of the baseline against bf16 (accuracy and share of the most frequent bf16 label; exact McNemar
    tests, Holm over the configurations of a model).
-Outputs: analysis_v3/mech_summary.json, lens_curves.csv, partial_quant.csv
+Outputs: analysis/mech_summary.json, lens_curves.csv, partial_quant.csv
 """
 import json, os
 import numpy as np, pandas as pd

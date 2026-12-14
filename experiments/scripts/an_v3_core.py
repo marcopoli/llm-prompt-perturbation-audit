@@ -11,8 +11,8 @@ import numpy as np, pandas as pd
 from scipy.stats import binomtest, norm, binom
 
 HOME = os.environ.get("V3HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-RES = os.path.join(HOME, "results_v3")
-OUTD = os.path.join(HOME, "analysis_v3"); os.makedirs(OUTD, exist_ok=True)
+RES = os.path.join(HOME, "results")
+OUTD = os.path.join(HOME, "analysis"); os.makedirs(OUTD, exist_ok=True)
 PERT = ["lex_rewrite", "lex_typo", "lex_lowercase", "struct_inst_first", "ctx_role", "ctx_irrelevant",
         "fmt_caps", "fmt_separators", "instruction_rewrite"]
 CORE_IT = ["llama31-8b-it", "qwen25-7b-it", "gemma2-9b-it"]
